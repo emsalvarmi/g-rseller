@@ -53,13 +53,18 @@
 | 2026-11-28 | 09:00 | Post | Günün Kelimesi: Yetki Belgesi (emlakçı yetki belgesi) | Yayımlandı: https://www.instagram.com/p/DgRkHLCigTW/ |
 | 2026-11-28 | 11:30 | Video | Dolandırıcılık Dosyası 28: tapu gününden önce değişen hesap ("malikin hesabında limit var, kardeşinin hesabına at"; alıcı adı malikle aynı değilse ödeme yok) | Yayımlandı: https://www.instagram.com/reel/DgR1I6CtPyr/ |
 | 2026-11-28 | 15:30 | Video | Dolandırıcılık Dosyası 29: kiralık ev için emlakçıya sözleşmeden önce elden, makbuzsuz "hizmet bedeli" (komisyon sözleşme kurulunca; TBK m. 521) | Yayımlandı: https://www.instagram.com/reel/DgSQnuMpsQR/ |
-| 2026-11-28 | 19:30 | Video | Dolandırıcılık Dosyası 30: sahte "banka güvenlik birimi" mesajı/araması, şüpheli işlem diyerek SMS kodu isteme (kapat, kartın arkasındaki numarayı kendin ara) | Planlandı |
-| 2026-11-28 | 22:00 | Post (3 görsel) | Kontrol Listesi: tapu günü ev parasını göndermeden önce 4 kontrol (hesap sahibi = malik) | Planlandı |
-| 2026-11-29 | 09:00 | Post (2 görsel) | Doğru mu Yanlış mı: ev sahibi istediği zaman kirayı artırabilir mi (yanlış; artış yenileme döneminde, yasal üst sınır var; TBK m. 344) | Planlandı |
-| 2026-11-29 | 11:30 | Video | Dolandırıcılık Dosyası 31: "ekspertizi (değerleme raporunu) biz hallederiz" diyen satıcı tarafı (değerleme şirketini alıcı seçer, lisansını sorar) | Planlandı |
-| 2026-11-29 | 15:30 | Video | Dolandırıcılık Dosyası 32: ev sahibinin sözleşme ortasında elden, makbuzsuz kira artışı istemesi, "yoksa evi boşalt" (kira bankadan, artış yenilemede; TBK m. 344) | Planlandı |
+| 2026-11-28 | 19:30 | Video | Dolandırıcılık Dosyası 30: sahte "banka güvenlik birimi" mesajı/araması, şüpheli işlem diyerek SMS kodu isteme (kapat, kartın arkasındaki numarayı kendin ara) | Yayımlandı: https://www.instagram.com/reel/DgSsEvHhS7Y/ |
+| 2026-11-28 | 22:00 | Post (3 görsel) | Kontrol Listesi: tapu günü ev parasını göndermeden önce 4 kontrol (hesap sahibi = malik) | Yayımlandı: https://www.instagram.com/p/DgS9mBxilaG/ |
+| 2026-11-29 | 09:00 | Post (2 görsel) | Doğru mu Yanlış mı: ev sahibi istediği zaman kirayı artırabilir mi (yanlış; artış yenileme döneminde, yasal üst sınır var; TBK m. 344) | Yayımlandı: https://www.instagram.com/p/DgUI8m3iHiW/ |
+| 2026-11-29 | 11:30 | Video | Dolandırıcılık Dosyası 31: "ekspertizi (değerleme raporunu) biz hallederiz" diyen satıcı tarafı (değerleme şirketini alıcı seçer, lisansını sorar) | Yayımlandı: https://www.instagram.com/reel/DgUaBdLzOM1/ |
+| 2026-11-29 | 15:30 | Video | Dolandırıcılık Dosyası 32: ev sahibinin sözleşme ortasında elden, makbuzsuz kira artışı istemesi, "yoksa evi boşalt" (kira bankadan, artış yenilemede; TBK m. 344) | Yayımlandı: https://www.instagram.com/reel/DgU1fckpbMY/ |
 | 2026-11-29 | 19:30 | Video | Dolandırıcılık Dosyası 33: "garantili kazanç" vaat eden yatırım kanalı, şahsi hesaba para, çekim için "vergi" isteme (lisansı SPK listesinden kontrol) | Planlandı |
 | 2026-11-29 | 22:00 | Post (3 görsel) | Kontrol Listesi: değerleme raporunu satıcı getirdiyse satın almadan önce 4 soru | Planlandı |
+| 2026-11-30 | 09:00 | Post (3 görsel) | Nereye Gidilir: ikinci el telefon, 3 soru 3 doğru yer (IMEI → cihazın kendisi; kayıt durumu → e-Devlet IMEI Sorgulama; hat çalışıyor mu → kendi SIM kartınla dene) | Planlandı |
+| 2026-11-30 | 11:30 | Video | Dolandırıcılık Dosyası 34: tapu devrinden önce "bugün paranın tamamını ver, anahtarı al, tapu haftaya" (mülkiyet tescille geçer, TMK m. 705; ödeme ve tapu aynı gün tapu müdürlüğünde) | Planlandı |
+| 2026-11-30 | 15:30 | Video | Dolandırıcılık Dosyası 35: arkadaşın kira sözleşmesine okumadan atılan kefil imzası ("sadece bir imza, formalite"; azami tutar ve tarih yazılı olmalı, TBK m. 583) | Planlandı |
+| 2026-11-30 | 19:30 | Video | Dolandırıcılık Dosyası 36: ikinci el telefon, "kayıtlı, için rahat olsun" diyen ve IMEI'yi yalnızca kutudan gösteren, aceleyle nakit isteyen satıcı (IMEI cihazdan, durum e-Devlet IMEI Sorgulama'dan) | Planlandı |
+| 2026-11-30 | 22:00 | Post (3 görsel) | Kontrol Listesi: kira sözleşmesine kefil olmadan önce 4 soru | Planlandı |
 
 ## Hazır ama henüz paylaşılmadı
 
