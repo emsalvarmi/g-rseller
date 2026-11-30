@@ -64,7 +64,7 @@ Bu kitleyi ilgilendiren yeni bir resmî karar çıktığında (Resmî Gazete, G�
 - [x] Ortak iş kurma teklifi: şirket kaydı ve ortaklık belgesi görülmeden sermaye gönderme — 27.11.2026
 - [x] Tapu günü son anda değişen hesap: "parayı malikin değil şu hesabın IBAN'ına at" (alıcı adı malikle karşılaştırılmadan ödeme) — 28.11.2026
 - [ ] Eşyalı kiralık ev: yazılı eşya listesi (demirbaş tutanağı) olmadan teslim alma ve çıkarken "eksik eşya" parası
-- [ ] Sahte ev sahibi / emlakçı adına "kira hesabı değişti" mesajı: yeni IBAN'ı ev sahibine bilinen numaradan sormadan ödeme
+- [x] Sahte ev sahibi / emlakçı adına "kira hesabı değişti" mesajı: yeni IBAN'ı ev sahibine bilinen numaradan sormadan ödeme — 01.12.2026
 - [ ] İkinci el eşya alımında "kargoya verdim, önce ödeme yap" diyen satıcı (ürün görülmeden havale)
 - [ ] İkamet randevusu satan aracı: "randevu bulunmuyor, biz hallederiz" (randevu resmî e-ikamet sitesinden alınır) — 30.11.2026'da ATLANDI: randevunun bugün hangi resmî sistemden alındığı (e-ikamet.goc.gov.tr mi, randevu.goc.gov.tr mi) resmî kaynaktan doğrulanamadı; goc.gov.tr'den doğrulanmadan işlemeyin
 - [ ] Kiracıdan sözleşmede yazmayan "çıkış temizlik / boya parası" isteyen ev sahibi (yazılı dayanak ve makbuz sorulmadan ödeme)
@@ -76,14 +76,18 @@ Bu kitleyi ilgilendiren yeni bir resmî karar çıktığında (Resmî Gazete, G�
 - [x] Tapu devrinden önce "anahtar teslim" sözüyle ödemenin tamamını isteme (ödeme ve tapu devri aynı gün, tapu müdürlüğünde) — 30.11.2026
 - [x] Kira sözleşmesinde kefil olmak: arkadaşın sözleşmesine okumadan atılan kefil imzası — 30.11.2026
 - [ ] Sahte "tapu / ikamet sorgulama" sitesi: resmî görünen bağlantıyla kimlik ve kart bilgisi isteme (resmî adres kontrol edilmeden giriş)
-- [ ] Taşınma / nakliye firması: yazılı sözleşme ve fiyat olmadan eşya teslimi, teslimde "ek ücret" isteme
+- [x] Taşınma / nakliye firması: yazılı sözleşme ve fiyat olmadan eşya teslimi, teslimde "ek ücret" isteme — 01.12.2026
 - [ ] Kiralık evde "faturalar dahil" sözü: sözleşmede yazmayan sözlü vaat ve sonradan istenen fatura parası
-- [ ] Ev alırken "eşyalar dahil" sözü: satışa dahil eşyalar yazılı listelenmeden ödeme, teslimde boş ev
+- [x] Ev alırken "eşyalar dahil" sözü: satışa dahil eşyalar yazılı listelenmeden ödeme, teslimde boş ev — 01.12.2026
+- [ ] Ev alırken "tadilat bizden, teslimde yenilenmiş olacak" sözü: yapılacak işler yazılı listelenmeden ödeme
+- [ ] İnternetten "kapıda ödeme" siparişi: paket açılmadan ödeme, içinden başka ürün çıkması
+- [ ] Kiralık evde "sözleşmeyi sonra yaparız, önce taşın" diyen ev sahibi: taşındıktan sonra değişen şartlar
+- [ ] Tanıdık aracılığıyla "ucuz uçak bileti": bilet havayolunun kendi sitesinden / rezervasyon koduyla doğrulanmadan ödeme
 Günde üç video için kuyruk yetmez: kuyruk azaldıkça aynı temalardan (tapu ve mülk, ikamet, kira ve ev sahibi, para ve ödeme, vatandaşlık ve yatırım, araç, banka, iş ve çalışma izni, sağlık sigortası, okul kaydı, sahte ilan ve sahte danışman) yeni konular türetip kuyruğa ekleyin. Aynı tuzağı tekrar etmeyin; yalnızca yerleşik ve emin olduğunuz kuralları konu edin.
 
 ## 09:00 postu dönüşümü
 
-19.11 Kelime, 20.11 Kelime (aynı gün 22:00'de Doğru mu Yanlış mı), 21.11 Nereye Gidilir. 22.11 Kelime (Noter). 23.11 Doğru mu Yanlış mı (vekâletname geri alınır mı). 24.11 Nereye Gidilir (abonelikler). 25.11 Kelime (Dekont). 26.11 Doğru mu Yanlış mı (ev alınca kendiliğinden vatandaşlık). 27.11 Nereye Gidilir (ikamet için sağlık sigortası). 28.11 Kelime (Yetki Belgesi). 29.11 Doğru mu Yanlış mı (ev sahibi istediği zaman kirayı artırabilir mi). 30.11 Nereye Gidilir (ikinci el telefon). Sıradaki: 01.12 Günün Kelimesi → 02.12 Doğru mu Yanlış mı → 03.12 Nereye Gidilir.
+19.11 Kelime, 20.11 Kelime (aynı gün 22:00'de Doğru mu Yanlış mı), 21.11 Nereye Gidilir. 22.11 Kelime (Noter). 23.11 Doğru mu Yanlış mı (vekâletname geri alınır mı). 24.11 Nereye Gidilir (abonelikler). 25.11 Kelime (Dekont). 26.11 Doğru mu Yanlış mı (ev alınca kendiliğinden vatandaşlık). 27.11 Nereye Gidilir (ikamet için sağlık sigortası). 28.11 Kelime (Yetki Belgesi). 29.11 Doğru mu Yanlış mı (ev sahibi istediği zaman kirayı artırabilir mi). 30.11 Nereye Gidilir (ikinci el telefon). 01.12 Kelime (Kira Sözleşmesi). Sıradaki: 02.12 Doğru mu Yanlış mı → 03.12 Nereye Gidilir → 04.12 Günün Kelimesi.
 
 ## Günün Kelimesi kuyruğu
 
@@ -92,4 +96,5 @@ Günde üç video için kuyruk yetmez: kuyruk azaldıkça aynı temalardan (tapu
 - [x] Noter = دفتر اسناد رسمی — 22.11.2026
 - [x] Dekont = رسید بانکی — 25.11.2026
 - [x] Emlakçı yetki belgesi (Yetki Belgesi) = مجوز مشاور املاک — 28.11.2026
-- [ ] Yeminli tercüman · Tapu · İskân · Kat mülkiyeti · Kat irtifakı · Vekâletname · Ekspertiz (değerleme) · Kefil · Depozito · Aidat · İkamet izni · Randevu · Kira sözleşmesi · Haciz · Şerh
+- [x] Kira sözleşmesi = قرارداد اجاره — 01.12.2026
+- [ ] Yeminli tercüman · Tapu · İskân · Kat mülkiyeti · Kat irtifakı · Vekâletname · Ekspertiz (değerleme) · Kefil · Depozito · Aidat · İkamet izni · Randevu · Haciz · Şerh

@@ -58,13 +58,18 @@
 | 2026-11-29 | 09:00 | Post (2 görsel) | Doğru mu Yanlış mı: ev sahibi istediği zaman kirayı artırabilir mi (yanlış; artış yenileme döneminde, yasal üst sınır var; TBK m. 344) | Yayımlandı: https://www.instagram.com/p/DgUI8m3iHiW/ |
 | 2026-11-29 | 11:30 | Video | Dolandırıcılık Dosyası 31: "ekspertizi (değerleme raporunu) biz hallederiz" diyen satıcı tarafı (değerleme şirketini alıcı seçer, lisansını sorar) | Yayımlandı: https://www.instagram.com/reel/DgUaBdLzOM1/ |
 | 2026-11-29 | 15:30 | Video | Dolandırıcılık Dosyası 32: ev sahibinin sözleşme ortasında elden, makbuzsuz kira artışı istemesi, "yoksa evi boşalt" (kira bankadan, artış yenilemede; TBK m. 344) | Yayımlandı: https://www.instagram.com/reel/DgU1fckpbMY/ |
-| 2026-11-29 | 19:30 | Video | Dolandırıcılık Dosyası 33: "garantili kazanç" vaat eden yatırım kanalı, şahsi hesaba para, çekim için "vergi" isteme (lisansı SPK listesinden kontrol) | Planlandı |
-| 2026-11-29 | 22:00 | Post (3 görsel) | Kontrol Listesi: değerleme raporunu satıcı getirdiyse satın almadan önce 4 soru | Planlandı |
-| 2026-11-30 | 09:00 | Post (3 görsel) | Nereye Gidilir: ikinci el telefon, 3 soru 3 doğru yer (IMEI → cihazın kendisi; kayıt durumu → e-Devlet IMEI Sorgulama; hat çalışıyor mu → kendi SIM kartınla dene) | Planlandı |
-| 2026-11-30 | 11:30 | Video | Dolandırıcılık Dosyası 34: tapu devrinden önce "bugün paranın tamamını ver, anahtarı al, tapu haftaya" (mülkiyet tescille geçer, TMK m. 705; ödeme ve tapu aynı gün tapu müdürlüğünde) | Planlandı |
-| 2026-11-30 | 15:30 | Video | Dolandırıcılık Dosyası 35: arkadaşın kira sözleşmesine okumadan atılan kefil imzası ("sadece bir imza, formalite"; azami tutar ve tarih yazılı olmalı, TBK m. 583) | Planlandı |
+| 2026-11-29 | 19:30 | Video | Dolandırıcılık Dosyası 33: "garantili kazanç" vaat eden yatırım kanalı, şahsi hesaba para, çekim için "vergi" isteme (lisansı SPK listesinden kontrol) | Yayımlandı: https://www.instagram.com/reel/DgVQ4t3hBWu/ |
+| 2026-11-29 | 22:00 | Post (3 görsel) | Kontrol Listesi: değerleme raporunu satıcı getirdiyse satın almadan önce 4 soru | Yayımlandı: https://www.instagram.com/p/DgVijhmFSkR/ |
+| 2026-11-30 | 09:00 | Post (3 görsel) | Nereye Gidilir: ikinci el telefon, 3 soru 3 doğru yer (IMEI → cihazın kendisi; kayıt durumu → e-Devlet IMEI Sorgulama; hat çalışıyor mu → kendi SIM kartınla dene) | Yayımlandı: https://www.instagram.com/p/DgWtzbNiklg/ |
+| 2026-11-30 | 11:30 | Video | Dolandırıcılık Dosyası 34: tapu devrinden önce "bugün paranın tamamını ver, anahtarı al, tapu haftaya" (mülkiyet tescille geçer, TMK m. 705; ödeme ve tapu aynı gün tapu müdürlüğünde) | Yayımlandı: https://www.instagram.com/reel/DgW-vMbB1sd/ |
+| 2026-11-30 | 15:30 | Video | Dolandırıcılık Dosyası 35: arkadaşın kira sözleşmesine okumadan atılan kefil imzası ("sadece bir imza, formalite"; azami tutar ve tarih yazılı olmalı, TBK m. 583) | Yayımlandı: https://www.instagram.com/reel/DgXaObYxbJn/ |
 | 2026-11-30 | 19:30 | Video | Dolandırıcılık Dosyası 36: ikinci el telefon, "kayıtlı, için rahat olsun" diyen ve IMEI'yi yalnızca kutudan gösteren, aceleyle nakit isteyen satıcı (IMEI cihazdan, durum e-Devlet IMEI Sorgulama'dan) | Planlandı |
 | 2026-11-30 | 22:00 | Post (3 görsel) | Kontrol Listesi: kira sözleşmesine kefil olmadan önce 4 soru | Planlandı |
+| 2026-12-01 | 09:00 | Post | Günün Kelimesi: Kira Sözleşmesi (kira sözleşmesi; "hesabım değişti" mesajında ev sahibine bilinen numaradan sor) | Planlandı |
+| 2026-12-01 | 11:30 | Video | Dolandırıcılık Dosyası 37: ev alırken "eşyalar dahil" sözü ("sözüm senettir"; teslimde boş ev; eşya listesi yazılı ve satıcı imzalı, ödemeden önce) | Planlandı |
+| 2026-12-01 | 15:30 | Video | Dolandırıcılık Dosyası 38: bilinmeyen numaradan "ev sahibiyim, hesabım değişti, kirayı oğlumun hesabına at" mesajı (ödemeden önce ev sahibini eski numarasından ara; hesap adını sözleşmeyle karşılaştır) | Planlandı |
+| 2026-12-01 | 19:30 | Video | Dolandırıcılık Dosyası 39: nakliye / evden eve taşıma, yazılı sözleşme olmadan telefonda fiyat, teslimde "nakit ek ücret ver, indirelim" (fiyat, adres, kat yazılı; şirket adı ve fatura) | Planlandı |
+| 2026-12-01 | 22:00 | Post (3 görsel) | Kontrol Listesi: taşınmadan (nakliye) önce eşyayı teslim etmeden 4 soru | Planlandı |
 
 ## Hazır ama henüz paylaşılmadı
 
