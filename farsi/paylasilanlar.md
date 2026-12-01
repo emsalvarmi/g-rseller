@@ -63,13 +63,18 @@
 | 2026-11-30 | 09:00 | Post (3 görsel) | Nereye Gidilir: ikinci el telefon, 3 soru 3 doğru yer (IMEI → cihazın kendisi; kayıt durumu → e-Devlet IMEI Sorgulama; hat çalışıyor mu → kendi SIM kartınla dene) | Yayımlandı: https://www.instagram.com/p/DgWtzbNiklg/ |
 | 2026-11-30 | 11:30 | Video | Dolandırıcılık Dosyası 34: tapu devrinden önce "bugün paranın tamamını ver, anahtarı al, tapu haftaya" (mülkiyet tescille geçer, TMK m. 705; ödeme ve tapu aynı gün tapu müdürlüğünde) | Yayımlandı: https://www.instagram.com/reel/DgW-vMbB1sd/ |
 | 2026-11-30 | 15:30 | Video | Dolandırıcılık Dosyası 35: arkadaşın kira sözleşmesine okumadan atılan kefil imzası ("sadece bir imza, formalite"; azami tutar ve tarih yazılı olmalı, TBK m. 583) | Yayımlandı: https://www.instagram.com/reel/DgXaObYxbJn/ |
-| 2026-11-30 | 19:30 | Video | Dolandırıcılık Dosyası 36: ikinci el telefon, "kayıtlı, için rahat olsun" diyen ve IMEI'yi yalnızca kutudan gösteren, aceleyle nakit isteyen satıcı (IMEI cihazdan, durum e-Devlet IMEI Sorgulama'dan) | Planlandı |
-| 2026-11-30 | 22:00 | Post (3 görsel) | Kontrol Listesi: kira sözleşmesine kefil olmadan önce 4 soru | Planlandı |
-| 2026-12-01 | 09:00 | Post | Günün Kelimesi: Kira Sözleşmesi (kira sözleşmesi; "hesabım değişti" mesajında ev sahibine bilinen numaradan sor) | Planlandı |
-| 2026-12-01 | 11:30 | Video | Dolandırıcılık Dosyası 37: ev alırken "eşyalar dahil" sözü ("sözüm senettir"; teslimde boş ev; eşya listesi yazılı ve satıcı imzalı, ödemeden önce) | Planlandı |
-| 2026-12-01 | 15:30 | Video | Dolandırıcılık Dosyası 38: bilinmeyen numaradan "ev sahibiyim, hesabım değişti, kirayı oğlumun hesabına at" mesajı (ödemeden önce ev sahibini eski numarasından ara; hesap adını sözleşmeyle karşılaştır) | Planlandı |
+| 2026-11-30 | 19:30 | Video | Dolandırıcılık Dosyası 36: ikinci el telefon, "kayıtlı, için rahat olsun" diyen ve IMEI'yi yalnızca kutudan gösteren, aceleyle nakit isteyen satıcı (IMEI cihazdan, durum e-Devlet IMEI Sorgulama'dan) | Yayımlandı: https://www.instagram.com/reel/DgX1uZsgHkq/ |
+| 2026-11-30 | 22:00 | Post (3 görsel) | Kontrol Listesi: kira sözleşmesine kefil olmadan önce 4 soru | Yayımlandı: https://www.instagram.com/p/DgYHjnAiHpZ/ |
+| 2026-12-01 | 09:00 | Post | Günün Kelimesi: Kira Sözleşmesi (kira sözleşmesi; "hesabım değişti" mesajında ev sahibine bilinen numaradan sor) | Yayımlandı: https://www.instagram.com/p/DgZSj5mCAve/ |
+| 2026-12-01 | 11:30 | Video | Dolandırıcılık Dosyası 37: ev alırken "eşyalar dahil" sözü ("sözüm senettir"; teslimde boş ev; eşya listesi yazılı ve satıcı imzalı, ödemeden önce) | Yayımlandı: https://www.instagram.com/reel/DgZjiPbxyUf/ |
+| 2026-12-01 | 15:30 | Video | Dolandırıcılık Dosyası 38: bilinmeyen numaradan "ev sahibiyim, hesabım değişti, kirayı oğlumun hesabına at" mesajı (ödemeden önce ev sahibini eski numarasından ara; hesap adını sözleşmeyle karşılaştır) | Yayımlandı: https://www.instagram.com/reel/DgZ_KaKzKxz/ |
 | 2026-12-01 | 19:30 | Video | Dolandırıcılık Dosyası 39: nakliye / evden eve taşıma, yazılı sözleşme olmadan telefonda fiyat, teslimde "nakit ek ücret ver, indirelim" (fiyat, adres, kat yazılı; şirket adı ve fatura) | Planlandı |
 | 2026-12-01 | 22:00 | Post (3 görsel) | Kontrol Listesi: taşınmadan (nakliye) önce eşyayı teslim etmeden 4 soru | Planlandı |
+| 2026-12-02 | 09:00 | Post (2 görsel) | Doğru mu Yanlış mı: tapu temizse evin hiç borcu yok mu (yanlış; ipotek ve haciz tapuda görünür, aidat ve emlak vergisi borcu görünmez; yönetimden ve belediyeden sor) | Planlandı |
+| 2026-12-02 | 11:30 | Video | Dolandırıcılık Dosyası 40: satıcının "tapu temiz, borç yok" sözü ("tapuda bir şey yazmıyor", "yazıyı sonra gönderirim"; aidat için site yönetiminden yazı, emlak vergisi için belediye; tapu devrinden önce) | Planlandı |
+| 2026-12-02 | 15:30 | Video | Dolandırıcılık Dosyası 41: kiralık evde sözlü "faturalar dahil" sözü ("aramızda kalsın", ikinci ay "kış farklı" diyerek fatura payı isteme; hangi fatura kimde sözleşmeye ya da imzalı eke yazılır) | Planlandı |
+| 2026-12-02 | 19:30 | Video | Dolandırıcılık Dosyası 42: ikinci el dizüstü bilgisayar ilanı, "postaya verdim, önce parayı at, takip kodunu sonra veririm", "üç kişi daha istiyor" (görmeden para yok; uzaktan yalnızca sitenin kendi güvenli ödemesi) | Planlandı |
+| 2026-12-02 | 22:00 | Post (3 görsel) | Kontrol Listesi: internet ilanından ikinci el eşya alırken para göndermeden önce 4 soru | Planlandı |
 
 ## Hazır ama henüz paylaşılmadı
 
