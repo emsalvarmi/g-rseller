@@ -1,5 +1,5 @@
 # Kafede Hukuk — 01.12.2026 açıklamaları (KISA + SESLİ biçim; 30.11 klasöründen taşındı)
-HENÜZ PLANLANMADI: seslendirme isteği 30.11 19:50 TSİ ve 01.12 09:23 TSİ (sabah yedek görevi, b13–b15) yazıldı; iki seferde de çift tıklama istendi, ses gelmedi (01.12 12:35). 01.12 boş kaldı; bu metinler sonraki günlerde aynen kullanılabilir. Karar verisi: `bolumler.py`; diyalog ve seslendirme metni: `kisa.py`.
+HENÜZ PLANLANMADI: seslendirme isteği 30.11 19:50, 01.12 09:23 ve 02.12 10:42 TSİ (sabah yedek görevleri, b13–b15) yazıldı; her seferde çift tıklama istendi, ses gelmedi (02.12 12:35). 01.12 ve 02.12 boş kaldı; bu metinler sonraki günlerde aynen kullanılabilir (açıklamadaki karne satırı ilgili bölümün yayınından önce kontrol edilmeli). Karar verisi: `bolumler.py`; diyalog ve seslendirme metni: `kisa.py`.
 
 ## Bölüm 13 — 09:15 (b13)
 
