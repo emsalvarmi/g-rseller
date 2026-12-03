@@ -67,7 +67,7 @@ Bu kitleyi ilgilendiren yeni bir resmî karar çıktığında (Resmî Gazete, G�
 - [x] Sahte ev sahibi / emlakçı adına "kira hesabı değişti" mesajı: yeni IBAN'ı ev sahibine bilinen numaradan sormadan ödeme — 01.12.2026
 - [x] İkinci el eşya alımında "kargoya verdim, önce ödeme yap" diyen satıcı (ürün görülmeden havale) — 02.12.2026
 - [ ] İkamet randevusu satan aracı: "randevu bulunmuyor, biz hallederiz" (randevu resmî e-ikamet sitesinden alınır) — 30.11.2026'da ATLANDI: randevunun bugün hangi resmî sistemden alındığı (e-ikamet.goc.gov.tr mi, randevu.goc.gov.tr mi) resmî kaynaktan doğrulanamadı; goc.gov.tr'den doğrulanmadan işlemeyin
-- [ ] Kiracıdan sözleşmede yazmayan "çıkış temizlik / boya parası" isteyen ev sahibi (yazılı dayanak ve makbuz sorulmadan ödeme)
+- [x] Kiracıdan sözleşmede yazmayan "çıkış temizlik / boya parası" isteyen ev sahibi (yazılı dayanak ve makbuz sorulmadan ödeme) — 04.12.2026
 - [x] Sosyal medyada "yatırım / kripto danışmanı": kazanç garantisiyle şahsi hesaba para isteme — 29.11.2026
 - [ ] Sahte bilet / tur satışı: sosyal medya hesabından, şahsi hesaba ödeme
 - [x] Ev alırken "ekspertizi biz hallederiz" diyen satıcı tarafı: değerleme raporunu kimin sipariş ettiği sorulmadan güvenmek — 29.11.2026
@@ -79,23 +79,26 @@ Bu kitleyi ilgilendiren yeni bir resmî karar çıktığında (Resmî Gazete, G�
 - [x] Taşınma / nakliye firması: yazılı sözleşme ve fiyat olmadan eşya teslimi, teslimde "ek ücret" isteme — 01.12.2026
 - [x] Kiralık evde "faturalar dahil" sözü: sözleşmede yazmayan sözlü vaat ve sonradan istenen fatura parası — 02.12.2026
 - [x] Ev alırken "eşyalar dahil" sözü: satışa dahil eşyalar yazılı listelenmeden ödeme, teslimde boş ev — 01.12.2026
-- [ ] Ev alırken "tadilat bizden, teslimde yenilenmiş olacak" sözü: yapılacak işler yazılı listelenmeden ödeme
+- [x] Ev alırken "tadilat bizden, teslimde yenilenmiş olacak" sözü: yapılacak işler yazılı listelenmeden ödeme — 04.12.2026
 - [ ] İnternetten "kapıda ödeme" siparişi: paket açılmadan ödeme, içinden başka ürün çıkması
 - [ ] Kiralık evde "sözleşmeyi sonra yaparız, önce taşın" diyen ev sahibi: taşındıktan sonra değişen şartlar
 - [x] Tanıdık aracılığıyla "ucuz uçak bileti": bilet havayolunun kendi sitesinden / rezervasyon koduyla doğrulanmadan ödeme — 03.12.2026
 - [x] Ev alırken otopark / depo "daireyle birlikte" sözü: tapuda ya da yönetim planında yazıp yazmadığı sorulmadan ödeme — 03.12.2026
 - [ ] Kiralık evde ev sahibinin "anahtarın bir kopyası bende kalsın" demesi ve habersiz eve girme (yazılı kural ve teslim tutanağı olmadan)
-- [ ] İkinci el eşya SATARKEN: alıcının "ödeme bağlantısı" göndermesi ve kart bilgisi istemesi (para almak için kart şifresi / SMS kodu gerekmez)
+- [x] İkinci el eşya SATARKEN: alıcının "ödeme bağlantısı" göndermesi ve kart bilgisi istemesi (para almak için kart şifresi / SMS kodu gerekmez) — 04.12.2026
 - [x] GÜNCEL: Taşınmaz satışlarında Güvenli Ödeme Sistemi (1 Aralık 2026'da devreye alındı) ve "sistemin linki bu" tuzağı — 03.12.2026. Not: kullanımın zorunlu mu isteğe bağlı mı olduğu ve ücreti kaynaklarda çelişkili (yönetmelik RG 29.04.2026/33238 ve 01.10.2026/33387 "1 Aralık'ta zorunlu" diyor; TKGM açıklaması "ilk aşamada isteğe bağlı"); resmî metinden doğrulanmadan bu iki noktayı yazmayın
 - [ ] Kiralık evde aidatı kimin ödeyeceği: sözleşmede yazmayan "aidat ev sahibinde" sözü
 - [ ] Sosyal medyada "ucuz otel / günlük kiralık daire" ilanı: yer görülmeden, şahsi hesaba ön ödeme
 - [ ] Ev alırken "kiracı ay sonunda çıkıyor" sözü yerine yazılı tahliye taahhüdü görülmeden ödeme (24.11.2026 kiracılı ev videosunu tekrar etmeden, yalnızca yazılı belge açısından)
 - [ ] İkinci el araç alırken ekspertizi satıcının seçtiği yerde yaptırmak (ekspertiz yerini alıcı seçer)
+- [ ] Kiralık evde arıza / tamir: ev sahibinin "sen yaptır, sonra hesaplaşırız" sözü (yazılı bildirim ve fatura olmadan masraf yapma)
+- [ ] Ev alırken emlakçının "komisyonu elden, makbuzsuz ver, indirim yaparım" teklifi (yetki belgesi ve yazılı hizmet sözleşmesi sorulmadan ödeme)
+- [ ] Sosyal medyada "ucuz ikinci el beyaz eşya / mobilya, garantili" satan hesap: garanti belgesi ve fatura görülmeden ödeme
 Günde üç video için kuyruk yetmez: kuyruk azaldıkça aynı temalardan (tapu ve mülk, ikamet, kira ve ev sahibi, para ve ödeme, vatandaşlık ve yatırım, araç, banka, iş ve çalışma izni, sağlık sigortası, okul kaydı, sahte ilan ve sahte danışman) yeni konular türetip kuyruğa ekleyin. Aynı tuzağı tekrar etmeyin; yalnızca yerleşik ve emin olduğunuz kuralları konu edin.
 
 ## 09:00 postu dönüşümü
 
-19.11 Kelime, 20.11 Kelime (aynı gün 22:00'de Doğru mu Yanlış mı), 21.11 Nereye Gidilir. 22.11 Kelime (Noter). 23.11 Doğru mu Yanlış mı (vekâletname geri alınır mı). 24.11 Nereye Gidilir (abonelikler). 25.11 Kelime (Dekont). 26.11 Doğru mu Yanlış mı (ev alınca kendiliğinden vatandaşlık). 27.11 Nereye Gidilir (ikamet için sağlık sigortası). 28.11 Kelime (Yetki Belgesi). 29.11 Doğru mu Yanlış mı (ev sahibi istediği zaman kirayı artırabilir mi). 30.11 Nereye Gidilir (ikinci el telefon). 01.12 Kelime (Kira Sözleşmesi). 02.12 Doğru mu Yanlış mı (tapu temizse evin borcu yok mu). 03.12 Nereye Gidilir (otopark ve depo daireye mi ait). Sıradaki: 04.12 Günün Kelimesi → 05.12 Doğru mu Yanlış mı → 06.12 Nereye Gidilir.
+19.11 Kelime, 20.11 Kelime (aynı gün 22:00'de Doğru mu Yanlış mı), 21.11 Nereye Gidilir. 22.11 Kelime (Noter). 23.11 Doğru mu Yanlış mı (vekâletname geri alınır mı). 24.11 Nereye Gidilir (abonelikler). 25.11 Kelime (Dekont). 26.11 Doğru mu Yanlış mı (ev alınca kendiliğinden vatandaşlık). 27.11 Nereye Gidilir (ikamet için sağlık sigortası). 28.11 Kelime (Yetki Belgesi). 29.11 Doğru mu Yanlış mı (ev sahibi istediği zaman kirayı artırabilir mi). 30.11 Nereye Gidilir (ikinci el telefon). 01.12 Kelime (Kira Sözleşmesi). 02.12 Doğru mu Yanlış mı (tapu temizse evin borcu yok mu). 03.12 Nereye Gidilir (otopark ve depo daireye mi ait). 04.12 Kelime (Depozito). Sıradaki: 05.12 Doğru mu Yanlış mı → 06.12 Nereye Gidilir → 07.12 Günün Kelimesi.
 
 ## Günün Kelimesi kuyruğu
 
@@ -105,4 +108,5 @@ Günde üç video için kuyruk yetmez: kuyruk azaldıkça aynı temalardan (tapu
 - [x] Dekont = رسید بانکی — 25.11.2026
 - [x] Emlakçı yetki belgesi (Yetki Belgesi) = مجوز مشاور املاک — 28.11.2026
 - [x] Kira sözleşmesi = قرارداد اجاره — 01.12.2026
-- [ ] Yeminli tercüman · Tapu · İskân · Kat mülkiyeti · Kat irtifakı · Vekâletname · Ekspertiz (değerleme) · Kefil · Depozito · Aidat · İkamet izni · Randevu · Haciz · Şerh
+- [x] Depozito = ودیعه‌ی اجاره — 04.12.2026
+- [ ] Yeminli tercüman · Tapu · İskân · Kat mülkiyeti · Kat irtifakı · Vekâletname · Ekspertiz (değerleme) · Kefil · Aidat · İkamet izni · Randevu · Haciz · Şerh
