@@ -1,0 +1,40 @@
+{
+ "konu_tr": "Dil kursuna yazılı sözleşme ve makbuz olmadan peşin yıllık ödeme: kayıt görevlisi 'yıllık kayıtta indirim var, yalnızca bu akşama kadar' der; 'ders yapılmazsa para geri gelir mi' sorusunu 'o zaman bir çaresine bakarız' diye geçiştirir; sözleşme ve makbuz yerine 'adın listede, yeter' der ve parayı kendi şahsi hesabına ister. Beş hafta sonra dersler durur; 'kayıt iade edilmez, makbuzun var mı?' cevabı gelir. Önlem: ödemeden önce yazılı sözleşme (ücret, süre, hangi durumda iade); ödeme yalnızca kurumun hesabına ve makbuzla",
+ "contact": {
+  "name": "آموزشگاهِ زبان · ثبت‌نام",
+  "initial": "آ",
+  "grad": ["#F687B3", "#702459"]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۵۹",
+  "h1": "پولِ یه سال<br>کلاس رو داد.<br><span>یه ماه رفت.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "پولِ یه سال کلاسِ زبانُ یه جا داد. ولی فقط یه ماه کلاس رفت."
+ },
+ "events": [
+  {"type": "in", "text": "ثبت‌نامِ سالانه تخفیف داره. ولی فقط تا امشب.", "time": "۱۹:۱۰"},
+  {"type": "out", "text": "اگه کلاس برگزار نشد، پولم برمی‌گرده؟", "time": "۱۹:۱۳"},
+  {"type": "in", "text": "نگران نباش، اون موقع یه کاریش می‌کنیم.", "time": "۱۹:۱۴"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«یه کاریش می‌کنیم»", "p": "شرطِ برگشتِ پول باید از اول نوشته بشه.", "voice": "نشونهٔ اول: یه کاریشْ میکنیم. شرطِ برگشتِ پول، باید از اول نوشته بشه."},
+  {"type": "out", "text": "قرارداد و رسید می‌دید؟", "time": "۱۹:۱۶"},
+  {"type": "in", "text": "اسمت توی لیسته، کافیه. پول رو به حسابِ خودم بزن.", "time": "۱۹:۱۷"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«به حسابِ خودم»", "p": "شهریه به حسابِ آموزشگاه می‌ره، با رسید.", "voice": "نشونهٔ دوم: به حسابِ خودم. شهریه به حسابِ آموزشگاه میره، اون هم با رسید."},
+  {"type": "skip", "big": "پنج هفته بعد", "small": "درِ کلاس بسته بود"},
+  {"type": "out", "text": "کلاس‌ها تعطیل شده. پولم رو پس بدید.", "time": "۱۰:۳۰"},
+  {"type": "in", "text": "ثبت‌نام برگشت نداره. رسید داری؟", "time": "۱۳:۵۵"}
+ ],
+ "lesson": {
+  "title": "ثبت‌نامِ کلاس؟",
+  "title_voice": "ثبت‌نامِ کلاس؟ سه نکته.",
+  "items": [
+   {"html": "قبل از پول، <b>قرارداد</b> بگیر: مبلغ و مدت", "voice": "قبل از پول، قرارداد بگیر: با مبلغُ مدت."},
+   {"html": "بنویس: پول <b>کِی برمی‌گرده</b>؟", "voice": "توش بنویس: پول کِی برمیگرده؟"},
+   {"html": "فقط به <b>حسابِ آموزشگاه</b>، با رسید", "warn": true, "voice": "پولُ فقط به حسابِ آموزشگاه بده، با رسید."}
+  ]
+ },
+ "end": {
+  "h1": "پولِ یه سال؟<br><span>اول قرارداد.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که کلاس ثبت‌نام می‌کنه",
+  "voice": "پولِ یه سال؟ اول قرارداد. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

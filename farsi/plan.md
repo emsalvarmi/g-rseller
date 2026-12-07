@@ -84,7 +84,7 @@ Bu kitleyi ilgilendiren yeni bir resmî karar çıktığında (Resmî Gazete, G�
 - [ ] Kiralık evde "sözleşmeyi sonra yaparız, önce taşın" diyen ev sahibi: taşındıktan sonra değişen şartlar
 - [x] Tanıdık aracılığıyla "ucuz uçak bileti": bilet havayolunun kendi sitesinden / rezervasyon koduyla doğrulanmadan ödeme — 03.12.2026
 - [x] Ev alırken otopark / depo "daireyle birlikte" sözü: tapuda ya da yönetim planında yazıp yazmadığı sorulmadan ödeme — 03.12.2026
-- [ ] Kiralık evde ev sahibinin "anahtarın bir kopyası bende kalsın" demesi ve habersiz eve girme (yazılı kural ve teslim tutanağı olmadan)
+- [x] Kiralık evde ev sahibinin "anahtarın bir kopyası bende kalsın" demesi ve habersiz eve girme (yazılı kural ve teslim tutanağı olmadan) — 08.12.2026
 - [x] İkinci el eşya SATARKEN: alıcının "ödeme bağlantısı" göndermesi ve kart bilgisi istemesi (para almak için kart şifresi / SMS kodu gerekmez) — 04.12.2026
 - [x] GÜNCEL: Taşınmaz satışlarında Güvenli Ödeme Sistemi (1 Aralık 2026'da devreye alındı) ve "sistemin linki bu" tuzağı — 03.12.2026. Not: kullanımın zorunlu mu isteğe bağlı mı olduğu ve ücreti kaynaklarda çelişkili (yönetmelik RG 29.04.2026/33238 ve 01.10.2026/33387 "1 Aralık'ta zorunlu" diyor; TKGM açıklaması "ilk aşamada isteğe bağlı"); resmî metinden doğrulanmadan bu iki noktayı yazmayın
 - [ ] Kiralık evde aidatı kimin ödeyeceği: sözleşmede yazmayan "aidat ev sahibinde" sözü
@@ -100,18 +100,22 @@ Bu kitleyi ilgilendiren yeni bir resmî karar çıktığında (Resmî Gazete, G�
 - [x] Ev alırken "metrekare" sözü: ilandaki brüt alan ile tapudaki / projedeki alan karşılaştırılmadan fiyat kabul etmek — 07.12.2026
 - [ ] Kiralık evde ev sahibinin "evi satıyorum, hemen çık" baskısı: yazılı bildirim ve sözleşme süresi sorulmadan evi boşaltmak (yalnızca yerleşik kuralla; süre ve rakam yazmadan)
 - [ ] Ev alırken "aidat çok düşük" sözü: güncel aidat tutarı yönetimden yazılı sorulmadan güvenmek
-- [ ] Özel kurs / dil kursu: yazılı sözleşme ve makbuz olmadan peşin yıllık ödeme, "iade olmaz" sözü
+- [x] Özel kurs / dil kursu: yazılı sözleşme ve makbuz olmadan peşin yıllık ödeme, "iade olmaz" sözü — 08.12.2026
 - [x] Sosyal medyada "evden çalış, günlük kazanç" ilanı: işe başlamak için "kayıt / eğitim ücreti" isteyen hesap — 07.12.2026
 - [ ] Kiralık evi tutmadan önce "internet / doğal gaz altyapısı var" sözü: abonelik açılıp açılamayacağı sağlayıcıdan sorulmadan sözleşme imzalamak
-- [ ] Ev alırken "manzara kapanmaz" sözü: önündeki boş arsanın imar durumu belediyeden sorulmadan fiyat kabul etmek
+- [x] Ev alırken "manzara kapanmaz" sözü: önündeki boş arsanın imar durumu belediyeden sorulmadan fiyat kabul etmek — 08.12.2026
 - [ ] İkinci el araçta "borcu yok" sözü: trafik cezası / vergi borcu ve rehin noterde sorulmadan ödeme (22.11 ve 05.12 videolarını tekrar etmeden)
 - [ ] Sosyal medyada "tercüme / evrak işi" yapan hesap: yeminli tercüman olup olmadığı sorulmadan belge ve para gönderme
 - [ ] GÜNCEL ADAYI (06.12.2026'da doğrulanamadı): YÖK'ün uluslararası mezunların kısa dönem ikamet izninin toplam 2 yıla çıkarılabileceğine dair yazısı (yalnızca tek haber kaynağı okunabildi, tarih ve resmî metin yok) ve goc.gov.tr "ikamet izni başvuruları noterlikler üzerinden de yapılmaya başlandı" duyurusu (sayfa açılamadı, tarihi bilinmiyor). Resmî metinden doğrulanmadan işlemeyin
+- [ ] Ev alırken "bina yeni, depreme dayanıklı" sözü: yapı ruhsatı / iskân tarihi belediyeden sorulmadan güvenmek (yalnızca "belgeyi sor" açısından; teknik değerlendirme yapmadan)
+- [ ] Kiralık evde "evcil hayvan sorun olmaz" sözü: sözleşmede ve yönetim planında yazıp yazmadığı sorulmadan taşınmak
+- [ ] İkinci el araçta "sigortası / muayenesi yeni" sözü: belgeler görülmeden ve tarihleri okunmadan ödeme
+- [ ] Spor salonu / üyelik: yazılı sözleşme okunmadan yıllık üyelik ve "iptal edilemez" sözü (süre ve rakam yazmadan)
 Günde üç video için kuyruk yetmez: kuyruk azaldıkça aynı temalardan (tapu ve mülk, ikamet, kira ve ev sahibi, para ve ödeme, vatandaşlık ve yatırım, araç, banka, iş ve çalışma izni, sağlık sigortası, okul kaydı, sahte ilan ve sahte danışman) yeni konular türetip kuyruğa ekleyin. Aynı tuzağı tekrar etmeyin; yalnızca yerleşik ve emin olduğunuz kuralları konu edin.
 
 ## 09:00 postu dönüşümü
 
-19.11 Kelime, 20.11 Kelime (aynı gün 22:00'de Doğru mu Yanlış mı), 21.11 Nereye Gidilir. 22.11 Kelime (Noter). 23.11 Doğru mu Yanlış mı (vekâletname geri alınır mı). 24.11 Nereye Gidilir (abonelikler). 25.11 Kelime (Dekont). 26.11 Doğru mu Yanlış mı (ev alınca kendiliğinden vatandaşlık). 27.11 Nereye Gidilir (ikamet için sağlık sigortası). 28.11 Kelime (Yetki Belgesi). 29.11 Doğru mu Yanlış mı (ev sahibi istediği zaman kirayı artırabilir mi). 30.11 Nereye Gidilir (ikinci el telefon). 01.12 Kelime (Kira Sözleşmesi). 02.12 Doğru mu Yanlış mı (tapu temizse evin borcu yok mu). 03.12 Nereye Gidilir (otopark ve depo daireye mi ait). 04.12 Kelime (Depozito). 05.12 Doğru mu Yanlış mı (kiralık evdeki arızalar hep kiracıya mı ait). 06.12 Nereye Gidilir (site aidatı kime ödenir). 07.12 Kelime (Demirbaş). Sıradaki: 08.12 Doğru mu Yanlış mı → 09.12 Nereye Gidilir → 10.12 Günün Kelimesi.
+19.11 Kelime, 20.11 Kelime (aynı gün 22:00'de Doğru mu Yanlış mı), 21.11 Nereye Gidilir. 22.11 Kelime (Noter). 23.11 Doğru mu Yanlış mı (vekâletname geri alınır mı). 24.11 Nereye Gidilir (abonelikler). 25.11 Kelime (Dekont). 26.11 Doğru mu Yanlış mı (ev alınca kendiliğinden vatandaşlık). 27.11 Nereye Gidilir (ikamet için sağlık sigortası). 28.11 Kelime (Yetki Belgesi). 29.11 Doğru mu Yanlış mı (ev sahibi istediği zaman kirayı artırabilir mi). 30.11 Nereye Gidilir (ikinci el telefon). 01.12 Kelime (Kira Sözleşmesi). 02.12 Doğru mu Yanlış mı (tapu temizse evin borcu yok mu). 03.12 Nereye Gidilir (otopark ve depo daireye mi ait). 04.12 Kelime (Depozito). 05.12 Doğru mu Yanlış mı (kiralık evdeki arızalar hep kiracıya mı ait). 06.12 Nereye Gidilir (site aidatı kime ödenir). 07.12 Kelime (Demirbaş). 08.12 Doğru mu Yanlış mı (ev sahibi istediği zaman kiralık eve girebilir mi). Sıradaki: 09.12 Nereye Gidilir → 10.12 Günün Kelimesi → 11.12 Doğru mu Yanlış mı.
 
 ## Günün Kelimesi kuyruğu
 
