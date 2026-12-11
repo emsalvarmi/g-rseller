@@ -1,0 +1,98 @@
+{
+ "konu_tr": "Ev alırken 'bina yeni' sözü: malik dış cephesi yenilenmiş eski binayı 'yeni' diye satar, yapım yılı sorulunca 'görünüşünden belli' der, yapı ruhsatı ve iskân belgesini 'bende yok, gerek de yok' diye göstermez. Alımdan üç ay sonra belediyeden gelen cevap: bina yirmi yıllık. Malik: 'cephe yeni, kastettiğim buydu'. Önlem: binanın yapım yılını ilandan ya da görünüşten değil, yapı ruhsatı ve iskân belgesinin tarihinden oku (belgeler belediyede). Teknik / deprem değerlendirmesi yapılmaz; yalnızca 'belgeyi sor'",
+ "contact": {
+  "name": "مالک · آپارتمانِ «نوساز»",
+  "initial": "م",
+  "grad": [
+   "#68D391",
+   "#22543D"
+  ]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۶۰",
+  "h1": "گفتن<br><span>نوسازه.</span><br>بیست سالش بود.",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "گفتن ساختمون نوسازه. ولی بیست سالِش بود."
+ },
+ "events": [
+  {
+   "type": "in",
+   "text": "ساختمون نوسازه. نما رو ببین، برق می‌زنه.",
+   "time": "۱۱:۰۵"
+  },
+  {
+   "type": "out",
+   "text": "چه سالی ساخته شده؟ مدرکش هست؟",
+   "time": "۱۱:۰۸"
+  },
+  {
+   "type": "in",
+   "text": "تازه‌ست دیگه. از ظاهرش معلومه.",
+   "time": "۱۱:۰۹"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۱",
+   "h": "«از ظاهرش معلومه»",
+   "p": "نمای تازه، سنِ ساختمون رو نشون نمی‌ده.",
+   "voice": "نشونهٔ اول: از ظاهرش معلومه. نمایِ تازه، سنِ ساختمونُ نشون نِمیده."
+  },
+  {
+   "type": "out",
+   "text": "پروانه‌ی ساخت و ایسکان رو می‌فرستید؟",
+   "time": "۱۱:۱۲"
+  },
+  {
+   "type": "in",
+   "text": "اون کاغذها دستِ من نیست. لازم هم نیست.",
+   "time": "۱۱:۱۴"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۲",
+   "h": "«کاغذ لازم نیست»",
+   "p": "تاریخِ ساخت توی مدارکِ شهرداریه، نه توی آگهی.",
+   "voice": "نشونهٔ دوم: کاغذ لازم نیست. تاریخِ ساخت توی مدارکِ شهرداریه، نه توی آگهی."
+  },
+  {
+   "type": "skip",
+   "big": "سه ماه بعد",
+   "small": "جوابِ شهرداری اومد"
+  },
+  {
+   "type": "out",
+   "text": "شهرداری می‌گه ساختمون بیست سالشه!",
+   "time": "۱۴:۳۰"
+  },
+  {
+   "type": "in",
+   "text": "خب نما نوئه. منظورم همین بود.",
+   "time": "۱۷:۵۰"
+  }
+ ],
+ "lesson": {
+  "title": "ساختمونِ «نوساز»؟",
+  "title_voice": "ساختمونِ نوساز؟ سه نکته.",
+  "items": [
+   {
+    "html": "بپرس: <b>چه سالی</b> ساخته شده؟",
+    "voice": "بپرس: چه سالی ساخته شده؟"
+   },
+   {
+    "html": "تاریخِ <b>پروانه و ایسکان</b> رو روی کاغذ ببین",
+    "voice": "تاریخِ پروانهٔ ساخت و ایسْکانُ، روی کاغذ ببین."
+   },
+   {
+    "html": "به <b>رنگِ نما</b> اعتماد نکن",
+    "warn": true,
+    "voice": "به رنگِ نما اعتماد نکن."
+   }
+  ],
+  "src": "پروانه‌ی ساخت = Yapı ruhsatı · ایسکان = İskân"
+ },
+ "end": {
+  "h1": "نوساز؟<br><span>تاریخش رو ببین.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که خونه می‌خره",
+  "voice": "نوساز؟ تاریخِشُ ببین. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}
