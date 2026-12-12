@@ -99,10 +99,10 @@ Bu kitleyi ilgilendiren yeni bir resmî karar çıktığında (Resmî Gazete, G�
 - [x] İkinci el araçta "kilometresi düşük" sözü: servis kayıtları ve muayene geçmişi sorulmadan güvenmek — 12.12.2026
 - [x] Ev alırken "metrekare" sözü: ilandaki brüt alan ile tapudaki / projedeki alan karşılaştırılmadan fiyat kabul etmek — 07.12.2026
 - [ ] Kiralık evde ev sahibinin "evi satıyorum, hemen çık" baskısı: yazılı bildirim ve sözleşme süresi sorulmadan evi boşaltmak (yalnızca yerleşik kuralla; süre ve rakam yazmadan)
-- [ ] Ev alırken "aidat çok düşük" sözü: güncel aidat tutarı yönetimden yazılı sorulmadan güvenmek
+- [x] Ev alırken "aidat çok düşük" sözü: güncel aidat tutarı yönetimden yazılı sorulmadan güvenmek — 13.12.2026
 - [x] Özel kurs / dil kursu: yazılı sözleşme ve makbuz olmadan peşin yıllık ödeme, "iade olmaz" sözü — 08.12.2026
 - [x] Sosyal medyada "evden çalış, günlük kazanç" ilanı: işe başlamak için "kayıt / eğitim ücreti" isteyen hesap — 07.12.2026
-- [ ] Kiralık evi tutmadan önce "internet / doğal gaz altyapısı var" sözü: abonelik açılıp açılamayacağı sağlayıcıdan sorulmadan sözleşme imzalamak
+- [x] Kiralık evi tutmadan önce "internet / doğal gaz altyapısı var" sözü: abonelik açılıp açılamayacağı sağlayıcıdan sorulmadan sözleşme imzalamak — 13.12.2026 (yalnızca internet açısından)
 - [x] Ev alırken "manzara kapanmaz" sözü: önündeki boş arsanın imar durumu belediyeden sorulmadan fiyat kabul etmek — 08.12.2026
 - [ ] İkinci el araçta "borcu yok" sözü: trafik cezası / vergi borcu ve rehin noterde sorulmadan ödeme (22.11 ve 05.12 videolarını tekrar etmeden)
 - [ ] Sosyal medyada "tercüme / evrak işi" yapan hesap: yeminli tercüman olup olmadığı sorulmadan belge ve para gönderme
@@ -113,13 +113,16 @@ Bu kitleyi ilgilendiren yeni bir resmî karar çıktığında (Resmî Gazete, G�
 - [ ] Ev alırken "asansör / ısıtma yeni yapıldı" sözü: yapılan işin faturası ya da yönetimin yazısı görülmeden güvenmek
 - [ ] Kiralık evde "eşyalar yakında gelecek" sözü: eksik eşyanın hangi tarihe kadar geleceği sözleşmeye yazılmadan taşınmak
 - [ ] İkinci el araçta "tek sahibinden, kazasız" sözü: hasar kaydı ve kendi seçtiğin ekspertiz olmadan güvenmek (05.12 ve 12.12 videolarını tekrar etmeden; yalnızca yerleşik kuralla)
-- [ ] Sosyal medyada "ev temizliği / tadilat ustası": iş ve fiyat yazılmadan peşin ödeme
+- [x] Sosyal medyada "ev temizliği / tadilat ustası": iş ve fiyat yazılmadan peşin ödeme — 13.12.2026 (boya ustası)
 - [ ] Spor salonu / üyelik: yazılı sözleşme okunmadan yıllık üyelik ve "iptal edilemez" sözü (süre ve rakam yazmadan)
+- [ ] Ev alırken "komşular çok sakin / bina sessiz" sözü: evi günün farklı saatlerinde görmeden ve yöneticiye sormadan fiyat kabul etmek
+- [ ] Kiralık evde "kombi / klima yeni, sorunsuz" sözü: teslimde çalıştırıp denemeden ve teslim tutanağına yazmadan anahtar almak
+- [ ] İkinci el araçta satıcının "ruhsat sahibi akrabam, ben satıyorum" demesi: ruhsat sahibi notere gelmeden ya da vekâletname görülmeden ödeme (22.11 videosunu tekrar etmeden)
 Günde üç video için kuyruk yetmez: kuyruk azaldıkça aynı temalardan (tapu ve mülk, ikamet, kira ve ev sahibi, para ve ödeme, vatandaşlık ve yatırım, araç, banka, iş ve çalışma izni, sağlık sigortası, okul kaydı, sahte ilan ve sahte danışman) yeni konular türetip kuyruğa ekleyin. Aynı tuzağı tekrar etmeyin; yalnızca yerleşik ve emin olduğunuz kuralları konu edin.
 
 ## 09:00 postu dönüşümü
 
-19.11 Kelime, 20.11 Kelime (aynı gün 22:00'de Doğru mu Yanlış mı), 21.11 Nereye Gidilir. 22.11 Kelime (Noter). 23.11 Doğru mu Yanlış mı (vekâletname geri alınır mı). 24.11 Nereye Gidilir (abonelikler). 25.11 Kelime (Dekont). 26.11 Doğru mu Yanlış mı (ev alınca kendiliğinden vatandaşlık). 27.11 Nereye Gidilir (ikamet için sağlık sigortası). 28.11 Kelime (Yetki Belgesi). 29.11 Doğru mu Yanlış mı (ev sahibi istediği zaman kirayı artırabilir mi). 30.11 Nereye Gidilir (ikinci el telefon). 01.12 Kelime (Kira Sözleşmesi). 02.12 Doğru mu Yanlış mı (tapu temizse evin borcu yok mu). 03.12 Nereye Gidilir (otopark ve depo daireye mi ait). 04.12 Kelime (Depozito). 05.12 Doğru mu Yanlış mı (kiralık evdeki arızalar hep kiracıya mı ait). 06.12 Nereye Gidilir (site aidatı kime ödenir). 07.12 Kelime (Demirbaş). 08.12 Doğru mu Yanlış mı (ev sahibi istediği zaman kiralık eve girebilir mi). 09–11.12 için içerik üretilmedi (boş). 12.12 Nereye Gidilir (ikinci el aracın gerçek kilometresi). Sıradaki: 13.12 Günün Kelimesi → 14.12 Doğru mu Yanlış mı → 15.12 Nereye Gidilir.
+19.11 Kelime, 20.11 Kelime (aynı gün 22:00'de Doğru mu Yanlış mı), 21.11 Nereye Gidilir. 22.11 Kelime (Noter). 23.11 Doğru mu Yanlış mı (vekâletname geri alınır mı). 24.11 Nereye Gidilir (abonelikler). 25.11 Kelime (Dekont). 26.11 Doğru mu Yanlış mı (ev alınca kendiliğinden vatandaşlık). 27.11 Nereye Gidilir (ikamet için sağlık sigortası). 28.11 Kelime (Yetki Belgesi). 29.11 Doğru mu Yanlış mı (ev sahibi istediği zaman kirayı artırabilir mi). 30.11 Nereye Gidilir (ikinci el telefon). 01.12 Kelime (Kira Sözleşmesi). 02.12 Doğru mu Yanlış mı (tapu temizse evin borcu yok mu). 03.12 Nereye Gidilir (otopark ve depo daireye mi ait). 04.12 Kelime (Depozito). 05.12 Doğru mu Yanlış mı (kiralık evdeki arızalar hep kiracıya mı ait). 06.12 Nereye Gidilir (site aidatı kime ödenir). 07.12 Kelime (Demirbaş). 08.12 Doğru mu Yanlış mı (ev sahibi istediği zaman kiralık eve girebilir mi). 09–11.12 için içerik üretilmedi (boş). 12.12 Nereye Gidilir (ikinci el aracın gerçek kilometresi). 13.12 Kelime (Aidat). Sıradaki: 14.12 Doğru mu Yanlış mı → 15.12 Nereye Gidilir → 16.12 Günün Kelimesi.
 
 ## Günün Kelimesi kuyruğu
 
@@ -131,4 +134,5 @@ Günde üç video için kuyruk yetmez: kuyruk azaldıkça aynı temalardan (tapu
 - [x] Kira sözleşmesi = قرارداد اجاره — 01.12.2026
 - [x] Depozito = ودیعه‌ی اجاره — 04.12.2026
 - [x] Demirbaş = وسایلِ خانه (eşyalı kiralık ev) — 07.12.2026
-- [ ] Yeminli tercüman · Tapu · İskân · Kat mülkiyeti · Kat irtifakı · Vekâletname · Ekspertiz (değerleme) · Kefil · Aidat · İkamet izni · Randevu · Haciz · Şerh
+- [x] Aidat = شارژ ساختمان — 13.12.2026
+- [ ] Yeminli tercüman · Tapu · İskân · Kat mülkiyeti · Kat irtifakı · Vekâletname · Ekspertiz (değerleme) · Kefil · İkamet izni · Randevu · Haciz · Şerh
