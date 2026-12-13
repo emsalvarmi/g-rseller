@@ -1,0 +1,36 @@
+{
+ "konu_tr": "Ev alırken 'mahalle çok sakin, bina sessiz' sözü: malik evi yalnızca sabah saatinde gösterir ('akşamları evde değilim, yalnızca sabah gel'), komşulara sormak istenince 'gerek yok, rahatsız etme, ben söylüyorum ya' der. Taşındıktan sonraki ilk cumartesi gecesi alt kattaki kafeden gece yarısına kadar müzik gelir; malik 'sabah gördün, beğendin, bir şey saklamadım' der. Önlem: evi günün farklı saatlerinde (sabah, akşam, hafta sonu) gör, komşuya ya da yöneticiye sor; tek ziyaretle fiyat kabul etme",
+ "contact": {"name": "مالک · واحدِ طبقه‌ی دوم", "initial": "م", "grad": ["#63B3ED", "#2A4365"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۶۶",
+  "h1": "صبح دید،<br>آروم بود.<br><span>شب نبود.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "خونه رُ صبح دید، آروم بود. شب، یه خونهٔ دیگه بود."
+ },
+ "events": [
+  {"type": "in", "text": "محله‌ی خیلی آرومیه. صدا از هیچ‌جا نمیاد.", "time": "۱۱:۱۰"},
+  {"type": "out", "text": "می‌شه یه بار هم شب بیام ببینم؟", "time": "۱۱:۱۳"},
+  {"type": "in", "text": "شب‌ها خونه نیستم. فقط صبح‌ها بیا.", "time": "۱۱:۱۴"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«فقط صبح‌ها بیا»", "p": "خونه توی هر ساعت یه جوره. یه بازدید کافی نیست.", "voice": "نشونهٔ اول: فقط صبح‌ها بیا. خونه، توی هر ساعت یه جوره. یه بازدید کافی نیست."},
+  {"type": "out", "text": "پس از همسایه‌ها می‌پرسم شب‌ها چطوره.", "time": "۱۱:۱۷"},
+  {"type": "in", "text": "لازم نیست، مزاحمشون نشو. من که دارم می‌گم.", "time": "۱۱:۱۸"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«من که دارم می‌گم»", "p": "فروشنده می‌خواد بفروشه. از کسی بپرس که اونجا زندگی می‌کنه.", "voice": "نشونهٔ دوم: من که دارم میگم. فروشنده میخواد بفروشه. از کسی بپرس که اونجا زندگی میکنه."},
+  {"type": "skip", "big": "اولین شنبه‌شب", "small": "کافه‌ی طبقه‌ی پایین تازه شلوغ شده"},
+  {"type": "out", "text": "تا نصفه‌شب صدای موسیقی میاد! نگفته بودید.", "time": "۰۰:۴۰"},
+  {"type": "in", "text": "شما صبح دیدی و پسندیدی. من چیزی قایم نکردم.", "time": "۰۹:۱۵"}
+ ],
+ "lesson": {
+  "title": "خونه‌ی آروم می‌خوای؟",
+  "title_voice": "دنبالِ خونهٔ آرومی؟ سه نکته.",
+  "items": [
+   {"html": "خونه رو <b>صبح، شب و آخرِ هفته</b> ببین", "voice": "خونه رُ صبح، شب، و آخِرِ هفته ببین."},
+   {"html": "از <b>همسایه یا مدیرِ ساختمون</b> بپرس", "voice": "از همسایه یا مدیرِ ساختمون بپرس."},
+   {"html": "با <b>یه بازدید</b>، قیمت رو قبول نکن", "warn": true, "voice": "با یه بازدید، قیمتُ قبول نکن."}
+  ]
+ },
+ "end": {
+  "h1": "یه بار دیدن،<br><span>کافی نیست.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که خونه می‌خره",
+  "voice": "یه بار دیدن، کافی نیست. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

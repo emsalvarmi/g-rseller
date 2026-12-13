@@ -1,0 +1,92 @@
+{
+ "konu_tr": "GÜNCEL: İçişleri Bakanı 13.12.2026'da duyurdu: uluslararası öğrenciler öğrenci ikamet izni UZATMA başvurusunu Göç İdaresi'nin GöçBil mobil uygulamasından yapabilecek (Online İşlemler > İkamet İzni İşlemleri > Öğrenci İkamet İzni Uzatma Başvurusu); fiziki belge teslimi için kuruma gitmek gerekmiyor, ödeme çevrim içi, kart PTT ile adrese geliyor; sorular için YİMER 157. Kaynak: AA 13.12.2026, DHA/Milliyet 13.12.2026. Tuzak: 'uzatmayı ben yaparım, ücreti bana ver / şifreni ver' diyen aracı. Önlem: başvuruyu resmî uygulamadan kendin yap, şifre ve SMS kodunu kimseye verme. Yalnızca UZATMA; ilk başvuru, başlangıç tarihi, il ve tutar haberde yok, içerikte de YOK",
+ "contact": {
+  "name": "واسطه · تمدیدِ اقامتِ دانشجویی",
+  "initial": "و",
+  "grad": [
+   "#4FD1C5",
+   "#234E52"
+  ]
+ },
+ "intro": {
+  "tag": "خبرِ تازه · اقامت",
+  "h1": "تمدیدِ اقامتِ<br>دانشجویی،<br><span>با موبایل.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "خبرِ تازه برای دانشجوها: تمدیدِ اقامتِ دانشجویی، حالا با موبایل هم میشه."
+ },
+ "events": [
+  {
+   "type": "in",
+   "text": "اقامتِ دانشجوییت داره تموم می‌شه؟ تمدیدش با من.",
+   "time": "۱۳:۰۵"
+  },
+  {
+   "type": "out",
+   "text": "مگه نگفتن تمدید با اپِ GöçBil هم می‌شه؟",
+   "time": "۱۳:۰۸"
+  },
+  {
+   "type": "in",
+   "text": "اون سخته. هزینه رو بریز برای من، خودم انجام می‌دم.",
+   "time": "۱۳:۰۹"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۱",
+   "h": "«هزینه رو بریز برای من»",
+   "p": "طبقِ خبر، پرداخت آنلاینه و موقعِ خودِ درخواست. نه به حسابِ یه آدم.",
+   "voice": "نشونهٔ اول: هزینه رُ بریز برای من. طبق خبر، پرداخت آنلاینه، و موقعِ خودِ درخواست. نه به حسابِ یه آدم."
+  },
+  {
+   "type": "out",
+   "text": "نه، خودم توی اپ انجامش می‌دم.",
+   "time": "۱۳:۱۲"
+  },
+  {
+   "type": "in",
+   "text": "پس رمز و کدِ پیامکت رو بده، من برات وارد می‌شم.",
+   "time": "۱۳:۱۳"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۲",
+   "h": "«رمزت رو بده»",
+   "p": "رمز و کدِ پیامکی فقط مالِ خودته. به هیچ‌کس نده.",
+   "voice": "نشونهٔ دوم: رَمزِتُ بده. رمز و کدِ پیامکی، فقط مالِ خودِته. به هیچ‌کس نده."
+  },
+  {
+   "type": "out",
+   "text": "رمزم رو به کسی نمی‌دم. سؤال داشتم، به ۱۵۷ زنگ می‌زنم.",
+   "time": "۱۳:۱۶",
+   "unread": true
+  },
+  {
+   "type": "status"
+  }
+ ],
+ "lesson": {
+  "title": "تمدیدِ اقامتِ دانشجویی",
+  "title_voice": "تمدیدِ اقامتِ دانشجویی. سه نکته.",
+  "items": [
+   {
+    "html": "درخواستِ تمدید، از <b>اپِ GöçBil</b>",
+    "voice": "درخواستِ تمدید، از اَپِ گوچ‌بیل هم میشه."
+   },
+   {
+    "html": "پرداخت <b>آنلاین</b>؛ کارت با <b>پست</b> میاد",
+    "voice": "پرداخت آنلاینه، و کارت با پست میاد."
+   },
+   {
+    "html": "رمز و پول رو به <b>واسطه</b> نده",
+    "warn": true,
+    "voice": "رمز و پولُ به واسطه نده. سؤال داشتی، صدُ پنجاهُ هفتُ بگیر."
+   }
+  ],
+  "src": "منبع: وزیر کشور ترکیه (۱۳ دسامبر ۲۰۲۶) · AA، DHA"
+ },
+ "end": {
+  "h1": "اپِ رسمی،<br><span>دستِ خودت.</span>",
+  "cta": "این خبر رو بفرست<br>برای یه دانشجو",
+  "voice": "قبل از پرداخت، بپرس. ترکیهٔ بدونِ تله. برای خبرهایِ تازه، دنبال کن."
+ }
+}
