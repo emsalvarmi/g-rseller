@@ -1,0 +1,36 @@
+{
+ "konu_tr": "Ev alırken 'asansör ve kalorifer yeni yapıldı, yeni gibi' sözü: emlakçı fatura göstermez ('fatura bende değil, için rahat olsun'), yöneticiye sormak istenince acele ettirir ('yönetici cevap verene kadar ev satılır, bugün karar ver'). Altı hafta sonra yöneticiden yazı gelir: asansör değişecek, yeni malik de payına katılacak; emlakçı 'tamir edildi dedim, değişti demedim' der. Önlem: yapılan işin faturasını iste, yöneticiye yakında büyük bir masraf olup olmadığını sor; belge olmadan 'yeni' için fazla ödeme",
+ "contact": {"name": "مشاور املاک · واحدِ طبقه‌ی ششم", "initial": "م", "grad": ["#F6AD55", "#7B341E"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۶۸",
+  "h1": "خونه رو خرید.<br>شش هفته بعد،<br><span>پولِ آسانسور.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "خونه رُ خرید. شش هفته بعد، پولِ آسانسور هم اومد."
+ },
+ "events": [
+  {"type": "in", "text": "آسانسور و شوفاژ رو تازه درست کردن. مثلِ نو.", "time": "۱۰:۲۰"},
+  {"type": "out", "text": "چه خوب. فاکتوری از این کار هست؟", "time": "۱۰:۲۳"},
+  {"type": "in", "text": "فاکتور دستِ من نیست. ولی خیالت راحت.", "time": "۱۰:۲۴"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«مثلِ نو»", "p": "کاری که انجام شده، فاکتور داره. «مثلِ نو» مدرک نیست.", "voice": "نشونهٔ اول: مثلِ نو. کاری که انجام شده، فاکتور داره. مثلِ نو، مدرک نیست."},
+  {"type": "out", "text": "پس از مدیرِ ساختمون می‌پرسم.", "time": "۱۰:۲۷"},
+  {"type": "in", "text": "تا مدیر جواب بده، خونه فروش رفته. امروز تصمیم بگیر.", "time": "۱۰:۲۸"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«امروز تصمیم بگیر»", "p": "عجله برای اینه که نپرسی. اول از مدیر بپرس.", "voice": "نشونهٔ دوم: امروز تصمیم بگیر. عجله برای اینه که نپرسی. اول از مدیر بپرس."},
+  {"type": "skip", "big": "شش هفته بعد", "small": "نامه‌ی مدیرِ ساختمون رسید"},
+  {"type": "out", "text": "مدیر نوشته آسانسور باید عوض بشه! سهمِ من هم هست.", "time": "۱۸:۰۵"},
+  {"type": "in", "text": "من گفتم درست کردن. نگفتم عوض کردن.", "time": "۲۰:۴۰"}
+ ],
+ "lesson": {
+  "title": "می‌گن «تازه درست شده»؟",
+  "title_voice": "میگن تازه درست شده؟ سه نکته.",
+  "items": [
+   {"html": "<b>فاکتورِ کار</b> رو بخواه", "voice": "فاکتورِ کارُ بخواه."},
+   {"html": "از <b>مدیرِ ساختمون</b> بپرس:<br>خرجِ بزرگی توی راهه؟", "voice": "از مدیرِ ساختمون بپرس: خرجِ بزرگی توی راهه؟"},
+   {"html": "بدونِ مدرک، برای «نو» <b>پولِ بیشتر نده</b>", "warn": true, "voice": "بدونِ مدرک، برای نو، پولِ بیشتر نده."}
+  ]
+ },
+ "end": {
+  "h1": "«مثلِ نو»،<br><span>فاکتور نیست.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که خونه می‌خره",
+  "voice": "مثلِ نو، فاکتور نیست. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}
