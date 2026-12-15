@@ -1,0 +1,36 @@
+{
+ "konu_tr": "Sosyal medyada 'resmî tercüme, yarı fiyatına, yarın teslim' diyen hesap: alıcı yeminli tercüman olup olmadığını ve hangi noterle çalıştığını sorar, hesap 'mührümüz var, her yerde kabul edilir' der; önce belgeyi isteyen kuruma sormak isteyince 'vakit kaybetme, parayı at, belgenin aslını da gönder' der. On gün sonra kurum tercümeyi kabul etmez (noter onayı yok); hesap 'biz tercüme ettik, onay sana ait' der. Önlem: ödemeden önce belgeyi isteyen kuruma hangi tercümeyi kabul ettiğini sor; tercümanın hangi noterle çalıştığını sor; belgenin aslını tanımadığın hesaba gönderme",
+ "contact": {"name": "صفحه‌ی ترجمه‌ی مدارک", "initial": "ت", "grad": ["#76E4F7", "#065666"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۷۳",
+  "h1": "ترجمه‌ی «رسمی»<br>گرفت.<br><span>اداره قبولش نکرد.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "ترجمهٔ رسمی گرفت. اداره قبولِش نکرد."
+ },
+ "events": [
+  {"type": "in", "text": "ترجمه‌ی رسمیِ مدارک، نصفِ قیمت. فردا تحویل.", "time": "۲۰:۱۰"},
+  {"type": "out", "text": "مترجمِ قسم‌خورده‌این؟ با کدوم نوتر کار می‌کنین؟", "time": "۲۰:۱۳"},
+  {"type": "in", "text": "مُهر داریم. همه‌جا قبول می‌کنن.", "time": "۲۰:۱۴"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«همه‌جا قبول می‌کنن»", "p": "قبول یا رد با اداره‌ست، نه با مترجم.", "voice": "نشونهٔ اول: همه‌جا قبول میکنن. قبول یا رد با اِدارَست، نه با مترجم."},
+  {"type": "out", "text": "پس اول از اداره بپرسم چه ترجمه‌ای می‌خوان.", "time": "۲۰:۱۷"},
+  {"type": "in", "text": "وقت تلف نکن. پول رو بریز، اصلِ مدرک رو هم بفرست.", "time": "۲۰:۱۸"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«وقت تلف نکن»", "p": "پرسیدن یه روز وقت می‌گیره؛ ترجمه‌ی ردشده، پول و وقت.", "voice": "نشونهٔ دوم: وقت تلف نکن. پرسیدن یه روز وقت میگیره؛ ترجمهٔ رد شده، هم پول، هم وقت."},
+  {"type": "skip", "big": "ده روز بعد", "small": "جلوی باجه‌ی اداره"},
+  {"type": "out", "text": "اداره ترجمه رو قبول نکرد! می‌گن تأییدِ نوتر نداره.", "time": "۱۰:۴۰"},
+  {"type": "in", "text": "ما ترجمه کردیم. تأییدش با خودته.", "time": "۱۷:۵۵"}
+ ],
+ "lesson": {
+  "title": "قبل از ترجمه‌ی مدارک",
+  "title_voice": "قبل از ترجمهٔ مدارک، سه نکته.",
+  "items": [
+   {"html": "اول از <b>همون اداره</b> بپرس:<br>چه ترجمه‌ای قبول می‌کنه؟", "voice": "اول از همون اداره بپرس: چه ترجمه‌ای قبول میکنه؟"},
+   {"html": "بپرس مترجم<br><b>با کدوم نوتر</b> کار می‌کنه", "voice": "بپرس مترجم با کدوم نُتِر کار میکنه."},
+   {"html": "<b>اصلِ مدرک</b> رو برای<br>صفحه‌ی ناشناس نفرست", "warn": true, "voice": "اصلِ مدرکُ برای صفحهٔ ناشناس نَفرِست."}
+  ]
+ },
+ "end": {
+  "h1": "اول اداره،<br><span>بعد مترجم.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که مدرک ترجمه می‌کنه",
+  "voice": "اول اداره، بعد مترجم. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

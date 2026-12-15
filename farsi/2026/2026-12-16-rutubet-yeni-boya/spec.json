@@ -1,0 +1,36 @@
+{
+ "konu_tr": "Kiralık evde 'yeni boyandı, temiz, rutubet yok' sözü: kiracı dolabın arkasına ve tavan köşesine bakmak ister, ev sahibi 'dolap ağır, oynatma, her yer boyandı' der; koku sorulunca 'boya kokusu, fotoğrafa ne gerek var, bana güvenmiyor musun' der. Bir ay sonra dolabın arkasındaki duvar küflenir, giysiler kokar; ev sahibi 'ev sağlamdı, sen havalandırmıyorsun' der. Önlem: imzadan önce dolabın arkasına, tavan köşelerine ve dolap içlerine bak; ilk gün duvarların fotoğrafını çek; rutubet gördüysen imzadan önce sözleşmeye yazdır",
+ "contact": {"name": "صاحب‌خونه · واحدِ همکف", "initial": "ص", "grad": ["#68D391", "#22543D"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۷۲",
+  "h1": "دیوارها<br>تازه رنگ شده بود.<br><span>یه ماه بعد، کپک.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "دیوارا تازه رنگ شده بود. یه ماه بعد، کپک زد."
+ },
+ "events": [
+  {"type": "in", "text": "خونه رو تازه رنگ کردم. تمیز و بدونِ نم.", "time": "۱۱:۰۵"},
+  {"type": "out", "text": "پشتِ کمد و گوشه‌ی سقف رو هم ببینم؟", "time": "۱۱:۰۸"},
+  {"type": "in", "text": "کمد سنگینه، جابه‌جاش نکن. همه‌جا رنگ شده.", "time": "۱۱:۰۹"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«همه‌جا رنگ شده»", "p": "رنگِ تازه، نم رو چند هفته قایم می‌کنه.", "voice": "نشونهٔ اول: همه‌جا رنگ شده. رنگِ تازه، نمُ چند هفته قایم میکنه."},
+  {"type": "out", "text": "این بو، بوی نم نیست؟ از دیوارها عکس بگیرم.", "time": "۱۱:۱۲"},
+  {"type": "in", "text": "بوی رنگه. عکس برای چی؟ به من اعتماد نداری؟", "time": "۱۱:۱۳"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«عکس برای چی؟»", "p": "عکسِ روزِ اول نشون می‌ده نم از قبل بوده.", "voice": "نشونهٔ دوم: عکس برای چی؟ عکسِ روزِ اول نشون میده نم از قبل بوده."},
+  {"type": "skip", "big": "یه ماه بعد", "small": "پشتِ کمد، دیوار سیاه شده"},
+  {"type": "out", "text": "دیوارِ پشتِ کمد کپک زده. لباس‌ها هم بو گرفتن.", "time": "۱۹:۲۰"},
+  {"type": "in", "text": "خونه سالم بود. تو پنجره رو باز نمی‌کنی.", "time": "۲۱:۴۵"}
+ ],
+ "lesson": {
+  "title": "خونه تازه رنگ شده؟",
+  "title_voice": "خونه تازه رنگ شده؟ سه نکته.",
+  "items": [
+   {"html": "<b>پشتِ کمد</b>، گوشه‌ی سقف و<br>توی کمدها رو ببین", "voice": "پشتِ کمد، گوشهٔ سقف و توی کمدها رُ ببین."},
+   {"html": "روزِ اول از دیوارها<br><b>عکس بگیر</b>", "voice": "روزِ اول از دیوارها عکس بگیر."},
+   {"html": "نم دیدی؟ <b>قبل از امضا</b><br>توی قرارداد بنویس", "warn": true, "voice": "نم دیدی؟ قبل از امضا توی قرارداد بنویس."}
+  ]
+ },
+ "end": {
+  "h1": "پشتِ رنگ رو<br><span>هم ببین.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که خونه اجاره می‌کنه",
+  "voice": "پشتِ رنگُ هم ببین. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

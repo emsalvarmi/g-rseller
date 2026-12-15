@@ -105,7 +105,7 @@ Bu kitleyi ilgilendiren yeni bir resmî karar çıktığında (Resmî Gazete, G�
 - [x] Kiralık evi tutmadan önce "internet / doğal gaz altyapısı var" sözü: abonelik açılıp açılamayacağı sağlayıcıdan sorulmadan sözleşme imzalamak — 13.12.2026 (yalnızca internet açısından)
 - [x] Ev alırken "manzara kapanmaz" sözü: önündeki boş arsanın imar durumu belediyeden sorulmadan fiyat kabul etmek — 08.12.2026
 - [ ] İkinci el araçta "borcu yok" sözü: trafik cezası / vergi borcu ve rehin noterde sorulmadan ödeme (22.11 ve 05.12 videolarını tekrar etmeden)
-- [ ] Sosyal medyada "tercüme / evrak işi" yapan hesap: yeminli tercüman olup olmadığı sorulmadan belge ve para gönderme
+- [x] Sosyal medyada "tercüme / evrak işi" yapan hesap: yeminli tercüman olup olmadığı sorulmadan belge ve para gönderme — 16.12.2026
 - [ ] GÜNCEL ADAYI (06.12.2026'da doğrulanamadı): YÖK'ün uluslararası mezunların kısa dönem ikamet izninin toplam 2 yıla çıkarılabileceğine dair yazısı (yalnızca tek haber kaynağı okunabildi, tarih ve resmî metin yok) ve goc.gov.tr "ikamet izni başvuruları noterlikler üzerinden de yapılmaya başlandı" duyurusu (sayfa açılamadı, tarihi bilinmiyor). Resmî metinden doğrulanmadan işlemeyin
 - [x] Ev alırken "bina yeni, depreme dayanıklı" sözü: yapı ruhsatı / iskân tarihi belediyeden sorulmadan güvenmek (yalnızca "belgeyi sor" açısından; teknik değerlendirme yapmadan) — 12.12.2026
 - [x] Kiralık evde "evcil hayvan sorun olmaz" sözü: sözleşmede ve yönetim planında yazıp yazmadığı sorulmadan taşınmak — 12.12.2026
@@ -119,8 +119,8 @@ Bu kitleyi ilgilendiren yeni bir resmî karar çıktığında (Resmî Gazete, G�
 - [x] Kiralık evde "kombi / klima yeni, sorunsuz" sözü: teslimde çalıştırıp denemeden ve teslim tutanağına yazmadan anahtar almak — 15.12.2026
 - [ ] İkinci el araçta satıcının "ruhsat sahibi akrabam, ben satıyorum" demesi: ruhsat sahibi notere gelmeden ya da vekâletname görülmeden ödeme (22.11 videosunu tekrar etmeden)
 - [x] GÜNCEL: öğrenci ikamet izni uzatma başvurusu GöçBil mobil uygulamasından (İçişleri Bakanı açıklaması 13.12.2026; AA ve DHA) ve "uzatmayı ben yaparım, şifreni ver" diyen aracı — 14.12.2026. Not: başlangıç tarihi, kapsanan iller, ücret ve ilk başvurunun kapsanıp kapsanmadığı haberlerde yok; resmî metinden doğrulanmadan yazmayın
-- [ ] Ev alırken "güneş alıyor, çok aydınlık" sözü: evi yalnızca bir saatte görüp cepheyi ve önündeki binayı sormadan fiyat kabul etmek (14.12 "sessiz ev" videosunu tekrar etmeden)
-- [ ] Kiralık evde "nem / rutubet yok, yeni boyandı" sözü: taze boyalı duvarın arkasını ve dolap içlerini kontrol etmeden, teslim tutanağına yazmadan taşınmak
+- [x] Ev alırken "güneş alıyor, çok aydınlık" sözü: evi yalnızca bir saatte görüp cepheyi ve önündeki binayı sormadan fiyat kabul etmek (14.12 "sessiz ev" videosunu tekrar etmeden) — 16.12.2026
+- [x] Kiralık evde "nem / rutubet yok, yeni boyandı" sözü: taze boyalı duvarın arkasını ve dolap içlerini kontrol etmeden, teslim tutanağına yazmadan taşınmak — 16.12.2026
 - [ ] Sosyal medyada "öğrenci evi / yurt odası" ilanı: yurdun kendisinden doğrulamadan aracıya "yer ayırtma" parası
 - [ ] Telefon / internet tarifesi: bayideki "taahhüt yok" sözü, imzalanan formda taahhüt ve cayma bedeli (formu okumadan imzalama; rakam yazmadan)
 - [ ] GÜNCEL ADAYI (14.12.2026'da çelişkili): GöçBil'den öğrenci ikamet izni uzatma başvurusunun başlangıcı. İçişleri Bakanı'nın 13.12 açıklaması "artık GöçBil'de" diyor; 14.12 tarihli AA kaynaklı haberlerde YÖK Başkanı "2027'den itibaren" diyor (kesin gün yok). 14.12 19:30 videosu "şimdi yapılabiliyor" diye anlatıyor. Göç İdaresi'nin resmî duyurusundan doğrulanmadan yeni içerik ya da düzeltme yapmayın
@@ -132,7 +132,7 @@ Günde üç video için kuyruk yetmez: kuyruk azaldıkça aynı temalardan (tapu
 
 ## 09:00 postu dönüşümü
 
-19.11 Kelime, 20.11 Kelime (aynı gün 22:00'de Doğru mu Yanlış mı), 21.11 Nereye Gidilir. 22.11 Kelime (Noter). 23.11 Doğru mu Yanlış mı (vekâletname geri alınır mı). 24.11 Nereye Gidilir (abonelikler). 25.11 Kelime (Dekont). 26.11 Doğru mu Yanlış mı (ev alınca kendiliğinden vatandaşlık). 27.11 Nereye Gidilir (ikamet için sağlık sigortası). 28.11 Kelime (Yetki Belgesi). 29.11 Doğru mu Yanlış mı (ev sahibi istediği zaman kirayı artırabilir mi). 30.11 Nereye Gidilir (ikinci el telefon). 01.12 Kelime (Kira Sözleşmesi). 02.12 Doğru mu Yanlış mı (tapu temizse evin borcu yok mu). 03.12 Nereye Gidilir (otopark ve depo daireye mi ait). 04.12 Kelime (Depozito). 05.12 Doğru mu Yanlış mı (kiralık evdeki arızalar hep kiracıya mı ait). 06.12 Nereye Gidilir (site aidatı kime ödenir). 07.12 Kelime (Demirbaş). 08.12 Doğru mu Yanlış mı (ev sahibi istediği zaman kiralık eve girebilir mi). 09–11.12 için içerik üretilmedi (boş). 12.12 Nereye Gidilir (ikinci el aracın gerçek kilometresi). 13.12 Kelime (Aidat). 14.12 Doğru mu Yanlış mı (satıcı söz verdiyse sözleşmeye yazmaya gerek yok mu; Metricool hatası, yayımlanmadı). 15.12 Nereye Gidilir ("asansör yeni yapıldı" sözü nasıl doğrulanır). Sıradaki: 16.12 Günün Kelimesi → 17.12 Doğru mu Yanlış mı → 18.12 Nereye Gidilir.
+19.11 Kelime, 20.11 Kelime (aynı gün 22:00'de Doğru mu Yanlış mı), 21.11 Nereye Gidilir. 22.11 Kelime (Noter). 23.11 Doğru mu Yanlış mı (vekâletname geri alınır mı). 24.11 Nereye Gidilir (abonelikler). 25.11 Kelime (Dekont). 26.11 Doğru mu Yanlış mı (ev alınca kendiliğinden vatandaşlık). 27.11 Nereye Gidilir (ikamet için sağlık sigortası). 28.11 Kelime (Yetki Belgesi). 29.11 Doğru mu Yanlış mı (ev sahibi istediği zaman kirayı artırabilir mi). 30.11 Nereye Gidilir (ikinci el telefon). 01.12 Kelime (Kira Sözleşmesi). 02.12 Doğru mu Yanlış mı (tapu temizse evin borcu yok mu). 03.12 Nereye Gidilir (otopark ve depo daireye mi ait). 04.12 Kelime (Depozito). 05.12 Doğru mu Yanlış mı (kiralık evdeki arızalar hep kiracıya mı ait). 06.12 Nereye Gidilir (site aidatı kime ödenir). 07.12 Kelime (Demirbaş). 08.12 Doğru mu Yanlış mı (ev sahibi istediği zaman kiralık eve girebilir mi). 09–11.12 için içerik üretilmedi (boş). 12.12 Nereye Gidilir (ikinci el aracın gerçek kilometresi). 13.12 Kelime (Aidat). 14.12 Doğru mu Yanlış mı (satıcı söz verdiyse sözleşmeye yazmaya gerek yok mu; Metricool hatası, yayımlanmadı). 15.12 Nereye Gidilir ("asansör yeni yapıldı" sözü nasıl doğrulanır). 16.12 Kelime (Yeminli Tercüman). Sıradaki: 17.12 Doğru mu Yanlış mı → 18.12 Nereye Gidilir → 19.12 Günün Kelimesi.
 
 ## Günün Kelimesi kuyruğu
 
@@ -145,4 +145,5 @@ Günde üç video için kuyruk yetmez: kuyruk azaldıkça aynı temalardan (tapu
 - [x] Depozito = ودیعه‌ی اجاره — 04.12.2026
 - [x] Demirbaş = وسایلِ خانه (eşyalı kiralık ev) — 07.12.2026
 - [x] Aidat = شارژ ساختمان — 13.12.2026
-- [ ] Yeminli tercüman · Tapu · İskân · Kat mülkiyeti · Kat irtifakı · Vekâletname · Ekspertiz (değerleme) · Kefil · İkamet izni · Randevu · Haciz · Şerh
+- [x] Yeminli tercüman = مترجم قسم‌خورده — 16.12.2026
+- [ ] Tapu · İskân · Kat mülkiyeti · Kat irtifakı · Vekâletname · Ekspertiz (değerleme) · Kefil · İkamet izni · Randevu · Haciz · Şerh

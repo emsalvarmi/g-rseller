@@ -1,0 +1,36 @@
+{
+ "konu_tr": "Ev alırken 'çok aydınlık, sabahları güneş dolu' sözü: malik evi yalnızca akşam, ışıklar açıkken gösterir ('gündüz işteyim, akşam altıdan sonra gel'); pencerenin nereye baktığı sorulunca 'ne fark eder, ışıklara bak' der. Taşındıktan sonraki ilk cumartesi öğlen salon karanlık: pencere yandaki binanın duvarına bakıyor; malik 'ışık zevk meselesi, kendin gördün ve aldın' der. Önlem: evi gündüz, ışıklar kapalıyken gör; pencerelerin neye baktığını sor; tek bir akşam ziyaretiyle fiyat kabul etme",
+ "contact": {"name": "فروشنده · واحدِ طبقه‌ی دوم", "initial": "ف", "grad": ["#F6E05E", "#744210"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۷۱",
+  "h1": "خونه‌ی «پرنور»<br>خرید.<br><span>ظهر هم چراغ روشنه.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "خونهٔ پرنور خرید. حالا ظهر هم چراغ روشنه."
+ },
+ "events": [
+  {"type": "in", "text": "خونه خیلی پرنوره. صبح‌ها پرِ آفتابه.", "time": "۱۳:۱۰"},
+  {"type": "out", "text": "عالیه. می‌شه یه روز ظهر بیام ببینم؟", "time": "۱۳:۱۴"},
+  {"type": "in", "text": "روزها سرِ کارم. عصر بیا، بعد از شش.", "time": "۱۳:۱۵"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«فقط عصر بیا»", "p": "نور رو باید توی روز ببینی، نه با چراغ.", "voice": "نشونهٔ اول: فقط عصر بیا. نورُ باید توی روز ببینی، نه با چراغ."},
+  {"type": "out", "text": "پنجره‌ها رو به کدوم طرفه؟ جلوش چیه؟", "time": "۱۳:۱۸"},
+  {"type": "in", "text": "چه فرقی داره؟ چراغ‌ها رو ببین، چقدر روشنه.", "time": "۱۳:۱۹"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«چراغ‌ها رو ببین»", "p": "چراغ همه‌جا روشنه. بپرس پنجره رو به چیه.", "voice": "نشونهٔ دوم: چراغ‌ها رُ ببین. چراغ همه‌جا روشنه. بپرس پنجره رو به چیه."},
+  {"type": "skip", "big": "اولین شنبه", "small": "ساعتِ دوازدهِ ظهر، توی خونه‌ی جدید"},
+  {"type": "out", "text": "ظهره و هال تاریکه! پنجره رو به دیوارِ ساختمونِ بغلیه.", "time": "۱۲:۰۵"},
+  {"type": "in", "text": "نور سلیقه‌ایه. خودت دیدی و خریدی.", "time": "۱۵:۳۰"}
+ ],
+ "lesson": {
+  "title": "خونه‌ی «پرنور»؟",
+  "title_voice": "خونهٔ پرنور؟ سه نکته.",
+  "items": [
+   {"html": "خونه رو <b>توی روز</b> ببین،<br>با چراغِ خاموش", "voice": "خونه رُ توی روز ببین، با چراغِ خاموش."},
+   {"html": "بپرس <b>پنجره‌ها</b> رو به چیه", "voice": "بپرس پنجره‌ها رو به چیه."},
+   {"html": "با یه بازدیدِ شب،<br><b>قیمت قبول نکن</b>", "warn": true, "voice": "با یه بازدیدِ شب، قیمت قبول نکن."}
+  ]
+ },
+ "end": {
+  "h1": "نور رو<br><span>توی روز ببین.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که خونه می‌خره",
+  "voice": "نورُ توی روز ببین. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}
