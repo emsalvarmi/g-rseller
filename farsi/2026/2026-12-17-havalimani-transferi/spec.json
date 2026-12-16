@@ -1,0 +1,36 @@
+{
+ "konu_tr": "Sosyal medyada havalimanı transferi hesabı: alıcı dört kişi ve bavullar için toplam fiyatı sorar, hesap 'merak etme, pahalı almayız, orada hesaplaşırız' der; alıcı toplam rakamı yazmasını, bavul ve otoyol ücretinin dahil olup olmadığını sorar, hesap 'bunlar ayrıntı, şoför kendisi söyler' der. Uçuş gecesi otoyolun ortasında şoför bavul ve gece tarifesinin ayrı olduğunu söyler; hesap 'biz rakam yazmamıştık, şoförle anlaş' der. Önlem: toplam fiyatı yazılı (mesajla) al; bavul, otoyol ve gece ücretinin fiyata dahil olup olmadığını sor; rakam yazılmadan araca binme",
+ "contact": {"name": "ترانسفر فرودگاه · صفحه‌ی اینستاگرام", "initial": "ت", "grad": ["#F6AD55", "#7B341E"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۷۶",
+  "h1": "سوار شد.<br>وسطِ راه،<br><span>قیمت عوض شد.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "سوار شد. وسطِ راه، قیمت عوض شد."
+ },
+ "events": [
+  {"type": "in", "text": "ترانسفر از فرودگاه تا هتل، با ونِ اختصاصی.", "time": "۱۸:۳۰"},
+  {"type": "out", "text": "قیمتِ کل چقدره؟ چهار نفریم با چمدون.", "time": "۱۸:۳۳"},
+  {"type": "in", "text": "نگران نباش، گرون نمی‌گیریم. اونجا حساب می‌کنیم.", "time": "۱۸:۳۴"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«اونجا حساب می‌کنیم»", "p": "قیمتی که نوشته نشده، هر عددی می‌تونه بشه.", "voice": "نشونهٔ اول: اونجا حساب میکنیم. قیمتی که نوشته نشده، هر عددی می‌تونه بشه."},
+  {"type": "out", "text": "عددِ کل رو همین‌جا بنویس. چمدون و عوارض هم توشه؟", "time": "۱۸:۳۷"},
+  {"type": "in", "text": "اینا جزئیاته. راننده خودش بهت می‌گه.", "time": "۱۸:۳۸"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«راننده خودش می‌گه»", "p": "چمدون، عوارض، شب: قبل از حرکت بپرس، نه وسطِ راه.", "voice": "نشونهٔ دوم: راننده خودش میگه. چمدون، عوارض، شب: قبل از حرکت بپرس، نه وسطِ راه."},
+  {"type": "skip", "big": "شبِ پرواز", "small": "وسطِ اتوبان، با چهار تا چمدون"},
+  {"type": "out", "text": "راننده می‌گه چمدون و تعرفه‌ی شب جداست! قرارمون این نبود.", "time": "۰۱:۲۰"},
+  {"type": "in", "text": "ما عددی ننوشته بودیم. با راننده کنار بیا.", "time": "۰۹:۱۵"}
+ ],
+ "lesson": {
+  "title": "ترانسفرِ فرودگاه می‌گیری؟",
+  "title_voice": "ترانسفرِ فرودگاه می‌گیری؟ سه نکته.",
+  "items": [
+   {"html": "<b>قیمتِ کل</b> رو<br>توی پیام، کتبی بگیر", "voice": "قیمتِ کلُ توی پیام، کَتبی بگیر."},
+   {"html": "بپرس چمدون، عوارض و شب<br><b>توی قیمت هست؟</b>", "voice": "بپرس چمدون، عوارض و شب توی قیمت هست؟"},
+   {"html": "تا عدد رو ننوشتن،<br><b>سوار نشو</b>", "warn": true, "voice": "تا عددُ ننوشتن، سوار نشو."}
+  ]
+ },
+ "end": {
+  "h1": "قیمت رو<br><span>قبل از سوار شدن ببند.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که سفر می‌ره",
+  "voice": "قیمتُ قبل از سوار شدن ببند. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

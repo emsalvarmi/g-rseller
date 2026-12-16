@@ -1,0 +1,36 @@
+{
+ "konu_tr": "Ev alırken 'çatı yeni yalıtıldı' sözü: en üst kat daire; emlakçı 'üstünde kimse yok, çatı da yeni yalıtıldı, için rahat olsun' der. Alıcı bir yağmurdan sonra tekrar görmek ister, emlakçı 'yağmur gelene kadar ev satılır, hava güzelken şimdi bak' der; alıcı çatının ne zaman onarıldığını yöneticiye sormak ister, emlakçı 'yönetici ne bilir, ben söylüyorum ya' der. İlk sağanak gecesi yatak odasının tavanı damlar; emlakçı 'yalıtılmıştı, yağmur fazla gelmiştir' der. Önlem: tavana ve köşelere bak, mümkünse evi yağmurdan sonra gör; çatının ne zaman onarıldığını yöneticiye sor; 'yalıtıldı' sözüyle fiyat kabul etme",
+ "contact": {"name": "مشاور املاک · واحدِ طبقه‌ی آخر", "initial": "م", "grad": ["#63B3ED", "#2A4365"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۷۴",
+  "h1": "«ایزوگام شده.»<br>بارون اومد،<br><span>سطل گذاشت.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "گفتن پشت‌بوم ایزوگام شده. بارون اومد، سطل گذاشت."
+ },
+ "events": [
+  {"type": "in", "text": "طبقه‌ی آخره. پشت‌بوم هم تازه ایزوگام شده.", "time": "۱۲:۲۰"},
+  {"type": "out", "text": "می‌شه بعد از یه بارون بیام دوباره ببینم؟", "time": "۱۲:۲۴"},
+  {"type": "in", "text": "تا بارون بیاد، خونه رفته. هوا خوبه، همین الان ببین.", "time": "۱۲:۲۵"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«تا بارون بیاد، خونه رفته»", "p": "سقف رو توی هوای آفتابی نمی‌شه امتحان کرد.", "voice": "نشونهٔ اول: تا بارون بیاد، خونه رفته. سقفُ توی هوای آفتابی نمیشه امتحان کرد."},
+  {"type": "out", "text": "پس از مدیرِ ساختمون بپرسم پشت‌بوم کِی تعمیر شده.", "time": "۱۲:۲۸"},
+  {"type": "in", "text": "مدیر چه می‌دونه؟ من دارم می‌گم ایزوگام شده.", "time": "۱۲:۲۹"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«مدیر چه می‌دونه؟»", "p": "پشت‌بوم مالِ همه‌ی ساختمونه؛ مدیر خبر داره.", "voice": "نشونهٔ دوم: مدیر چه می‌دونه؟ پشت‌بوم مالِ همهٔ ساختمونه؛ مدیر خبر داره."},
+  {"type": "skip", "big": "اولین بارونِ تند", "small": "ساعتِ سهِ صبح، اتاق‌خواب"},
+  {"type": "out", "text": "سقفِ اتاق‌خواب داره چکه می‌کنه! سطل گذاشتم زیرش.", "time": "۰۳:۱۰"},
+  {"type": "in", "text": "ایزوگام شده بود. لابد بارونش زیاد بوده.", "time": "۱۱:۴۰"}
+ ],
+ "lesson": {
+  "title": "طبقه‌ی آخر می‌خری؟",
+  "title_voice": "طبقهٔ آخر می‌خری؟ سه نکته.",
+  "items": [
+   {"html": "<b>سقف و گوشه‌ها</b> رو ببین؛<br>اگه شد، بعد از بارون", "voice": "سقف و گوشه‌ها رُ ببین؛ اگه شد، بعد از بارون."},
+   {"html": "از <b>مدیرِ ساختمون</b> بپرس<br>پشت‌بوم کِی تعمیر شده", "voice": "از مدیرِ ساختمون بپرس پشت‌بوم کِی تعمیر شده."},
+   {"html": "با «ایزوگام شده»،<br><b>قیمت قبول نکن</b>", "warn": true, "voice": "با یه ایزوگام شده، قیمت قبول نکن."}
+  ]
+ },
+ "end": {
+  "h1": "سقف رو<br><span>بعد از بارون ببین.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که خونه می‌خره",
+  "voice": "سقفُ بعد از بارون ببین. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

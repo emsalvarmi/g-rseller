@@ -1,0 +1,36 @@
+{
+ "konu_tr": "Telefon tarifesi: bayideki satıcı 'bu tarife daha ucuz, taahhüt de yok, istediğin zaman iptal et' der. Alıcı formda da böyle mi yazıyor diye sorar, satıcı 'form Türkçe, ben sana özetledim' der; alıcı formun fotoğrafını çekip çevirmek ister, satıcı 'çeviri vakit alır, arkanda müşteri var, imzala gitsin' der. Üç ay sonra hattı iptal etmek isteyince taahhüt olduğu ve bedel ödemesi gerektiği söylenir; satıcı 'formda yazıyordu, kendin imzaladın' der. Önlem: imzadan önce formun fotoğrafını çek ve çevir; formda 'Taahhüt' kelimesini ara; okumadığın formu imzalama. Rakam ve süre yok",
+ "contact": {"name": "فروشنده · مغازه‌ی سیم‌کارت", "initial": "ف", "grad": ["#F687B3", "#702459"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۷۵",
+  "h1": "یه فرم امضا کرد.<br>حالا لغوِ خط،<br><span>جریمه داره.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "یه فرم امضا کرد. حالا لغوِ خط، جریمه داره."
+ },
+ "events": [
+  {"type": "in", "text": "این تعرفه ارزون‌تره. تعهد هم نداره، هر وقت خواستی لغو کن.", "time": "۱۶:۰۵"},
+  {"type": "out", "text": "خوبه. توی فرم هم همین رو نوشته؟", "time": "۱۶:۰۷"},
+  {"type": "in", "text": "فرم به ترکیه. من برات خلاصه‌ش کردم دیگه.", "time": "۱۶:۰۸"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«برات خلاصه‌ش کردم»", "p": "خلاصه‌ی فروشنده، متنِ فرم نیست.", "voice": "نشونهٔ اول: برات خُلاصَش کردم. خلاصهٔ فروشنده، متنِ فرم نیست."},
+  {"type": "out", "text": "از فرم عکس می‌گیرم، ترجمه می‌کنم، بعد امضا.", "time": "۱۶:۱۱"},
+  {"type": "in", "text": "ترجمه وقت می‌بره، مشتری پشتِ سرته. امضا کن، تمومه.", "time": "۱۶:۱۲"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«امضا کن، تمومه»", "p": "توی فرم دنبالِ کلمه‌ی Taahhüt بگرد؛ یعنی تعهد.", "voice": "نشونهٔ دوم: امضا کن، تمومه. توی فرم دنبالِ کلمهٔ تاآهوت بگرد؛ یعنی تعهد."},
+  {"type": "skip", "big": "سه ماه بعد", "small": "می‌خواد خطش رو عوض کنه"},
+  {"type": "out", "text": "می‌خوام خط رو لغو کنم. می‌گن تعهد دارم و باید جریمه بدم!", "time": "۱۱:۱۵"},
+  {"type": "in", "text": "توی فرم نوشته بود. خودت امضا کردی.", "time": "۱۴:۵۰"}
+ ],
+ "lesson": {
+  "title": "قبل از امضای فرمِ خط",
+  "title_voice": "قبل از امضای فرمِ خط، سه نکته.",
+  "items": [
+   {"html": "از فرم <b>عکس بگیر</b><br>و ترجمه‌ش کن", "voice": "از فرم عکس بگیر و تَرجُمَش کن."},
+   {"html": "دنبالِ کلمه‌ی <b>Taahhüt</b> بگرد<br>(یعنی تعهد)", "voice": "دنبالِ کلمهٔ تاآهوت بگرد؛ یعنی تعهد."},
+   {"html": "فرمی رو که نخوندی،<br><b>امضا نکن</b>", "warn": true, "voice": "فرمی رُ که نخوندی، امضا نکن."}
+  ]
+ },
+ "end": {
+  "h1": "فرم رو<br><span>خودت بخون.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که تازه اومده ترکیه",
+  "voice": "فرمُ خودت بخون. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}
