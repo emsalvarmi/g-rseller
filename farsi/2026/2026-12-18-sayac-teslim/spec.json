@@ -1,0 +1,36 @@
+{
+ "konu_tr": "Kiralık evde sayaçlar: ev sahibi anahtarı verir; kiracı sayaç değerlerini birlikte yazmayı ister, ev sahibi 'sayaç da ne, fatura gelince ödersin' der. Kiracı elektrik, su ve doğal gaz sayaçlarının fotoğrafını çekmek ister; ev sahibi 'önceki kiracı hepsini kapattı, gerek yok' der. Beş hafta sonra ilk doğal gaz faturası çok yüksek gelir; ev sahibi 'sayaç bunu gösteriyor, öncekine ait olduğu nereden belli' der. Önlem: teslim günü elektrik, su ve doğal gaz sayaçlarının fotoğrafını çek; değerleri teslim kâğıdına yazın ve imzalayın; sayaç değeri yazılmadan anahtar alma. Rakam yok",
+ "contact": {"name": "صاحب‌خونه · واحدِ اجاره‌ای", "initial": "ص", "grad": ["#68D391", "#22543D"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۷۸",
+  "h1": "تازه اومده بود.<br>قبضِ گاز اومد،<br><span>مالِ نفرِ قبلی.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "تازه اومده بود. قبضِ گاز اومد، با مصرفِ نفرِ قبلی."
+ },
+ "events": [
+  {"type": "in", "text": "اینم کلید، مبارکه! از امروز خونه دستِ توئه.", "time": "۱۴:۱۰"},
+  {"type": "out", "text": "ممنون. عددِ کنتورها رو با هم بنویسیم؟", "time": "۱۴:۱۲"},
+  {"type": "in", "text": "کنتور چیه دیگه؟ قبض که اومد، می‌دی.", "time": "۱۴:۱۳"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«قبض که اومد، می‌دی»", "p": "بدونِ عددِ روزِ اول، معلوم نیست مصرفِ تو از کجاست.", "voice": "نشونهٔ اول: قبض که اومد، میدی. بدونِ عددِ روزِ اول، معلوم نیست مصرفِ تو از کجاست."},
+  {"type": "out", "text": "پس از کنتورِ برق و آب و گاز عکس می‌گیرم.", "time": "۱۴:۱۶"},
+  {"type": "in", "text": "مستأجرِ قبلی همه رو صاف کرده. لازم نیست.", "time": "۱۴:۱۷"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«همه رو صاف کرده»", "p": "عکسِ کنتور توی روزِ تحویل، مدرکِ خودته.", "voice": "نشونهٔ دوم: همه رُ صاف کرده. عَکسِ کنتور توی روزِ تحویل، مدرکِ خودته."},
+  {"type": "skip", "big": "اولین قبض", "small": "پنج هفته بعد"},
+  {"type": "out", "text": "قبضِ گاز خیلی زیاده! من که تازه اومدم.", "time": "۰۹:۲۰"},
+  {"type": "in", "text": "کنتور همینو نشون می‌ده. از کجا معلوم مالِ قبلیه؟", "time": "۱۳:۰۵"}
+ ],
+ "lesson": {
+  "title": "روزِ تحویلِ خونه",
+  "title_voice": "روزِ تحویلِ خونه، سه نکته.",
+  "items": [
+   {"html": "از کنتورِ <b>برق، آب و گاز</b><br>عکس بگیر", "voice": "از کنتورِ برق، آب و گاز عَکس بگیر."},
+   {"html": "عددها رو توی <b>برگه‌ی تحویل</b><br>بنویسین و امضا کنین", "voice": "عددها رُ توی برگهٔ تحویل بنویسین و امضا کنین."},
+   {"html": "بدونِ عددِ کنتور،<br><b>کلید نگیر</b>", "warn": true, "voice": "بدونِ عددِ کنتور، کلید نگیر."}
+  ]
+ },
+ "end": {
+  "h1": "اول عددِ کنتور،<br><span>بعد کلید.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که خونه اجاره می‌کنه",
+  "voice": "اول عددِ کنتور، بعد کلید. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

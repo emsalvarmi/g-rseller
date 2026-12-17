@@ -1,0 +1,36 @@
+{
+ "konu_tr": "İkinci el araçta 'muayenesi yeni' sözü: satıcı 'arabanın hiçbir işi yok, muayenesi de yeni' der. Alıcı muayene belgesini görmek ister; satıcı 'belge evde, yeni işte, için rahat olsun' der. Alıcı ertesi gün belgeyle gelmesini ister; satıcı 'yarın başka müşterim var, bugün parayı ver, senin olsun' der. İki hafta sonra muayene istasyonunda muayenenin aylar önce bittiği anlaşılır ve araç muayeneden geçemez; satıcı 'yeni mi dedim, hatırlamıyorum, araba artık senin' der. Önlem: muayene belgesini kendin gör; geçerlilik tarihini belgeden oku; 'yeni' sözüyle para verme. Rakam ve süre yok; sigorta konusuna girilmedi",
+ "contact": {"name": "فروشنده · ماشینِ دست‌دوم", "initial": "ف", "grad": ["#B794F4", "#44337A"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۷۹",
+  "h1": "«معاینه داره.»<br>برگه رو ندید،<br><span>ماشین رد شد.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "گفت معاینهٔ فنی تازَست. برگه رُ ندید، ماشین رد شد."
+ },
+ "events": [
+  {"type": "in", "text": "ماشین هیچ کاری نداره. معاینه فنی‌ش هم تازه‌ست.", "time": "۱۷:۳۰"},
+  {"type": "out", "text": "عالیه. برگه‌ی معاینه رو می‌فرستی ببینم؟", "time": "۱۷:۳۳"},
+  {"type": "in", "text": "برگه خونه‌ست. تازه‌ست دیگه، خیالت راحت.", "time": "۱۷:۳۴"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«برگه خونه‌ست»", "p": "معاینه تاریخ داره؛ تاریخ رو باید روی برگه دید.", "voice": "نشونهٔ اول: برگه خونَست. معاینه تاریخ داره؛ تاریخُ باید روی برگه دید."},
+  {"type": "out", "text": "پس فردا با برگه بیا، بعد می‌ریم نوتر.", "time": "۱۷:۳۷"},
+  {"type": "in", "text": "فردا مشتریِ دیگه دارم. امروز پول بده، مالِ تو.", "time": "۱۷:۳۸"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«امروز پول بده»", "p": "عجله‌ی فروشنده، جای مدرک رو نمی‌گیره.", "voice": "نشونهٔ دوم: امروز پول بده. عجلهٔ فروشنده، جایِ مدرکُ نمی‌گیره."},
+  {"type": "skip", "big": "دو هفته بعد", "small": "مرکزِ معاینه فنی (Muayene)"},
+  {"type": "out", "text": "معاینه‌ش ماه‌ها پیش تموم شده! ماشین هم رد شد.", "time": "۱۰:۵۰"},
+  {"type": "in", "text": "من گفتم تازه‌ست؟ یادم نیست. ماشین دیگه مالِ توئه.", "time": "۱۶:۲۰"}
+ ],
+ "lesson": {
+  "title": "قبل از پولِ ماشین",
+  "title_voice": "قبل از پولِ ماشین، سه نکته.",
+  "items": [
+   {"html": "<b>برگه‌ی معاینه فنی</b> رو<br>خودت ببین", "voice": "برگهٔ معاینهٔ فنی رُ خودت ببین."},
+   {"html": "<b>تاریخِ اعتبار</b> رو<br>روی برگه بخون", "voice": "تاریخِ اعتبارُ روی برگه بخون."},
+   {"html": "با یه «تازه‌ست»،<br><b>پول نده</b>", "warn": true, "voice": "با یه تازَست، پول نده."}
+  ]
+ },
+ "end": {
+  "h1": "تاریخ رو<br><span>روی برگه بخون.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که ماشین می‌خره",
+  "voice": "تاریخُ روی برگه بخون. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

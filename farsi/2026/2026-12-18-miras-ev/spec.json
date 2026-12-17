@@ -1,0 +1,36 @@
+{
+ "konu_tr": "Ev alırken miras kalan ev: mirasçılardan biri 'ev babamdan kaldı, ben satıyorum' der. Alıcı tapunun kimin adına olduğunu ve kardeşleri sorar; satıcı 'onlar benimle, ben büyüğüm, benim sözüm hepsinin sözü' der. Alıcı diğerlerinin gelmesini ya da vekâletnamelerini görmek ister; satıcı 'onlar yurt dışında, sen kaporayı ver, tapu günü gelirler' der. Üç hafta sonra tapu müdürlüğünde yalnızca satıcı vardır; kız kardeşi imzalamaz, 'kapora harcandı, bekle' denir. Önlem: tapuda kimlerin adı olduğunu gör; bütün mirasçılar gelsin ya da vekâletnamelerini gör; tek bir mirasçıya kapora verme. Rakam ve süre yok",
+ "contact": {"name": "فروشنده · خونه‌ی پدری", "initial": "ف", "grad": ["#F6AD55", "#7B341E"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۷۷",
+  "h1": "«خونه‌ی بابامه.»<br>بیعانه رو داد،<br><span>خواهرش نیومد.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "گفت خونهٔ بابامه. بیعانه رُ داد، خواهرش نیومد امضا کنه."
+ },
+ "events": [
+  {"type": "in", "text": "خونه از بابام مونده. خودم دارم می‌فروشمش.", "time": "۱۰:۴۰"},
+  {"type": "out", "text": "تاپو به اسمِ خودته؟ خواهر و برادر نداری؟", "time": "۱۰:۴۳"},
+  {"type": "in", "text": "اونا با من. من بزرگ‌ترم، حرفِ من حرفِ همه‌ست.", "time": "۱۰:۴۴"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«حرفِ من حرفِ همه‌ست»", "p": "خونه‌ی ارثی رو یه وارث تنهایی نمی‌تونه بفروشه.", "voice": "نشونهٔ اول: حرفِ من حرفِ همَست. خونهٔ ارثی رُ یه وارث تنهایی نمی‌تونه بفروشه."},
+  {"type": "out", "text": "پس بقیه هم بیان، یا وکالت‌نامه‌شون رو ببینم.", "time": "۱۰:۴۷"},
+  {"type": "in", "text": "اونا خارجن. تو بیعانه رو بده، روزِ تاپو میان.", "time": "۱۰:۴۸"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«تو بیعانه رو بده»", "p": "اول اسم‌های توی تاپو، بعد پول.", "voice": "نشونهٔ دوم: تو بیعانه رُ بده. اول اسم‌های توی تاپو، بعد پول."},
+  {"type": "skip", "big": "سه هفته بعد", "small": "اداره‌ی تاپو، فقط خودش اومده"},
+  {"type": "out", "text": "خواهرت کو؟ می‌گن بدونِ امضای اون نمی‌شه!", "time": "۱۱:۰۵"},
+  {"type": "in", "text": "راضی نشد. بیعانه هم خرج شده، صبر کن.", "time": "۱۵:۳۰"}
+ ],
+ "lesson": {
+  "title": "خونه‌ی ارثی می‌خری؟",
+  "title_voice": "خونهٔ ارثی می‌خری؟ سه نکته.",
+  "items": [
+   {"html": "ببین توی تاپو<br><b>اسمِ چه کسایی هست</b>", "voice": "ببین توی تاپو اسمِ چه کسایی هست."},
+   {"html": "همه‌ی وارث‌ها بیان،<br>یا <b>وکالت‌نامه‌شون</b> رو ببین", "voice": "همهٔ وارث‌ها بیایَن، یا وکالت‌نامه‌شونُ ببین."},
+   {"html": "به یه وارثِ تنها،<br><b>بیعانه نده</b>", "warn": true, "voice": "به یه وارثِ تنها، بیعانه نده."}
+  ]
+ },
+ "end": {
+  "h1": "اول تاپو،<br><span>بعد بیعانه.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که خونه می‌خره",
+  "voice": "اول تاپو، بعد بیعانه. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}
