@@ -52,7 +52,7 @@ Bu kitleyi ilgilendiren yeni bir resmî karar çıktığında (Resmî Gazete, G�
 - [x] Satıcı adına vekâletle satış: vekâletnamenin güncelliği ve satış yetkisi tapuda kontrol edilmeden ödeme — 26.11.2026
 - [x] Sahte kargo / gümrük mesajı: "paketiniz bekliyor" bağlantısıyla kart bilgisi isteme — 25.11.2026
 - [x] Kiralık evde ev sahibi olmayan kişiyle (alt kiracı, eski kiracı) sözleşme yapmak — 26.11.2026
-- [ ] Sosyal medyada "ev arkadaşı aranıyor" ilanı: oda görülmeden istenen depozito
+- [x] Sosyal medyada "ev arkadaşı aranıyor" ilanı: oda görülmeden istenen depozito — 19.12.2026
 - [x] İkinci el telefon alımı: kayıtsız / IMEI sorunlu cihaz ve elden ödeme — 30.11.2026
 - [x] Sahte banka araması: "hesabınızda şüpheli işlem" diyerek SMS kodu isteme — 28.11.2026
 - [x] Satıcının "tapuda borç yok" sözü: emlak vergisi ve aidat borcu sorulmadan alım — 02.12.2026
@@ -93,7 +93,7 @@ Bu kitleyi ilgilendiren yeni bir resmî karar çıktığında (Resmî Gazete, G�
 - [x] İkinci el araç alırken ekspertizi satıcının seçtiği yerde yaptırmak (ekspertiz yerini alıcı seçer) — 05.12.2026
 - [x] Kiralık evde arıza / tamir: ev sahibinin "sen yaptır, sonra hesaplaşırız" sözü (yazılı bildirim ve fatura olmadan masraf yapma) — 05.12.2026
 - [x] Ev alırken emlakçının "komisyonu elden, makbuzsuz ver, indirim yaparım" teklifi (yetki belgesi ve yazılı hizmet sözleşmesi sorulmadan ödeme) — 05.12.2026
-- [ ] Sosyal medyada "ucuz ikinci el beyaz eşya / mobilya, garantili" satan hesap: garanti belgesi ve fatura görülmeden ödeme
+- [x] Sosyal medyada "ucuz ikinci el beyaz eşya / mobilya, garantili" satan hesap: garanti belgesi ve fatura görülmeden ödeme — 19.12.2026 (buzdolabı)
 - [x] Ev alırken "kaporayı bugün ver, evi senin için tutayım" baskısı: kaparo yazılı belgeye (kim, hangi ev, hangi şartla iade) bağlanmadan ödeme — 06.12.2026
 - [ ] Kiralık evde ev sahibinin "kirayı nakit ver, banka gerekmez" ısrarı (ödeme kanıtı açısından; 23.11 ve 29.11 videolarını tekrar etmeden)
 - [x] İkinci el araçta "kilometresi düşük" sözü: servis kayıtları ve muayene geçmişi sorulmadan güvenmek — 12.12.2026
@@ -131,14 +131,17 @@ Bu kitleyi ilgilendiren yeni bir resmî karar çıktığında (Resmî Gazete, G�
 - [x] Ev alırken miras kalan ev: mirasçılardan biri "ev babamdan kaldı, ben satıyorum" diyerek kapora ister (tapuda malik görünen herkesin ya da vekilinin satışa katılacağı görülmeden ödeme; 22.11 hisseli tapu videosunu tekrar etmeden) — 18.12.2026
 - [ ] Kiralık evde "bina yönetimi taşınma için ayrıca para istiyor" sözü: yöneticiye sorulmadan aracıya / komşuya ödeme
 - [ ] Sosyal medyada "ucuz ikinci el bisiklet / scooter": faturası ya da alış belgesi sorulmadan alım
-- [ ] Ev alırken "balkon / teras daireye ait" sözü: kapatılmış balkonun ya da terasın projede / tapuda o daireye ait olup olmadığı sorulmadan fiyat kabul etmek (03.12 otopark videosunu tekrar etmeden)
+- [x] Ev alırken "balkon / teras daireye ait" sözü: kapatılmış balkonun ya da terasın projede / tapuda o daireye ait olup olmadığı sorulmadan fiyat kabul etmek (03.12 otopark videosunu tekrar etmeden) — 19.12.2026 (yalnızca teras)
 - [ ] Kiralık evde "yan daire / alt kat tadilatı yakında bitiyor" sözü: tadilatın ne zaman biteceği yöneticiye sorulmadan sözleşme imzalamak (14.12 "sessiz ev" videosunu tekrar etmeden)
 - [ ] Sosyal medyada "telefon / bilgisayar tamiri, eve servis": fiyat ve yapılacak iş yazılmadan cihazı teslim etmek, teslimde istenen "parça ücreti"
+- [ ] Ev alırken "kiler / bodrumdaki depo bu dairenin" yerine farklı tuzak: satıcının "tapu harcını ve masrafları ben öderim" sözü yazıya dökülmeden fiyat kabul etmek (rakam ve oran yazmadan; yalnızca "kim neyi ödeyecek, yazılı olsun" açısından)
+- [ ] Kiralık evde "ev arkadaşın çıkarsa kirayı tek başına ödersin": birlikte tutulan evde sözleşmede kimin imzası olduğu sorulmadan taşınmak (19.12 oda ilanı videosunu tekrar etmeden)
+- [ ] Sosyal medyada "ikinci el mobilya, taşıma bizden": taşıma ücreti ve teslim günü yazılmadan ödeme (01.12 nakliye videosunu tekrar etmeden)
 Günde üç video için kuyruk yetmez: kuyruk azaldıkça aynı temalardan (tapu ve mülk, ikamet, kira ve ev sahibi, para ve ödeme, vatandaşlık ve yatırım, araç, banka, iş ve çalışma izni, sağlık sigortası, okul kaydı, sahte ilan ve sahte danışman) yeni konular türetip kuyruğa ekleyin. Aynı tuzağı tekrar etmeyin; yalnızca yerleşik ve emin olduğunuz kuralları konu edin.
 
 ## 09:00 postu dönüşümü
 
-19.11 Kelime, 20.11 Kelime (aynı gün 22:00'de Doğru mu Yanlış mı), 21.11 Nereye Gidilir. 22.11 Kelime (Noter). 23.11 Doğru mu Yanlış mı (vekâletname geri alınır mı). 24.11 Nereye Gidilir (abonelikler). 25.11 Kelime (Dekont). 26.11 Doğru mu Yanlış mı (ev alınca kendiliğinden vatandaşlık). 27.11 Nereye Gidilir (ikamet için sağlık sigortası). 28.11 Kelime (Yetki Belgesi). 29.11 Doğru mu Yanlış mı (ev sahibi istediği zaman kirayı artırabilir mi). 30.11 Nereye Gidilir (ikinci el telefon). 01.12 Kelime (Kira Sözleşmesi). 02.12 Doğru mu Yanlış mı (tapu temizse evin borcu yok mu). 03.12 Nereye Gidilir (otopark ve depo daireye mi ait). 04.12 Kelime (Depozito). 05.12 Doğru mu Yanlış mı (kiralık evdeki arızalar hep kiracıya mı ait). 06.12 Nereye Gidilir (site aidatı kime ödenir). 07.12 Kelime (Demirbaş). 08.12 Doğru mu Yanlış mı (ev sahibi istediği zaman kiralık eve girebilir mi). 09–11.12 için içerik üretilmedi (boş). 12.12 Nereye Gidilir (ikinci el aracın gerçek kilometresi). 13.12 Kelime (Aidat). 14.12 Doğru mu Yanlış mı (satıcı söz verdiyse sözleşmeye yazmaya gerek yok mu; Metricool hatası, yayımlanmadı). 15.12 Nereye Gidilir ("asansör yeni yapıldı" sözü nasıl doğrulanır). 16.12 Kelime (Yeminli Tercüman). 17.12 Doğru mu Yanlış mı (çatı onarımı yalnızca en üst kat malikine mi ait). 18.12 Nereye Gidilir (miras kalan evi kim satabilir). Sıradaki: 19.12 Günün Kelimesi → 20.12 Doğru mu Yanlış mı → 21.12 Nereye Gidilir.
+19.11 Kelime, 20.11 Kelime (aynı gün 22:00'de Doğru mu Yanlış mı), 21.11 Nereye Gidilir. 22.11 Kelime (Noter). 23.11 Doğru mu Yanlış mı (vekâletname geri alınır mı). 24.11 Nereye Gidilir (abonelikler). 25.11 Kelime (Dekont). 26.11 Doğru mu Yanlış mı (ev alınca kendiliğinden vatandaşlık). 27.11 Nereye Gidilir (ikamet için sağlık sigortası). 28.11 Kelime (Yetki Belgesi). 29.11 Doğru mu Yanlış mı (ev sahibi istediği zaman kirayı artırabilir mi). 30.11 Nereye Gidilir (ikinci el telefon). 01.12 Kelime (Kira Sözleşmesi). 02.12 Doğru mu Yanlış mı (tapu temizse evin borcu yok mu). 03.12 Nereye Gidilir (otopark ve depo daireye mi ait). 04.12 Kelime (Depozito). 05.12 Doğru mu Yanlış mı (kiralık evdeki arızalar hep kiracıya mı ait). 06.12 Nereye Gidilir (site aidatı kime ödenir). 07.12 Kelime (Demirbaş). 08.12 Doğru mu Yanlış mı (ev sahibi istediği zaman kiralık eve girebilir mi). 09–11.12 için içerik üretilmedi (boş). 12.12 Nereye Gidilir (ikinci el aracın gerçek kilometresi). 13.12 Kelime (Aidat). 14.12 Doğru mu Yanlış mı (satıcı söz verdiyse sözleşmeye yazmaya gerek yok mu; Metricool hatası, yayımlanmadı). 15.12 Nereye Gidilir ("asansör yeni yapıldı" sözü nasıl doğrulanır). 16.12 Kelime (Yeminli Tercüman). 17.12 Doğru mu Yanlış mı (çatı onarımı yalnızca en üst kat malikine mi ait). 18.12 Nereye Gidilir (miras kalan evi kim satabilir). 19.12 Kelime (Kat Mülkiyeti). Sıradaki: 20.12 Doğru mu Yanlış mı → 21.12 Nereye Gidilir → 22.12 Günün Kelimesi.
 
 ## Günün Kelimesi kuyruğu
 
@@ -152,4 +155,5 @@ Günde üç video için kuyruk yetmez: kuyruk azaldıkça aynı temalardan (tapu
 - [x] Demirbaş = وسایلِ خانه (eşyalı kiralık ev) — 07.12.2026
 - [x] Aidat = شارژ ساختمان — 13.12.2026
 - [x] Yeminli tercüman = مترجم قسم‌خورده — 16.12.2026
-- [ ] Tapu · İskân · Kat mülkiyeti · Kat irtifakı · Vekâletname · Ekspertiz (değerleme) · Kefil · İkamet izni · Randevu · Haciz · Şerh
+- [x] Kat mülkiyeti = مالکیت آپارتمانی — 19.12.2026
+- [ ] Tapu · İskân · Kat irtifakı · Vekâletname · Ekspertiz (değerleme) · Kefil · İkamet izni · Randevu · Haciz · Şerh

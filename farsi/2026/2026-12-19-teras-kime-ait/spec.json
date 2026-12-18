@@ -1,0 +1,36 @@
+{
+ "konu_tr": "Ev alırken 'teras daireye ait' sözü: en üst kattaki dairenin maliki 'büyük teras da bu dairenin' der. Alıcı tapuda ya da projede yazıp yazmadığını sorar; malik 'on yıldır biz kullanıyoruz, kimse bir şey demedi' der. Alıcı yöneticiye sormak ister; malik 'yöneticinin ne ilgisi var, fiyat teraslı fiyat, bugün cevap ver' der. İki ay sonra bina toplantısında komşular terasın ortak yer olduğunu, kapısının açık kalması gerektiğini söyler; eski malik 'ben kullanıyordum, kâğıda kendin bakacaktın' der. Önlem: terasın tapuda ve projede o daireye ait olup olmadığını sor; yöneticiye de sor; kâğıtta olmayan teras için fazla para verme. Rakam ve süre yok; 03.12 otopark videosu tekrar edilmedi",
+ "contact": {"name": "مالک · واحدِ تراس‌دار", "initial": "م", "grad": ["#63B3ED", "#2A4365"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۸۰",
+  "h1": "پولِ تراس<br>رو هم داد.<br><span>مالِ همه بود.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "پولِ تراسُ هم داد. ولی تراس، مالِ همهٔ ساختمون بود."
+ },
+ "events": [
+  {"type": "in", "text": "این تراسِ بزرگ هم مالِ همین واحده.", "time": "۱۱:۱۵"},
+  {"type": "out", "text": "چه خوب. توی تاپو یا نقشه هم نوشته؟", "time": "۱۱:۱۸"},
+  {"type": "in", "text": "ده ساله دستِ ماست. کسی حرفی نزده.", "time": "۱۱:۱۹"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«ده ساله دستِ ماست»", "p": "استفاده کردن، مالک بودن نیست.", "voice": "نشونهٔ اول: ده ساله دستِ ماست. استفاده کردن، مالک بودن نیست."},
+  {"type": "out", "text": "پس یه سؤال هم از مدیرِ ساختمون بکنم.", "time": "۱۱:۲۲"},
+  {"type": "in", "text": "مدیر چی‌کاره‌ست؟ قیمت با تراسه، امروز جواب بده.", "time": "۱۱:۲۳"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«قیمت با تراسه»", "p": "برای چیزی که روی کاغذ نیست، پولِ اضافه نده.", "voice": "نشونهٔ دوم: قیمت با تراسه. برای چیزی که روی کاغذ نیست، پولِ اضافه نده."},
+  {"type": "skip", "big": "دو ماه بعد", "small": "جلسه‌ی همسایه‌ها"},
+  {"type": "out", "text": "همسایه‌ها می‌گن تراس مشترکه! درش باید باز بمونه.", "time": "۲۰:۴۰"},
+  {"type": "in", "text": "ما که استفاده می‌کردیم. کاغذ رو خودت باید می‌دیدی.", "time": "۰۹:۱۰"}
+ ],
+ "lesson": {
+  "title": "خونه‌ی تراس‌دار می‌خری؟",
+  "title_voice": "خونهٔ تراس‌دار می‌خری؟ سه نکته.",
+  "items": [
+   {"html": "بپرس تراس توی <b>تاپو و نقشه</b><br>مالِ همین واحده؟", "voice": "بپرس تراس توی تاپو و نقشه، مالِ همین واحده؟"},
+   {"html": "از <b>مدیرِ ساختمون</b> هم<br>بپرس", "voice": "از مدیرِ ساختمون هم بپرس."},
+   {"html": "برای تراسی که روی کاغذ نیست،<br><b>پولِ اضافه نده</b>", "warn": true, "voice": "برای تراسی که روی کاغذ نیست، پولِ اضافه نده."}
+  ]
+ },
+ "end": {
+  "h1": "اول کاغذ،<br><span>بعد قیمت.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که خونه می‌خره",
+  "voice": "اول کاغذ، بعد قیمت. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

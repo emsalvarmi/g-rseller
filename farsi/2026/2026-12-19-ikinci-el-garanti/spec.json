@@ -1,0 +1,36 @@
+{
+ "konu_tr": "Sosyal medyada 'garantili' ikinci el beyaz eşya satan hesap: satıcı 'buzdolabı bir yıllık, yeni gibi, garantisi de var' der. Alıcı garanti belgesini ve faturayı ister; satıcı 'garantisi bizde, bozulursa ara' der. Alıcı bunun bir makbuza yazılmasını ister; satıcı 'makbuza gerek yok, bugün parayı verirsen kendim getiririm' der. Yirmi gün sonra buzdolabı soğutmaz; satıcı 'garanti mi, ikinci elin garantisi olmaz, tamirci çağır' der. Önlem: paradan önce garanti belgesini ve faturayı gör; garantinin kimde olduğunu ve ne zamana kadar sürdüğünü sor; belgesiz sözü garanti sayma. Rakam ve süre yok",
+ "contact": {"name": "فروشنده · لوازمِ خونه‌ی دست‌دوم", "initial": "ف", "grad": ["#4FD1C5", "#234E52"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۸۲",
+  "h1": "یخچال خراب شد.<br>فروشنده گفت:<br><span>«کدوم گارانتی؟»</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "یخچال خراب شد. زنگ زد به فروشنده. گفت: کدوم گارانتی؟"
+ },
+ "events": [
+  {"type": "in", "text": "یخچال یه ساله‌ست، مثلِ نو. گارانتی هم داره.", "time": "۱۶:۰۵"},
+  {"type": "out", "text": "خوبه. برگه‌ی گارانتی و فاکتورش رو می‌فرستی؟", "time": "۱۶:۰۸"},
+  {"type": "in", "text": "گارانتی‌ش با خودمونه. خراب شد، زنگ بزن.", "time": "۱۶:۰۹"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«گارانتی‌ش با خودمونه»", "p": "گارانتیِ بدونِ برگه، فقط یه قوله.", "voice": "نشونهٔ اول: گارانتی با خودِمونه. گارانتیِ بدونِ برگه، فقط یه قوله."},
+  {"type": "out", "text": "پس همینو توی یه رسید برام بنویس.", "time": "۱۶:۱۲"},
+  {"type": "in", "text": "رسید نمی‌خواد. امروز پول بدی، خودم میارمش.", "time": "۱۶:۱۳"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«رسید نمی‌خواد»", "p": "بدونِ رسید، ثابت نمی‌شه از کجا خریدی.", "voice": "نشونهٔ دوم: رسید نمی‌خواد. بدونِ رسید، ثابت نمیشه از کجا خریدی."},
+  {"type": "skip", "big": "بیست روز بعد", "small": "یخچال دیگه خنک نمی‌کنه"},
+  {"type": "out", "text": "یخچال خراب شده. گفتی گارانتی داره!", "time": "۱۹:۳۰"},
+  {"type": "in", "text": "گارانتی؟ دست‌دوم که گارانتی نداره. تعمیرکار بیار.", "time": "۱۱:۱۵"}
+ ],
+ "lesson": {
+  "title": "وسیله‌ی دست‌دوم می‌خری؟",
+  "title_voice": "وسیلهٔ دست‌دوم می‌خری؟ سه نکته.",
+  "items": [
+   {"html": "<b>برگه‌ی گارانتی و فاکتور</b> رو<br>قبل از پول ببین", "voice": "برگهٔ گارانتی و فاکتورُ قبل از پول ببین."},
+   {"html": "بپرس گارانتی<br><b>با کیه و تا کِی</b>", "voice": "بپرس گارانتی با کیه، و تا کِی."},
+   {"html": "قولِ بدونِ برگه رو<br><b>گارانتی حساب نکن</b>", "warn": true, "voice": "قولِ بدونِ برگه رُ گارانتی حساب نکن."}
+  ]
+ },
+ "end": {
+  "h1": "اول برگه،<br><span>بعد پول.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که وسیله‌ی دست‌دوم می‌خره",
+  "voice": "اول برگه، بعد پول. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

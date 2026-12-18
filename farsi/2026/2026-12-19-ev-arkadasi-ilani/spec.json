@@ -1,0 +1,37 @@
+{
+ "konu_tr": "Sosyal medyada 'ev arkadaşı aranıyor' ilanı: ilan sahibi 'oda hâlâ boş, metroya yakın, eşyalı' der. Arayan kişi odayı görmek ister; ilan sahibi 'bu hafta şehirde değilim, fotoğraflar tam' der. Arayan 'dönünce gelip görürüm' der; ilan sahibi 'üç kişi daha istiyor, depozitoyu at, senin olsun' der. Taşınma günü adreste kapıyı açanlar kiralık oda olmadığını söyler; ilan sahibi mesajlara cevap vermez. Önlem: odayı ve ev arkadaşlarını yerinde gör; kira sözleşmesinin kimin adına olduğunu ve ev sahibinin haberi olup olmadığını sor; görmediğin oda için depozito gönderme. Rakam ve süre yok; 20.11 sahte kiralık ilan videosu tekrar edilmedi (burada ev arkadaşlığı ve sözleşmenin kimde olduğu sorusu öne çıkıyor)",
+ "contact": {"name": "صاحبِ آگهی · اتاق برای هم‌خونه", "initial": "آ", "grad": ["#F687B3", "#702459"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۸۱",
+  "h1": "از روی عکس<br>اتاق گرفت.<br><span>اتاقی نبود.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "اتاقُ از روی عَکس گرفت. ولی همچین اتاقی، وجود نداشت."
+ },
+ "events": [
+  {"type": "in", "text": "اتاق هنوز خالیه. نزدیکِ مترو، با همه‌ی وسایل.", "time": "۱۸:۲۰"},
+  {"type": "out", "text": "عالیه. فردا عصر بیام ببینمش؟", "time": "۱۸:۲۲"},
+  {"type": "in", "text": "این هفته شهر نیستم. عکس‌ها که کامله.", "time": "۱۸:۲۳"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«عکس‌ها که کامله»", "p": "عکس، جای دیدنِ اتاق رو نمی‌گیره.", "voice": "نشونهٔ اول: عَکس‌ها که کامله. عَکس، جایِ دیدنِ اتاقُ نمی‌گیره."},
+  {"type": "out", "text": "پس هر وقت برگشتی، میام می‌بینم.", "time": "۱۸:۲۶"},
+  {"type": "in", "text": "سه نفرِ دیگه هم می‌خوانش. ودیعه رو بزن، مالِ تو.", "time": "۱۸:۲۷"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«ودیعه رو بزن»", "p": "برای اتاقی که ندیدی، پول نفرست.", "voice": "نشونهٔ دوم: ودیعه رُ بزن. برای اتاقی که ندیدی، پول نَفِرِست."},
+  {"type": "skip", "big": "روزِ اسباب‌کشی", "small": "جلوی درِ همون آدرس"},
+  {"type": "out", "text": "در رو باز کردن، می‌گن اینجا اتاقِ اجاره‌ای نداریم!", "time": "۱۲:۱۰"},
+  {"type": "status"},
+  {"type": "out", "text": "جواب بده! ودیعه‌ی من چی می‌شه؟", "time": "۱۲:۴۰", "unread": true}
+ ],
+ "lesson": {
+  "title": "دنبالِ اتاق و هم‌خونه‌ای؟",
+  "title_voice": "دنبالِ اتاق و هم‌خونه‌ای؟ سه نکته.",
+  "items": [
+   {"html": "<b>اتاق و هم‌خونه‌ها</b> رو<br>از نزدیک ببین", "voice": "اتاق و هم‌خونه‌ها رُ از نزدیک ببین."},
+   {"html": "بپرس <b>قرارداد به اسمِ کیه</b><br>و صاحب‌خونه خبر داره؟", "voice": "بپرس قرارداد به اسمِ کیه، و صاحب‌خونه خبر داره؟"},
+   {"html": "برای اتاقِ ندیده،<br><b>ودیعه نفرست</b>", "warn": true, "voice": "برای اتاقِ ندیده، ودیعه نَفِرِست."}
+  ]
+ },
+ "end": {
+  "h1": "اول اتاق رو ببین،<br><span>بعد ودیعه.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که دنبالِ اتاقه",
+  "voice": "اول اتاقُ ببین، بعد ودیعه. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}
