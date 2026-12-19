@@ -1,0 +1,36 @@
+{
+ "konu_tr": "Kiralık evde 'eşyalar yakında gelecek' sözü: ev sahibi evi eşyalı diye kiraya verir, 'buzdolabı ve çamaşır makinesi haftaya geliyor' der. Kiracı tarihi sözleşmeye yazmak ister; ev sahibi 'birkaç gün ileri geri, sipariş verdim, gelir' der. Kiracı 'eşyalı kirası ödüyorum, gelene kadar ne olacak' diye sorar; ev sahibi 'zorlaştırma, sen gel otur, ben takipteyim' der. İkinci ay mutfak hâlâ boştur; ev sahibi 'sözleşmeye buzdolabı yazmadık, kendin al' der. Önlem: henüz gelmemiş eşyaları adıyla yaz; geliş tarihini sözleşmeye yaz; 'gelecek' sözüyle eşyalı kirasını kabul etme. Rakam ve süre yok; 07.12 eşya listesi videosu tekrar edilmedi (orada mevcut eşyanın listesi, burada gelmemiş eşya ve tarihi)",
+ "contact": {"name": "صاحب‌خونه · خونه‌ی مبله", "initial": "ص", "grad": ["#68D391", "#22543D"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۸۴",
+  "h1": "خونه‌ی مبله<br>اجاره کرد.<br><span>یخچال نیومد.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "خونهٔ مبله اجاره کرد. ماهِ دوم شده، یخچال هنوز نیومده."
+ },
+ "events": [
+  {"type": "in", "text": "خونه مبله‌ست. یخچال و لباسشویی هم هفته‌ی دیگه میاد.", "time": "۱۳:۱۰"},
+  {"type": "out", "text": "خوبه. تاریخش رو توی قرارداد بنویسیم؟", "time": "۱۳:۱۲"},
+  {"type": "in", "text": "چند روز این‌ور اون‌ور. سفارش دادم، میاد.", "time": "۱۳:۱۳"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«سفارش دادم، میاد»", "p": "«میاد» تاریخ نیست.", "voice": "نشونهٔ اول: سفارش دادم، میاد. میاد، تاریخ نیست."},
+  {"type": "out", "text": "من اجاره‌ی مبله می‌دم. تا نیومده چی؟", "time": "۱۳:۱۶"},
+  {"type": "in", "text": "سخت نگیر. تو بیا بشین، من پیگیرم.", "time": "۱۳:۱۷"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«تو بیا بشین»", "p": "قبل از اومدن بنویس، نه بعدش.", "voice": "نشونهٔ دوم: تو بیا بشین. قبل از اومدن بنویس، نه بعدش."},
+  {"type": "skip", "big": "ماهِ دوم", "small": "آشپزخونه هنوز خالیه"},
+  {"type": "out", "text": "یخچال هنوز نیومده. من اجاره‌ی مبله می‌دم!", "time": "۱۹:۲۰"},
+  {"type": "in", "text": "توی قرارداد که یخچال ننوشتیم. خودت یکی بخر.", "time": "۲۱:۰۵"}
+ ],
+ "lesson": {
+  "title": "خونه‌ی مبله اجاره می‌کنی؟",
+  "title_voice": "خونهٔ مبله اجاره می‌کنی؟ سه نکته.",
+  "items": [
+   {"html": "وسایلی که <b>هنوز نیومده</b> رو<br>با اسم بنویس", "voice": "وسایلی که هنوز نیومده رُ، با اسم بنویس."},
+   {"html": "<b>تاریخِ اومدنش</b> رو<br>توی قرارداد بنویس", "voice": "تاریخِ اومدنِشُ، توی قرارداد بنویس."},
+   {"html": "با قولِ «میاد»،<br><b>اجاره‌ی مبله قبول نکن</b>", "warn": true, "voice": "با قولِ میاد، اجارهٔ مبله قبول نکن."}
+  ]
+ },
+ "end": {
+  "h1": "«میاد»<br><span>تاریخ نیست.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که دنبالِ خونه‌ست",
+  "voice": "میاد، تاریخ نیست. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

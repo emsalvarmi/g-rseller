@@ -1,0 +1,35 @@
+{
+ "konu_tr": "Sosyal medyada 'telefon / bilgisayar tamiri' hesabı: tamirci 'telefonu kuryeyle gönder, açınca fiyatı söylerim' der. Müşteri 'yalnızca ekranı kırık, tamirden önce haber verir misin' diye sorar; tamirci 'tabii, bunlar yazılmaz' der. Üç gün sonra tamirci ekranı, bataryayı ve anakartı değiştirdiğini söyler; müşteri 'ben yalnızca ekran demiştim' der; tamirci 'gerekliydi, parçaların parasını ver, telefonu al' der. Önlem: arızayı ve toplam fiyatı mesajla yazılı al; 'onayım olmadan parça değişmesin' diye yaz; fiyat yazılmadan cihazı teslim etme. Rakam ve süre yok; yasal kural iddiası yok",
+ "contact": {"name": "تعمیرکار · موبایل و لپ‌تاپ", "initial": "ت", "grad": ["#B794F4", "#44337A"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۸۵",
+  "h1": "فقط صفحه<br>شکسته بود.<br><span>پولِ سه قطعه.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "فقط صفحهٔ گوشیش شکسته بود. ولی پولِ سه تا قطعه ازش خواستن."
+ },
+ "events": [
+  {"type": "in", "text": "گوشی رو با پیک بفرست. بازش کنم، قیمت می‌گم.", "time": "۱۲:۴۰"},
+  {"type": "out", "text": "فقط صفحه‌ش شکسته. قبل از تعمیر خبر می‌دی؟", "time": "۱۲:۴۲"},
+  {"type": "in", "text": "آره بابا. این چیزا نوشتن نمی‌خواد.", "time": "۱۲:۴۳"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«نوشتن نمی‌خواد»", "p": "تا قیمت نوشته نشده، گوشی رو تحویل نده.", "voice": "نشونهٔ اول: نوشتن نمی‌خواد. تا قیمت نوشته نشده، گوشی رُ تحویل نده."},
+  {"type": "skip", "big": "سه روز بعد", "small": "گوشی هنوز پیشِ تعمیرکاره"},
+  {"type": "in", "text": "صفحه و باتری و برد رو عوض کردم. آماده‌ست.", "time": "۱۷:۱۵"},
+  {"type": "out", "text": "برد؟! من فقط صفحه رو گفته بودم!", "time": "۱۷:۱۶"},
+  {"type": "in", "text": "لازم بود. پولِ قطعه‌ها رو بده، گوشی رو ببر.", "time": "۱۷:۱۸"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«لازم بود»", "p": "از اول بنویس: بدونِ تأییدِ من، قطعه عوض نشه.", "voice": "نشونهٔ دوم: لازم بود. از اول بنویس: بدونِ تأییدِ من، قطعه عوض نشه."}
+ ],
+ "lesson": {
+  "title": "گوشی‌ت رو می‌دی تعمیر؟",
+  "title_voice": "گوشیت رُ میدی تعمیر؟ سه نکته.",
+  "items": [
+   {"html": "<b>ایراد و قیمتِ کل</b> رو<br>توی پیام بگیر", "voice": "ایراد و قیمتِ کلُ، توی پیام بگیر."},
+   {"html": "بنویس: <b>بدونِ تأییدِ من</b><br>قطعه عوض نشه", "voice": "بنویس: بدونِ تأییدِ من، قطعه عوض نشه."},
+   {"html": "تا قیمت نوشته نشده،<br><b>گوشی رو تحویل نده</b>", "warn": true, "voice": "تا قیمت نوشته نشده، گوشی رُ تحویل نده."}
+  ]
+ },
+ "end": {
+  "h1": "اول قیمت،<br><span>بعد تحویل.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که گوشیش خرابه",
+  "voice": "اول قیمت، بعد تحویل. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

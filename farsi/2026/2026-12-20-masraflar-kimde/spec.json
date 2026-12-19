@@ -1,0 +1,36 @@
+{
+ "konu_tr": "Ev alırken satıcının 'bütün devir masrafları bende' sözü: satıcı fiyatı indirmez ama 'devrin bütün masrafları bende' der. Alıcı bunu kâğıda yazmak ister; satıcı 'yazmaya gerek yok, sözüm sözdür' der. Alıcı hangi masrafların satıcıda olduğunu sorar; satıcı 'hepsi işte, kaporayı ver, gerisi bende' der. Devir günü tapu müdürlüğünün önünde masraflar alıcıdan istenir; satıcı 'ben kendi payımı söyledim, gerisi alıcıda' der. Önlem: hangi masrafın kimde olduğunu tek tek sor; yazıp iki taraf imzalasın; yazılmadan kapora verme. Rakam, oran ve yasal paylaşım kuralı yok (tapu harcının kimden alındığı resmî metinden doğrulanamadı, içerikte yer almıyor); 06.12 kapora videosu tekrar edilmedi",
+ "contact": {"name": "فروشنده · آپارتمانِ دوخوابه", "initial": "ف", "grad": ["#F6AD55", "#7B341E"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۸۳",
+  "h1": "گفت هزینه‌ها<br>با من.<br><span>روزِ انتقال، نبود.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "گفت همهٔ هزینه‌ها با من. روزِ انتقال، حرفش عوض شد."
+ },
+ "events": [
+  {"type": "in", "text": "قیمت همینه. ولی همه‌ی هزینه‌های انتقال با من.", "time": "۱۶:۰۵"},
+  {"type": "out", "text": "عالیه. پس همین رو روی کاغذ بنویسیم؟", "time": "۱۶:۰۷"},
+  {"type": "in", "text": "نوشتن نمی‌خواد. من حرفم حرفه.", "time": "۱۶:۰۸"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«من حرفم حرفه»", "p": "قولی که نوشته نشه، بعداً ثابت نمی‌شه.", "voice": "نشونهٔ اول: من حرفم حَرفه. قولی که نوشته نشه، بعداً ثابت نمیشه."},
+  {"type": "out", "text": "دقیقاً کدوم هزینه‌ها با شماست؟", "time": "۱۶:۱۱"},
+  {"type": "in", "text": "همه‌ش دیگه. بیعانه رو بده، بقیه‌ش با من.", "time": "۱۶:۱۲"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«همه‌ش دیگه»", "p": "«همه» اسم نداره. بپرس کدوم هزینه، با کیه.", "voice": "نشونهٔ دوم: هَمَش دیگه. همه، اسم نداره. بپرس کدوم هزینه، با کیه."},
+  {"type": "skip", "big": "روزِ انتقالِ سند", "small": "جلوی اداره‌ی تاپو"},
+  {"type": "out", "text": "هزینه‌ها رو از من می‌خوان! مگه با شما نبود؟", "time": "۱۰:۳۰"},
+  {"type": "in", "text": "من سهمِ خودم رو گفتم. بقیه‌ش با خریداره.", "time": "۱۰:۳۲"}
+ ],
+ "lesson": {
+  "title": "گفتن هزینه‌ها با فروشنده‌ست؟",
+  "title_voice": "گفتن هزینه‌ها با فروشنده است؟ سه نکته.",
+  "items": [
+   {"html": "بپرس <b>کدوم هزینه</b><br>با کیه", "voice": "بپرس کدوم هزینه، با کیه."},
+   {"html": "همین رو <b>بنویسید</b><br>و هر دو امضا کنید", "voice": "همین رُ بنویسید، و هر دو امضا کنید."},
+   {"html": "تا نوشته نشده،<br><b>بیعانه نده</b>", "warn": true, "voice": "تا نوشته نشده، بیعانه نده."}
+  ]
+ },
+ "end": {
+  "h1": "هزینه با کیه؟<br><span>روی کاغذ.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که خونه می‌خره",
+  "voice": "هزینه با کیه؟ روی کاغذ. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}
