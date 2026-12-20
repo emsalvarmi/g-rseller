@@ -1,0 +1,36 @@
+{
+ "konu_tr": "Arsa alırken 'imar yakında gelecek' sözü: satıcı arsanın ucuz olduğunu, çünkü henüz yapı izni olmadığını ama 'gelmek üzere' olduğunu söyler. Alıcı 'belediye mi söyledi' diye sorar; satıcı 'herkes biliyor, seneye burası villa dolar' der. Alıcı önce belediyeye sormak ister; satıcı 'sen sorana kadar fiyat iki katına çıkar, bu hafta bağla' der. Bir yıl sonra belediyenin cevabı: bu arsada yapı izni yok; satıcı 'geliyor dedim, ne zaman demedim' der. Önlem: imar durumunu (İmar durumu) belediyenin kendisinden sor; tapuda taşınmazın niteliğinde ne yazdığını gör; 'gelecek' sözüyle yapı arsası parası verme. Rakam, süre ve mevzuat maddesi yok; 08.12 manzara videosu tekrar edilmedi (orada komşu arsa, burada alınan arsanın kendisi)",
+ "contact": {"name": "فروشنده · زمینِ کنارِ جاده", "initial": "ف", "grad": ["#F6E05E", "#744210"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۸۶",
+  "h1": "زمین خرید<br>که خونه بسازه.<br><span>اجازه‌ی ساخت نداشت.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "زمین خرید که خونه بسازه. یه سال بعد فهمید، اجازهٔ ساخت نداره."
+ },
+ "events": [
+  {"type": "in", "text": "ارزونه چون هنوز اجازه‌ی ساخت نداره. ولی داره میاد.", "time": "۱۱:۲۰"},
+  {"type": "out", "text": "از کجا معلومه که میاد؟ شهرداری گفته؟", "time": "۱۱:۲۲"},
+  {"type": "in", "text": "همه می‌دونن. سالِ دیگه این‌جا پرِ ویلاست.", "time": "۱۱:۲۳"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«همه می‌دونن»", "p": "«همه می‌دونن» برگه نیست. از شهرداری بپرس.", "voice": "نشونهٔ اول: همه می‌دونن. همه می‌دونن، برگه نیست. از شهرداری بپرس."},
+  {"type": "out", "text": "اول خودم از شهرداری بپرسم، بعد خبر می‌دم.", "time": "۱۱:۲۶"},
+  {"type": "in", "text": "تا تو بپرسی قیمت دو برابر شده. همین هفته ببند.", "time": "۱۱:۲۷"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«همین هفته ببند»", "p": "عجله‌ی فروشنده، جوابِ شهرداری نیست.", "voice": "نشونهٔ دوم: همین هفته ببند. عجلهٔ فروشنده، جوابِ شهرداری نیست."},
+  {"type": "skip", "big": "یه سال بعد", "small": "جوابِ شهرداری رسید"},
+  {"type": "out", "text": "شهرداری می‌گه این زمین اجازه‌ی ساخت نداره!", "time": "۱۴:۱۰"},
+  {"type": "in", "text": "من گفتم «داره میاد». نگفتم کِی.", "time": "۱۶:۴۵"}
+ ],
+ "lesson": {
+  "title": "زمین می‌خری که بسازی؟",
+  "title_voice": "زمین می‌خری که بسازی؟ سه نکته.",
+  "items": [
+   {"html": "<b>وضعیتِ ساخت‌وساز</b> رو<br>از خودِ شهرداری بپرس", "voice": "وضعیتِ ساختُ ساز رُ، از خودِ شهرداری بپرس."},
+   {"html": "توی تاپو ببین<br><b>نوعِ زمین</b> چی نوشته", "voice": "توی تاپو ببین، نوعِ زمین چی نوشته."},
+   {"html": "با قولِ «داره میاد»،<br><b>پولِ زمینِ قابلِ ساخت نده</b>", "warn": true, "voice": "با قولِ داره میاد، پولِ زمینِ قابلِ ساخت نده."}
+  ]
+ },
+ "end": {
+  "h1": "اول شهرداری،<br><span>بعد زمین.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که زمین می‌خره",
+  "voice": "اول شهرداری، بعد زمین. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

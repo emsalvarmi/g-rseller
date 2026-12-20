@@ -1,0 +1,36 @@
+{
+ "konu_tr": "Kiralık evde 'üst kattaki tadilat bu hafta bitiyor' sözü: evden çalışan kiracı adayı; ev sahibi 'üst katta biraz tadilat var, bu hafta biter' der. Kiracı emin olmak ister; ev sahibi 'yüzde yüz, son işleri' der. Kiracı yöneticiye sormak ister; ev sahibi 'yöneticiyi karıştırma, bugün imzalamazsan başkasına veririm' der. Yedinci hafta hâlâ her gün matkap sesi vardır; ev sahibi 'ben ne bileyim, komşu bana öyle demişti' der. Önlem: tadilatın ne kadar süreceğini bina yöneticisine ve tadilatı yaptıran komşuya sor; evi iş saatlerinde de gör; sormadan imzalama. Rakam, süre ve mevzuat maddesi yok; 14.12 'sessiz ev' videosu tekrar edilmedi (orada satın alma ve kalıcı gürültü, burada kiralama ve 'yakında biter' sözü)",
+ "contact": {"name": "صاحب‌خونه · آپارتمانِ یه‌خوابه", "initial": "ص", "grad": ["#63B3ED", "#2A4365"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۸۷",
+  "h1": "از خونه<br>کار می‌کنه.<br><span>بالاسرش، دریل.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "از خونه کار می‌کنه. ولی طبقهٔ بالا، هر روز دِریل می‌زنن."
+ },
+ "events": [
+  {"type": "in", "text": "طبقه‌ی بالا یه کم تعمیرات دارن. این هفته تمومه.", "time": "۱۰:۱۵"},
+  {"type": "out", "text": "من از خونه کار می‌کنم. مطمئنید این هفته تمومه؟", "time": "۱۰:۱۷"},
+  {"type": "in", "text": "صددرصد. کارای آخرشونه.", "time": "۱۰:۱۸"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«صددرصد»", "p": "تعمیرات مالِ صاحب‌خونه نیست. از مدیرِ ساختمون بپرس.", "voice": "نشونهٔ اول: صد در صد. تعمیرات مالِ صاحب‌خونه نیست. از مدیرِ ساختمون بپرس."},
+  {"type": "out", "text": "می‌شه از مدیرِ ساختمون بپرسم تا کِی طول می‌کشه؟", "time": "۱۰:۲۱"},
+  {"type": "in", "text": "مدیر رو قاطی نکن. امروز امضا نکنی، می‌دمش به یکی دیگه.", "time": "۱۰:۲۲"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«مدیر رو قاطی نکن»", "p": "وقتی نمی‌ذارن بپرسی، حتماً بپرس.", "voice": "نشونهٔ دوم: مدیرُ قاطی نکن. وقتی نمی‌ذارن بپرسی، حتماً بپرس."},
+  {"type": "skip", "big": "هفته‌ی هفتم", "small": "ساعتِ نهِ صبح، وسطِ جلسه‌ی کاری"},
+  {"type": "out", "text": "هنوز هر روز دریل می‌زنن! گفتید یه هفته!", "time": "۰۹:۰۵"},
+  {"type": "in", "text": "من چه می‌دونستم؟ همسایه به من این‌طور گفته بود.", "time": "۱۲:۴۰"}
+ ],
+ "lesson": {
+  "title": "کنارِ خونه تعمیراته؟",
+  "title_voice": "کنارِ خونه تعمیراته؟ سه نکته.",
+  "items": [
+   {"html": "از <b>مدیرِ ساختمون</b> بپرس<br>تا کِی طول می‌کشه", "voice": "از مدیرِ ساختمون بپرس، تا کِی طول می‌کشه."},
+   {"html": "خونه رو <b>توی ساعتِ کار</b><br>هم ببین", "voice": "خونه رُ، توی ساعتِ کار هم ببین."},
+   {"html": "تا نپرسیدی،<br><b>قرارداد رو امضا نکن</b>", "warn": true, "voice": "تا نپرسیدی، قراردادُ امضا نکن."}
+  ]
+ },
+ "end": {
+  "h1": "اول بپرس،<br><span>بعد امضا.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که دنبالِ خونه‌ست",
+  "voice": "اول بپرس، بعد امضا. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "konu_tr": "İkinci el araçta 'ruhsat kuzenimin adına, ama satışı ben yapıyorum' sözü: satıcı aracın kuzeninin adına kayıtlı olduğunu, satışın kendisinde olduğunu söyler. Alıcı devir günü sahibinin notere gelip gelmeyeceğini sorar; satıcı 'o meşgul, her şey bende' der. Alıcı vekâletname sorar; satıcı 'vekâlete ne gerek var, akrabayız, kaporayı ver, arabayı tutayım' der. Bir hafta sonra satıcı 'kuzenim vazgeçti, satmıyor; kapora da harcandı' der. Önlem: ruhsattaki adı satıcının kimliğiyle karşılaştır; satıcı sahibi değilse noter vekâletnamesini gör; sahibi ya da vekili olmayan kişiye kapora verme. Dayanak yalnızca yerleşik kural: araç satışı noterde, kayıtlı malik ya da vekili tarafından yapılır. Rakam, süre ve madde numarası yok; 22.11 noter dışı satış ve 18.12 miras ev videoları tekrar edilmedi",
+ "contact": {"name": "فروشنده · ماشینِ دست‌دوم", "initial": "ف", "grad": ["#FC8181", "#742A2A"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۸۸",
+  "h1": "بیعانه‌ی ماشین<br>رو داد.<br><span>ماشین مالِ اون نبود.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "بیعانهٔ ماشینُ داد. ولی ماشین، اصلاً مالِ فروشنده نبود."
+ },
+ "events": [
+  {"type": "in", "text": "ماشین به اسمِ پسرعمومه. ولی فروشش با منه.", "time": "۱۸:۳۰"},
+  {"type": "out", "text": "پس روزِ انتقال، خودش میاد نوتر؟", "time": "۱۸:۳۲"},
+  {"type": "in", "text": "اون سرش شلوغه. همه‌کاره منم، خیالت راحت.", "time": "۱۸:۳۳"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«همه‌کاره منم»", "p": "ماشین رو فقط صاحبش یا وکیلش می‌تونه بفروشه.", "voice": "نشونهٔ اول: همه‌کاره منم. ماشینُ، فقط صاحبش یا وکیلش می‌تونه بفروشه."},
+  {"type": "out", "text": "وکالت‌نامه دارید؟ می‌شه ببینم؟", "time": "۱۸:۳۶"},
+  {"type": "in", "text": "وکالت واسه چی؟ فامیلیم. بیعانه رو بده، نگهش دارم.", "time": "۱۸:۳۷"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«فامیلیم»", "p": "فامیل بودن، وکالت‌نامه نیست.", "voice": "نشونهٔ دوم: فامیلیم. فامیل بودن، وکالت‌نامه نیست."},
+  {"type": "skip", "big": "یه هفته بعد", "small": "هنوز خبری از نوتر نیست"},
+  {"type": "out", "text": "پس کِی بریم نوتر؟ یه هفته‌ست منتظرم.", "time": "۲۰:۱۰"},
+  {"type": "in", "text": "پسرعموم پشیمون شد، نمی‌فروشه. بیعانه هم خرج شد.", "time": "۲۳:۰۲"}
+ ],
+ "lesson": {
+  "title": "ماشین به اسمِ یکی دیگه‌ست؟",
+  "title_voice": "ماشین به اسمِ یکی دیگه است؟ سه نکته.",
+  "items": [
+   {"html": "اسمِ روی <b>کارتِ ماشین</b> رو<br>با کارتِ فروشنده مقایسه کن", "voice": "اسمِ روی کارتِ ماشینُ، با کارتِ فروشنده مقایسه کن."},
+   {"html": "صاحبش نیست؟<br><b>وکالت‌نامه‌ی نوتر</b> رو ببین", "voice": "صاحبش نیست؟ وکالت‌نامهٔ نوتر رُ ببین."},
+   {"html": "به کسی که صاحب نیست،<br><b>بیعانه نده</b>", "warn": true, "voice": "به کسی که صاحب نیست، بیعانه نده."}
+  ]
+ },
+ "end": {
+  "h1": "اول اسمِ صاحب،<br><span>بعد بیعانه.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که ماشین می‌خره",
+  "voice": "اول اسمِ صاحب، بعد بیعانه. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}
