@@ -1,0 +1,35 @@
+{
+ "konu_tr": "Ev alırken gösterilen daire ile tapudaki daire aynı mı: alıcı beşinci katta manzaralı bir daire görür ve beğenir. Tapuyu ister; malik 'aynı bina, numara önemli değil' der. Alıcı tapuda başka bir daire numarası ve birinci kat yazdığını fark eder; malik 'yazım hatası, devir günü düzelir, kaporayı ver' der. Anahtar teslim günü alıcıya birinci kattaki, otoparka bakan daire teslim edilir; malik 'tapuyu gördün, bu daireyi aldın' der. Önlem: tapudaki daire numarasını ve katı kendin oku; gördüğün daireyle aynı mı diye tapu müdürlüğünden ya da bina yöneticisinden sor; netleşmeden kapora verme. Dayanak yalnızca yerleşik kural: tapuda bağımsız bölümün numarası ve katı yazar, devredilen tapuda yazan bağımsız bölümdür. Kapı numarası ile tapudaki numara her zaman aynı olmayabilir, bu yüzden 'sor ve netleştir' denir. Rakam, süre ve madde yok",
+ "contact": {"name": "مالک · آپارتمانِ فروشی", "initial": "م", "grad": ["#63B3ED", "#2A4365"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۸۹",
+  "h1": "طبقه‌ی پنجم<br>رو دید.<br><span>اول رو خرید.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "طبقهٔ پنجمُ دید. ولی سندِ طبقهٔ اولُ گرفت."
+ },
+ "events": [
+  {"type": "out", "text": "خونه رو پسندیدم. تاپو رو می‌شه ببینم؟", "time": "۱۷:۱۰"},
+  {"type": "in", "text": "تاپو مالِ همین ساختمونه. شماره‌ش مهم نیست.", "time": "۱۷:۱۲"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«شماره‌ش مهم نیست»", "p": "شماره و طبقه‌ی واحد، روی تاپو نوشته شده.", "voice": "نشونهٔ اول: شُمارَش مهم نیست. شماره و طبقهٔ واحد، روی تاپو نوشته شده."},
+  {"type": "out", "text": "ولی روی تاپو نوشته طبقه‌ی اول. ما طبقه‌ی پنجمیم.", "time": "۱۷:۲۰"},
+  {"type": "in", "text": "اشتباهِ تایپیه. روزِ انتقال درست می‌شه. بیعانه رو بده.", "time": "۱۷:۲۱"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«روزِ انتقال درست می‌شه»", "p": "همون واحدی به اسمت می‌شه که روی تاپو نوشته.", "voice": "نشونهٔ دوم: روزِ انتقال درست میشه. همون واحدی به اسمت میشه، که روی تاپو نوشته."},
+  {"type": "skip", "big": "روزِ تحویلِ کلید", "small": "طبقه‌ی اول، رو به پارکینگ"},
+  {"type": "out", "text": "این که اون خونه نیست! من طبقه‌ی پنجم رو دیدم.", "time": "۱۱:۰۵"},
+  {"type": "in", "text": "تاپو رو که خودت دیدی. همین واحد رو خریدی.", "time": "۱۱:۳۰"}
+ ],
+ "lesson": {
+  "title": "خونه رو دیدی و پسندیدی؟",
+  "title_voice": "خونه رُ دیدی و پسندیدی؟ سه نکته.",
+  "items": [
+   {"html": "<b>شماره و طبقه‌ی واحد</b> رو<br>روی تاپو بخون", "voice": "شماره و طبقهٔ واحدُ، روی تاپو بخون."},
+   {"html": "از <b>اداره‌ی تاپو</b> یا مدیرِ ساختمون<br>بپرس: همون خونه‌ست؟", "voice": "از ادارهٔ تاپو یا مدیرِ ساختمون بپرس: همون خونه است؟"},
+   {"html": "تا روشن نشده،<br><b>بیعانه نده</b>", "warn": true, "voice": "تا روشن نشده، بیعانه نده."}
+  ]
+ },
+ "end": {
+  "h1": "همون خونه‌ای<br>رو بخر<br><span>که دیدی.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که خونه می‌خره",
+  "voice": "همون خونه‌ای رُ بخر، که دیدی. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

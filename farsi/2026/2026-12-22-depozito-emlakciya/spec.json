@@ -1,0 +1,36 @@
+{
+ "konu_tr": "Kiralık evde 'depozitoyu bana ver, ev sahibine ben iletirim' diyen emlakçı: kiracı depozitoyu doğrudan ev sahibinin hesabına göndermek ister; emlakçı 'o bu işlerle uğraşmaz, ben iletirim' der. Kiracı makbuz ister; emlakçı 'makbuza ne gerek var, beni herkes tanır, nakit getir' der. Tahliye günü ev sahibi depozito almadığını söyler; emlakçı 'ben o zaman ona verdim, ondan al' der. Önlem: depozitoyu bankadan ev sahibinin hesabına gönder; depozitoyu kimin aldığını sözleşmeye yaz; makbuzsuz nakit depozito verme. Rakam, süre ve madde yok; 21.11 (geri verilmeyen depozito) ve 28.11 (emlakçıya hizmet bedeli) videoları tekrar edilmedi: burada tuzak depozitonun kime ulaştığının belgesiz kalması",
+ "contact": {"name": "مشاورِ املاک · خونه‌ی اجاره‌ای", "initial": "م", "grad": ["#68D391", "#22543D"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۹۰",
+  "h1": "ودیعه رو<br>به مشاور داد.<br><span>صاحب‌خونه: «نگرفتم.»</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "ودیعه رُ داد به مشاورِ املاک. حالا صاحب‌خونه میگه: من چیزی نگرفتم."
+ },
+ "events": [
+  {"type": "in", "text": "صاحب‌خونه قبول کرد. ودیعه رو بده به من، می‌رسونم.", "time": "۱۶:۰۵"},
+  {"type": "out", "text": "نمی‌شه مستقیم بزنم به حسابِ خودش؟", "time": "۱۶:۰۷"},
+  {"type": "in", "text": "اون حوصله‌ی این کارها رو نداره. من می‌رسونم.", "time": "۱۶:۰۸"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«من می‌رسونم»", "p": "باید معلوم باشه ودیعه دستِ کی رسیده.", "voice": "نشونهٔ اول: من می‌رسونم. باید معلوم باشه، ودیعه دستِ چه کسی رسیده."},
+  {"type": "out", "text": "باشه، پس یه رسید بهم بدید.", "time": "۱۶:۱۱"},
+  {"type": "in", "text": "رسید واسه چی؟ همه منو می‌شناسن. نقد بیار، تمومه.", "time": "۱۶:۱۲"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«همه منو می‌شناسن»", "p": "شناختن، رسید نیست.", "voice": "نشونهٔ دوم: همه منُ می‌شناسن. شناختن، رسید نیست."},
+  {"type": "skip", "big": "روزِ تخلیه", "small": "کلید رو تحویل داده"},
+  {"type": "out", "text": "صاحب‌خونه می‌گه ودیعه‌ای نگرفته! پولِ من کو؟", "time": "۱۳:۱۵"},
+  {"type": "in", "text": "من همون موقع دادم بهش. برو از خودش بگیر.", "time": "۱۵:۴۰"}
+ ],
+ "lesson": {
+  "title": "ودیعه رو به مشاور می‌دی؟",
+  "title_voice": "ودیعه رُ به مشاور میدی؟ سه نکته.",
+  "items": [
+   {"html": "ودیعه رو <b>از بانک</b><br>به حسابِ صاحب‌خونه بزن", "voice": "ودیعه رُ از بانک، به حسابِ صاحب‌خونه بزن."},
+   {"html": "توی قرارداد بنویس<br><b>ودیعه رو کی گرفته</b>", "voice": "توی قرارداد بنویس، ودیعه رُ چه کسی گرفته."},
+   {"html": "بدونِ رسید،<br><b>ودیعه‌ی نقد نده</b>", "warn": true, "voice": "بدونِ رسید، ودیعهٔ نقد نده."}
+  ]
+ },
+ "end": {
+  "h1": "رسید نداری؟<br><span>ودیعه نده.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که خونه اجاره می‌کنه",
+  "voice": "رسید نداری؟ ودیعه نده. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

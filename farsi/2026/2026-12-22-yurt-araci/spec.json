@@ -1,0 +1,37 @@
+{
+ "konu_tr": "Öğrenci yurdunda 'yer ayırtma' parası isteyen aracı: aracı 'yurtlar doldu, ama sana bir yatak ayırdım' der. Öğrenci yurdu kendisi aramak ister; aracı 'onlar telefona bakmaz, her şey benim üzerimden' der. Öğrenci parayı yurdun hesabına göndermeyi sorar; aracı 'hayır, benim hesabıma at, ben onlarla hesaplaşırım' der. Dönem başında yurdun kayıt masasında öğrencinin adı listede yoktur, aracıyı da tanımazlar; aracı mesajlara cevap vermez. Önlem: boş yer olup olmadığını yurdun kendisinden sor; parayı yurdun kendi hesabına gönder ve makbuz al; aracıya 'yer ayırtma' parası verme. Rakam, süre ve madde yok; 19.12 oda ilanı ve 06.12 okul kaydı videoları tekrar edilmedi (burada kurumun kendisinden doğrulama ve kurumun hesabı öne çıkıyor). Güncel karar taramasında son iki günde yeni doğrulanmış karar çıkmadı",
+ "contact": {"name": "واسطه · خوابگاهِ دانشجویی", "initial": "و", "grad": ["#F6AD55", "#7B341E"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۹۱",
+  "h1": "پولِ خوابگاه<br>رو داد.<br><span>جایی نداشت.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "پولِ خوابگاهُ داد. ولی روزِ اول، اسمش توی هیچ لیستی نبود."
+ },
+ "events": [
+  {"type": "in", "text": "خوابگاه‌ها پر شده. ولی من یه تخت برات نگه داشتم.", "time": "۲۰:۱۵"},
+  {"type": "out", "text": "خودم به خوابگاه زنگ بزنم، بپرسم؟", "time": "۲۰:۱۷"},
+  {"type": "in", "text": "اونا تلفن جواب نمی‌دن. همه‌چی از طریقِ منه.", "time": "۲۰:۱۸"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«همه‌چی از طریقِ منه»", "p": "جای خالی رو خودِ خوابگاه باید تأیید کنه.", "voice": "نشونهٔ اول: همه‌چی از طریق منه. جایِ خالی رُ، خودِ خوابگاه باید تأیید کنه."},
+  {"type": "out", "text": "پولِ رزرو رو به حسابِ خوابگاه بزنم؟", "time": "۲۰:۲۱"},
+  {"type": "in", "text": "نه، بزن به حسابِ من. خودم باهاشون حساب می‌کنم.", "time": "۲۰:۲۲"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«بزن به حسابِ من»", "p": "پولِ خوابگاه، به حسابِ خودِ خوابگاه می‌ره.", "voice": "نشونهٔ دوم: بزن به حسابِ من. پولِ خوابگاه، به حسابِ خودِ خوابگاه میره."},
+  {"type": "skip", "big": "اولِ ترم", "small": "جلوی پذیرشِ خوابگاه، با دو تا چمدون"},
+  {"type": "out", "text": "می‌گن اسمم توی لیست نیست! تو رو هم نمی‌شناسن.", "time": "۱۰:۲۰"},
+  {"type": "status"},
+  {"type": "out", "text": "امشب کجا بمونم؟ جواب بده!", "time": "۱۰:۵۵", "unread": true}
+ ],
+ "lesson": {
+  "title": "دنبالِ خوابگاهی؟",
+  "title_voice": "دنبالِ خوابگاهی؟ سه نکته.",
+  "items": [
+   {"html": "جای خالی رو<br>از <b>خودِ خوابگاه</b> بپرس", "voice": "جایِ خالی رُ، از خودِ خوابگاه بپرس."},
+   {"html": "پول رو به <b>حسابِ خوابگاه</b> بزن<br>و رسید بگیر", "voice": "پولُ به حسابِ خوابگاه بزن، و رسید بگیر."},
+   {"html": "به واسطه،<br><b>پولِ «رزرو» نده</b>", "warn": true, "voice": "به واسطه، پولِ رزرو نده."}
+  ]
+ },
+ "end": {
+  "h1": "اول خوابگاه،<br><span>بعد پول.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای یه دانشجو",
+  "voice": "اول خوابگاه، بعد پول. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}
