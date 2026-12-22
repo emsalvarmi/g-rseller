@@ -1,0 +1,36 @@
+{
+ "konu_tr": "Sahte 'ikamet sonucu sorgulama' bağlantısı: tanınmayan numaradan 'ikamet başvurunuzun sonucu hazır, bu bağlantıdan bakın' mesajı gelir; 'bu Göç İdaresi'nin sitesi mi' sorusuna 'evet, yeni sistem, pasaport numaranızı girin' denir; site 'sorgu ücreti' ister, 'kartla ödeyin, SMS kodunu da girin' denir. On dakika sonra karttan üç kez para çekilir, numara cevap vermez. Önlem: adresin sonunu oku (devlet sitelerinin adresi gov.tr ile biter); adresi kendin yaz, mesajdaki bağlantıya tıklama; mesajdaki bağlantıya kart bilgisi girme. Rakam, süre ve madde yok; belirli bir resmî sistemin adı verilmedi; 23.11 (sahte memur mesajı), 25.11 (kargo bağlantısı) ve 28.11 (banka araması) videoları tekrar edilmedi: burada tuzak resmî görünen sorgulama sitesi, önlem adresin kontrolü",
+ "contact": {"name": "«نتیجه‌ی اقامت» · شماره‌ی ناشناس", "initial": "؟", "grad": ["#B794F4", "#44337A"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۹۴",
+  "h1": "«اقامتت اومد.»<br>روی لینک زد.<br><span>کارتش خالی شد.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "پیام اومد: نتیجهٔ اقامتت اومد. روی لینک زد. کارتش خالی شد."
+ },
+ "events": [
+  {"type": "in", "text": "نتیجه‌ی اقامتِ شما آماده‌ست. از این لینک ببینید 🔗", "time": "۱۳:۰۲"},
+  {"type": "out", "text": "این سایتِ اداره‌ی مهاجرته؟", "time": "۱۳:۰۴"},
+  {"type": "in", "text": "بله، سامانه‌ی جدیده. شماره‌ی پاسپورت رو وارد کنید.", "time": "۱۳:۰۴"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«سامانه‌ی جدیده»", "p": "نشانیِ سایتِ دولتی به gov.tr ختم می‌شه.", "voice": "نشونهٔ اول: سامانهٔ جدیده. نشونیِ سایتِ دولتی، آخَرِش جی ُ ویی، تی آر داره."},
+  {"type": "out", "text": "وارد کردم. هزینه‌ی استعلام می‌خواد!", "time": "۱۳:۰۷"},
+  {"type": "in", "text": "مبلغِ کمیه. با کارت بدید، کدِ پیامک رو هم بزنید.", "time": "۱۳:۰۷"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«کدِ پیامک رو بزنید»", "p": "اون کد یعنی اجازه‌ی برداشت از کارتت.", "voice": "نشونهٔ دوم: کدِ پیامکُ بزنید. اون کد، یعنی اجازهٔ برداشت از کارتت."},
+  {"type": "skip", "big": "ده دقیقه بعد", "small": "سه تا پیامکِ برداشت از بانک"},
+  {"type": "out", "text": "از کارتم سه بار پول برداشت شده!!", "time": "۱۳:۱۹", "unread": true},
+  {"type": "status"}
+ ],
+ "lesson": {
+  "title": "لینکِ «نتیجه‌ی اقامت» اومد؟",
+  "title_voice": "لینکِ نتیجهٔ اقامت اومد؟ سه نکته.",
+  "items": [
+   {"html": "<b>آخرِ نشانی</b> رو بخون:<br>باید gov.tr باشه", "voice": "آخَرِ نشونی رُ بخون. باید جی ُ ویی، تی آر باشه."},
+   {"html": "نشانی رو <b>خودت تایپ کن</b>؛<br>روی لینک نزن", "voice": "نشونی رُ خودت تایپ کن. روی لینک نزن."},
+   {"html": "توی لینکِ پیام،<br><b>اطلاعاتِ کارت نزن</b>", "warn": true, "voice": "توی لینکِ پیام، اطلاعاتِ کارت نزن."}
+  ]
+ },
+ "end": {
+  "h1": "لینک فرستادن؟<br><span>نشانی رو بخون.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که منتظرِ اقامته",
+  "voice": "لینک فرستادن؟ اول نشونی رُ بخون. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

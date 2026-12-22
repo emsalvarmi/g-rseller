@@ -1,0 +1,36 @@
+{
+ "konu_tr": "Kiralık evde 'sözleşme Türkçe, çeviriye gerek yok, sana anlattığımın aynısı' diyen ev sahibi: kiracı Türkçe bilmez, bir nüsha isteyip çevirtmek ister; ev sahibi 'gerek yok, sana söylediğimin aynısı', 'vaktim yok, standart sözleşme, herkes bunu imzalar' der. Üçüncü ay bina yöneticisi aidat ister; ev sahibi 'sözleşmeyi oku, aidat kiracıda yazıyor, imza senin' der. Önlem: imzadan önce bir nüsha al; kendi seçtiğin birine çevirt; anlamadığın metni imzalama. Rakam, süre ve madde yok; 19.11 (satıcının tercümanı) ve 17.12 (tarife formu) videoları tekrar edilmedi: burada tuzak kira sözleşmesinin okunmadan, sözlü anlatıma güvenilerek imzalanması",
+ "contact": {"name": "صاحب‌خونه · روزِ قرارداد", "initial": "ص", "grad": ["#F6AD55", "#9C4221"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۹۳",
+  "h1": "ترکی بلد نبود.<br>امضا کرد.<br><span>چی رو امضا کرد؟</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "ترکی بلد نبود. قراردادِ اجاره رُ امضا کرد. ولی چی رُ امضا کرد؟"
+ },
+ "events": [
+  {"type": "in", "text": "قرارداد آماده‌ست. بیا امضا کن، کلید رو بگیر.", "time": "۱۰:۱۵"},
+  {"type": "out", "text": "ترکیه. می‌شه یه نسخه بفرستید، بدم ترجمه کنن؟", "time": "۱۰:۱۷"},
+  {"type": "in", "text": "ترجمه نمی‌خواد. همونه که بهت گفتم.", "time": "۱۰:۱۸"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«همونه که بهت گفتم»", "p": "چیزی که امضا می‌کنی متنه، نه حرف.", "voice": "نشونهٔ اول: همونه که بِهِت گفتم. چیزی که امضا میکنی مَتنه، نه حرف."},
+  {"type": "out", "text": "فقط یه روز وقت بدید بخونمش.", "time": "۱۰:۲۰"},
+  {"type": "in", "text": "وقت ندارم. قراردادِ استاندارده، همه همین رو امضا می‌کنن.", "time": "۱۰:۲۱"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«همه امضا می‌کنن»", "p": "عجله‌ی اون، دلیلِ نخوندنِ تو نیست.", "voice": "نشونهٔ دوم: همه امضا میکنن. عجلهٔ اون، دلیلِ نخوندنِ تو نیست."},
+  {"type": "skip", "big": "ماهِ سوم", "small": "مدیرِ ساختمون شارژ می‌خواد"},
+  {"type": "out", "text": "شما گفتید شارژ با خودتونه!", "time": "۱۸:۴۰"},
+  {"type": "in", "text": "قرارداد رو بخون. نوشته با مستأجره. امضای خودته.", "time": "۲۰:۱۰"}
+ ],
+ "lesson": {
+  "title": "قراردادِ ترکی جلوته؟",
+  "title_voice": "قراردادِ ترکی جلوته؟ سه نکته.",
+  "items": [
+   {"html": "قبل از امضا،<br><b>یه نسخه بگیر</b>", "voice": "قبل از امضا، یه نسخه بگیر."},
+   {"html": "بده کسی ترجمه کنه<br>که <b>خودت انتخاب کردی</b>", "voice": "بده کسی ترجمه کنه، که خودت انتخاب کردی."},
+   {"html": "متنی که نمی‌فهمی،<br><b>امضا نکن</b>", "warn": true, "voice": "متنی که نمی‌فهمی، امضا نکن."}
+  ]
+ },
+ "end": {
+  "h1": "نخوندی؟<br><span>امضا نکن.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که تازه اومده ترکیه",
+  "voice": "نخوندی؟ امضا نکن. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

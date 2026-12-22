@@ -1,0 +1,36 @@
+{
+ "konu_tr": "Ev alırken 'bu ev krediye uygun' sözü: alıcı evi banka kredisiyle alacaktır; malik 'yüzde yüz kredi çıkar, sormaya gerek yok, buradaki bütün daireler krediyle satıldı' der. Alıcı 'kredi çıkmazsa kapora geri verilsin diye yazalım' der; malik 'kaporayı ver, kredi bende' der. İki hafta sonra banka başvuruyu reddeder; malik 'parayı sen bulamadın, kapora geri verilmez' der. Önlem: kaporadan önce bankanın kendisine sor; 'kredi çıkmazsa kapora iade edilir' şartını yazdır; satıcının sözüyle kapora verme. Rakam, oran, süre ve madde yok; 06.12 (kapora yazılı belge) videosu tekrar edilmedi: burada tuzak kredinin bankaya sorulmadan satıcının sözüne bağlanması",
+ "contact": {"name": "مالک · آپارتمانِ سه‌خوابه", "initial": "م", "grad": ["#63B3ED", "#2A4365"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۹۲",
+  "h1": "«وامش حتمیه.»<br>بیعانه رو داد.<br><span>بانک گفت نه.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "گفتن وامِ این خونه حتمیه. بیعانه رُ داد. بانک گفت: نه."
+ },
+ "events": [
+  {"type": "in", "text": "این خونه صد درصد وام می‌گیره. خیالت راحت.", "time": "۱۱:۲۰"},
+  {"type": "out", "text": "خودتون از بانک پرسیدید؟", "time": "۱۱:۲۲"},
+  {"type": "in", "text": "پرسیدن نمی‌خواد. همه‌ی واحدهای این‌جا با وام فروش رفته.", "time": "۱۱:۲۳"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«پرسیدن نمی‌خواد»", "p": "وام رو بانک می‌ده، نه فروشنده.", "voice": "نشونهٔ اول: پرسیدن نمیخواد. وامُ بانک میده، نه فروشنده."},
+  {"type": "out", "text": "پس بنویسیم اگه وام ندادن، بیعانه برگرده.", "time": "۱۱:۲۶"},
+  {"type": "in", "text": "نوشتن واسه چی؟ بیعانه رو بده، وام با من.", "time": "۱۱:۲۷"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«وام با من»", "p": "شرطی که نوشته نشه، بعداً ثابت نمی‌شه.", "voice": "نشونهٔ دوم: وام با من. شرطی که نوشته نشه، بعداً ثابت نمیشه."},
+  {"type": "skip", "big": "دو هفته بعد", "small": "پیامکِ بانک: درخواست رد شد"},
+  {"type": "out", "text": "بانک وام نداد! بیعانه‌م رو پس بدید.", "time": "۱۰:۰۵"},
+  {"type": "in", "text": "پول رو تو جور نکردی. بیعانه برنمی‌گرده.", "time": "۱۴:۳۰"}
+ ],
+ "lesson": {
+  "title": "خونه رو با وام می‌خری؟",
+  "title_voice": "خونه رُ با وام میخری؟ سه نکته.",
+  "items": [
+   {"html": "قبل از بیعانه،<br><b>از خودِ بانک بپرس</b>", "voice": "قبل از بیعانه، از خودِ بانک بپرس."},
+   {"html": "بنویس: <b>وام ندادن،</b><br>بیعانه برمی‌گرده", "voice": "بنویس: اگه بانک وام نداد، بیعانه برمی‌گرده."},
+   {"html": "با قولِ فروشنده،<br><b>بیعانه نده</b>", "warn": true, "voice": "با قولِ فروشنده، بیعانه نده."}
+  ]
+ },
+ "end": {
+  "h1": "بانک جواب نداده؟<br><span>بیعانه نده.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که با وام خونه می‌خره",
+  "voice": "بانک هنوز جواب نداده؟ بیعانه نده. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}
