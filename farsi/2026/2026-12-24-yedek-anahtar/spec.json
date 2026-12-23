@@ -1,0 +1,97 @@
+{
+ "konu_tr": "İkinci el araçta 'yedek anahtar ve servis defteri sonra gelecek' sözü: satıcı devirden bir gün önce yedek anahtarın ve servis defterinin evde olduğunu, sonra getireceğini söyler. Alıcı hepsinin devir günü gelmesini ister; satıcı 'vakit yok, devir olsun, ben getiririm' der. Alıcı 'neyin kaldığını ve ne zaman geleceğini yazalım' der; satıcı 'bir anahtar için kâğıt mı yazılır' der. Kırk gün sonra satıcı 'bulamadım, arabayı aldın, daha ne istiyorsun' der. Önlem: noterden önce teslim alacaklarını listele; hepsini devir günü, ödemeden önce al; eksik kalan varsa yazıp iki taraf imzalasın. Rakam, süre ve madde yok; hangi belgenin yasal olarak zorunlu olduğuna girilmedi; 22.11, 05.12 ve 21.12 araç videoları tekrar edilmedi; güncel karar taramasında son iki günde yeni doğrulanmış karar çıkmadı",
+ "contact": {
+  "name": "فروشنده · ماشینِ شهری",
+  "initial": "ف",
+  "grad": [
+   "#B794F4",
+   "#44337A"
+  ]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۹۷",
+  "h1": "پولش رو داد.<br>یه کلید گرفت.<br><span>دومی کو؟</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "پولِ ماشینُ کامل داد. یه کلید گرفت. کلیدِ دوم کو؟"
+ },
+ "events": [
+  {
+   "type": "in",
+   "text": "فردا نوتر. کلیدِ یدک و دفترچه‌ی سرویس خونه‌ست، بعداً میارم.",
+   "time": "۱۹:۱۰"
+  },
+  {
+   "type": "out",
+   "text": "نمی‌شه فردا همه رو با هم بیارید؟",
+   "time": "۱۹:۱۲"
+  },
+  {
+   "type": "in",
+   "text": "وقت نمی‌شه. انتقال که شد، خودم برات میارم.",
+   "time": "۱۹:۱۳"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۱",
+   "h": "«بعداً میارم»",
+   "p": "پول رو که دادی، دیگه عجله‌ای برای آوردن نداره.",
+   "voice": "نشونهٔ اول: بعداً میارم. پولُ که دادی، دیگه عجله‌ای برای آوردن نداره."
+  },
+  {
+   "type": "out",
+   "text": "پس بنویسیم چی مونده و کِی میاد.",
+   "time": "۱۹:۱۶"
+  },
+  {
+   "type": "in",
+   "text": "یه کلیده دیگه! واسه یه کلید کاغذ می‌نویسن؟",
+   "time": "۱۹:۱۷"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۲",
+   "h": "«یه کلیده دیگه»",
+   "p": "چیزی که نوشته نشه، بعداً سخت ثابت می‌شه.",
+   "voice": "نشونهٔ دوم: یه کلیده دیگه. چیزی که نوشته نشه، بعداً سخت ثابت میشه."
+  },
+  {
+   "type": "skip",
+   "big": "چهل روز بعد",
+   "small": "هنوز فقط یه کلید داره"
+  },
+  {
+   "type": "out",
+   "text": "کلیدِ یدک و دفترچه چی شد؟ چهل روزه منتظرم.",
+   "time": "۱۷:۳۰"
+  },
+  {
+   "type": "in",
+   "text": "پیداش نکردم. ماشین رو که گرفتی، دیگه چی می‌خوای؟",
+   "time": "۲۲:۱۵"
+  }
+ ],
+ "lesson": {
+  "title": "ماشینِ دست‌دوم تحویل می‌گیری؟",
+  "title_voice": "ماشینِ دستِ دوم تحویل می‌گیری؟ سه نکته.",
+  "items": [
+   {
+    "html": "قبل از نوتر <b>لیست کن</b><br>چی باید تحویل بگیری",
+    "voice": "قبل از نوتر لیست کن، چی باید تحویل بگیری."
+   },
+   {
+    "html": "همه رو <b>همون روز</b> بگیر،<br>قبل از پرداخت",
+    "voice": "همه رُ همون روز بگیر، قبل از پرداخت."
+   },
+   {
+    "html": "چیزی مونده؟<br><b>بنویسین و امضا کنین</b>",
+    "warn": true,
+    "voice": "چیزی مونده؟ بنویسینُ امضا کنین."
+   }
+  ]
+ },
+ "end": {
+  "h1": "اول تحویلِ کامل،<br><span>بعد پول.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که ماشین می‌خره",
+  "voice": "اول تحویلِ کامل، بعد پول. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

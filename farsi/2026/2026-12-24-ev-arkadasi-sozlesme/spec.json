@@ -1,0 +1,97 @@
+{
+ "konu_tr": "Arkadaşla birlikte tutulan kiralık evde sözleşmeyi yalnızca bir kişinin imzalaması: ev arkadaşı 'evi buldum, sözleşmeyi sen imzala, ben işteyim' der. Kiracı 'senin adın da sözleşmede olsun' der; arkadaş 'ne fark eder, yarı yarıya öderiz, arkadaşız' der. Kiracı 'en azından aramızda bir şey yazalım' der; arkadaş 'yazı yabancılar içindir, bana güvenmiyor musun' der. Dördüncü ay arkadaş başka şehre taşınır; ev sahibi kiranın tamamını imzalayandan ister. Önlem: sözleşmeyi iki kişi birlikte imzalasın; herkesin payını aranızda yazın; tek imzalayan kiranın tamamından ev sahibine karşı sorumludur. Rakam, süre ve madde yok; 19.12 oda ilanı ve 30.11 kefil videoları tekrar edilmedi",
+ "contact": {
+  "name": "هم‌خونه",
+  "initial": "ه",
+  "grad": [
+   "#63B3ED",
+   "#2A4365"
+  ]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۹۶",
+  "h1": "دو نفر اومدن.<br>یکی رفت.<br><span>اجاره موند.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "دو نفری خونه گرفتن. یکی رفت. کلِ اجاره موند برای اون یکی."
+ },
+ "events": [
+  {
+   "type": "in",
+   "text": "خونه رو پیدا کردم! قرارداد رو تو امضا کن، من سرِ کارم.",
+   "time": "۱۳:۱۰"
+  },
+  {
+   "type": "out",
+   "text": "باشه. ولی اسمِ تو هم توی قرارداد باشه دیگه؟",
+   "time": "۱۳:۱۲"
+  },
+  {
+   "type": "in",
+   "text": "چه فرقی داره؟ نصف‌نصف می‌دیم. رفیقیم!",
+   "time": "۱۳:۱۳"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۱",
+   "h": "«چه فرقی داره؟»",
+   "p": "صاحب‌خونه اجاره رو از امضاکننده می‌خواد.",
+   "voice": "نشونهٔ اول: چه فرقی داره؟ صاحب‌خونه، اجاره رُ از کسی می‌خواد که امضا کرده."
+  },
+  {
+   "type": "out",
+   "text": "حداقل بینِ خودمون یه چیزی بنویسیم.",
+   "time": "۱۳:۱۶"
+  },
+  {
+   "type": "in",
+   "text": "نوشتن واسه غریبه‌هاست. به من اعتماد نداری؟",
+   "time": "۱۳:۱۷"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۲",
+   "h": "«اعتماد نداری؟»",
+   "p": "اعتماد، جای نوشته رو نمی‌گیره.",
+   "voice": "نشونهٔ دوم: اعتماد نداری؟ اعتماد، جایِ نوشته رُ نمی‌گیره."
+  },
+  {
+   "type": "skip",
+   "big": "ماهِ چهارم",
+   "small": "یه اتاق خالی شده"
+  },
+  {
+   "type": "out",
+   "text": "کجا رفتی؟ صاحب‌خونه کلِ اجاره رو از من می‌خواد.",
+   "time": "۲۱:۰۵"
+  },
+  {
+   "type": "in",
+   "text": "یه شهرِ دیگه کار پیدا کردم. قرارداد هم که به اسمِ توئه.",
+   "time": "۲۳:۴۰"
+  }
+ ],
+ "lesson": {
+  "title": "با هم‌خونه خونه می‌گیری؟",
+  "title_voice": "با هم‌خونه خونه می‌گیری؟ سه نکته.",
+  "items": [
+   {
+    "html": "قرارداد رو<br><b>هر دو نفر</b> امضا کنین",
+    "voice": "قراردادُ، هر دو نفر امضا کنین."
+   },
+   {
+    "html": "سهمِ هر کس رو<br><b>بینِ خودتون بنویسین</b>",
+    "voice": "سهمِ هر کس رُ، بینِ خودِتون بنویسین."
+   },
+   {
+    "html": "تنها امضا کردی؟<br><b>کلِ اجاره با توئه</b>",
+    "warn": true,
+    "voice": "تنها امضا کردی؟ کلِ اجاره با تو هست."
+   }
+  ]
+ },
+ "end": {
+  "h1": "اول دو تا امضا،<br><span>بعد کلید.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که هم‌خونه داره",
+  "voice": "اول دو تا امضا، بعد کلید. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

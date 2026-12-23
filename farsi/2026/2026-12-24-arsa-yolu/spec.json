@@ -1,0 +1,36 @@
+{
+ "konu_tr": "Arsa alırken 'yolu var' sözü: satıcı toprak yolun arsanın önüne kadar geldiğini söyler. Alıcı yolun resmî olup olmadığını, belediyenin planında görünüp görünmediğini sorar; satıcı 'yıllardır herkes buradan geçiyor' der. Alıcı belediyeye sormak ister; satıcı 'gerek yok, ana yol da geliyor, kaporayı ver' der. Ertesi bahar komşu yolu kapatır: yol onun arsasından geçiyormuş; satıcı 'ben arsa sattım, yol değil' der. Önlem: arsanın resmî yola ulaşıp ulaşmadığını belediyenin kendisinden sor; kadastro haritasında arsanın yola cephesi var mı bak; 'herkes geçiyor' sözüyle kapora verme. Rakam, süre ve madde yok; geçit hakkı davası gibi hukuki yollara girilmedi; 21.12 imar videosu tekrar edilmedi (orada yapı izni, burada yol)",
+ "contact": {"name": "فروشنده · زمینِ باغی", "initial": "ف", "grad": ["#68D391", "#22543D"]},
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۹۵",
+  "h1": "زمین رو خرید.<br>راهش،<br><span>مالِ همسایه بود.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "زمینُ خرید. ولی راهی که به زمین می‌رسید، مالِ همسایه بود."
+ },
+ "events": [
+  {"type": "in", "text": "راه که داره. همین جاده‌ی خاکی تا دمِ زمین میاد.", "time": "۱۰:۴۰"},
+  {"type": "out", "text": "این راه رسمیه؟ توی نقشه‌ی شهرداری هست؟", "time": "۱۰:۴۲"},
+  {"type": "in", "text": "سال‌هاست همه از همین‌جا رد می‌شن. کسی کاری نداره.", "time": "۱۰:۴۳"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«همه رد می‌شن»", "p": "راهی که می‌بینی، شاید راهِ رسمی نباشه.", "voice": "نشونهٔ اول: همه رد می‌شَن. راهی که می‌بینی، شاید راهِ رسمی نباشه."},
+  {"type": "out", "text": "اول از شهرداری بپرسم راهِ رسمی داره یا نه.", "time": "۱۰:۴۶"},
+  {"type": "in", "text": "لازم نیست. جاده‌ی اصلی هم داره میاد. بیعانه رو بده.", "time": "۱۰:۴۷"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«جاده داره میاد»", "p": "قولِ جاده، جاده نیست.", "voice": "نشونهٔ دوم: جاده داره میاد. قولِ جاده، جاده نیست."},
+  {"type": "skip", "big": "بهارِ بعد", "small": "سرِ راه، یه دروازه‌ی قفل‌شده"},
+  {"type": "out", "text": "همسایه راه رو بسته! می‌گه زمینِ خودشه.", "time": "۰۹:۱۵"},
+  {"type": "in", "text": "خب باهاش کنار بیا. من زمین فروختم، نه راه.", "time": "۱۳:۵۰"}
+ ],
+ "lesson": {
+  "title": "زمین می‌خری؟ راهش رو بپرس.",
+  "title_voice": "زمین می‌خری؟ راهِشُ بپرس. سه نکته.",
+  "items": [
+   {"html": "از خودِ <b>شهرداری</b> بپرس<br>زمین راهِ رسمی داره؟", "voice": "از خودِ شهرداری بپرس، زمین راهِ رسمی داره یا نه."},
+   {"html": "توی <b>نقشه‌ی ثبتی</b> (Kadastro)<br>ببین زمین کنارِ راهه؟", "voice": "توی نقشهٔ ثبتی ببین، زمین کنارِ راه هست یا نه."},
+   {"html": "با «همه رد می‌شن»،<br><b>بیعانه نده</b>", "warn": true, "voice": "با حرفِ همه رد می‌شَن، بیعانه نده."}
+  ]
+ },
+ "end": {
+  "h1": "راهش معلوم نیست؟<br><span>بیعانه نده.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که زمین می‌خره",
+  "voice": "راهِش معلوم نیست؟ بیعانه نده. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}
