@@ -1,0 +1,97 @@
+{
+ "konu_tr": "Kiralık evde ev sahibinin 'sözleşmeye kirayı düşük yazalım, farkı nakit ver' teklifi: kiracı 'neden gerçek tutarı yazmıyoruz' diye sorar; ev sahibi 'ikimizin de yararına, senin için fark etmez' der. Kiracı nakit için makbuz ister; ev sahibi 'makbuza ne gerek var, aramızda' der. Beşinci ay ev sahibi 'üç aydır farkı ödemedin' der; kiracı her ay elden verdiğini söyler, ev sahibi 'hangi nakit, makbuzun varsa göster' der. Önlem: sözleşmeye gerçekten ödediğin tutarı yaz; kirayı bankadan açıklamayla gönder; nakit veriyorsan makbuzsuz verme. Rakam, oran, vergi ve madde yok; 19.11 elden ödeme (tapu bedeli), 23.11 sözleşmesiz ev ve 29.11 sözleşme dışı artış videoları tekrar edilmedi",
+ "contact": {
+  "name": "صاحب‌خونه",
+  "initial": "ص",
+  "grad": [
+   "#4FD1C5",
+   "#234E52"
+  ]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۹۹",
+  "h1": "قرارداد یه عدد می‌گفت.<br><span>صاحب‌خونه<br>یه عددِ دیگه.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "توی قرارداد یه عدد نوشتن. ولی صاحب‌خونه هر ماه، یه عددِ دیگه می‌خواست."
+ },
+ "events": [
+  {
+   "type": "in",
+   "text": "توی قرارداد اجاره رو کمتر می‌نویسیم. بقیه‌ش رو نقد بده.",
+   "time": "۱۲:۳۰"
+  },
+  {
+   "type": "out",
+   "text": "چرا همون عددِ واقعی رو ننویسیم؟",
+   "time": "۱۲:۳۲"
+  },
+  {
+   "type": "in",
+   "text": "به نفعِ هر دومونه. برای تو که فرقی نداره.",
+   "time": "۱۲:۳۳"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۱",
+   "h": "«فرقی نداره»",
+   "p": "روی کاغذ، اجاره همون عددیه که نوشته شده.",
+   "voice": "نشونهٔ اول: فرقی نداره. روی کاغذ، اجاره همون عددیه که نوشته شده."
+  },
+  {
+   "type": "out",
+   "text": "پس برای اون پولِ نقد رسید بدین.",
+   "time": "۱۲:۳۶"
+  },
+  {
+   "type": "in",
+   "text": "رسید واسه چی؟ بینِ خودمونه دیگه.",
+   "time": "۱۲:۳۷"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۲",
+   "h": "«بینِ خودمونه»",
+   "p": "پولِ نقدِ بی‌رسید، ردی نداره.",
+   "voice": "نشونهٔ دوم: بینِ خودِمونه. پولِ نقدِ بی‌رسید، رَدی نداره."
+  },
+  {
+   "type": "skip",
+   "big": "ماهِ پنجم",
+   "small": "صاحب‌خونه: «سه ماهه بقیه رو ندادی»"
+  },
+  {
+   "type": "out",
+   "text": "من که هر ماه بقیه‌ش رو نقد دادم دستِ خودتون!",
+   "time": "۲۰:۱۰"
+  },
+  {
+   "type": "in",
+   "text": "کدوم نقد؟ رسید داری، نشون بده.",
+   "time": "۲۰:۴۵"
+  }
+ ],
+ "lesson": {
+  "title": "اجاره می‌کنی؟ عدد رو درست بنویس.",
+  "title_voice": "اجاره می‌کنی؟ عددُ درست بنویس. سه نکته.",
+  "items": [
+   {
+    "html": "همون عددی رو بنویس<br>که <b>واقعاً می‌دی</b>",
+    "voice": "توی قرارداد، همون عددی رُ بنویس که واقعاً میدی."
+   },
+   {
+    "html": "اجاره رو <b>از بانک</b> بفرست،<br>با توضیح",
+    "voice": "اجاره رُ از بانک بفرست، با توضیح."
+   },
+   {
+    "html": "نقد می‌دی؟<br><b>بدونِ رسید نده</b>",
+    "warn": true,
+    "voice": "نقد میدی؟ بدونِ رسید نده."
+   }
+  ]
+ },
+ "end": {
+  "h1": "عددِ قرارداد،<br><span>همون عددِ پرداخت.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که خونه اجاره می‌کنه",
+  "voice": "عددِ قرارداد، همون عددِ پرداخت. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

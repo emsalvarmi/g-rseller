@@ -1,0 +1,96 @@
+{
+ "konu_tr": "İnternetten 'kapıda ödeme' siparişi: sosyal medyadaki satış sayfası 'kapıda ödeme, paket gelmeden para vermezsin' der. Alıcı 'başka bir şey çıkarsa geri alıyor musunuz' diye sorar; sayfa 'merak etme, herkes memnun, yorumlara bak' der. Alıcı mağazanın adını ve adresini sorar; sayfa 'biz yalnızca online'ız, adrese gerek yok' der. Kapıda parayı verir, kurye gider; kutudan ayakkabı yerine terlik çıkar, mesaj okunmaz. Önlem: siparişten önce satıcının adını ve adresini sor; paketi videoya çekerek aç; satıcının kim olduğu belli değilse sipariş verme. Rakam, süre ve madde yok; paketin ödemeden önce açılıp açılamayacağına ve cayma hakkına girilmedi; 02.12 'kargoya verdim' (ön ödeme) ve 25.11 sahte kargo mesajı videoları tekrar edilmedi; güncel karar taramasında son iki günde yeni doğrulanmış karar çıkmadı",
+ "contact": {
+  "name": "صفحه‌ی فروش · کفش",
+  "initial": "ک",
+  "grad": [
+   "#F687B3",
+   "#702459"
+  ]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۱۰۰",
+  "h1": "درِ خونه پول داد.<br>جعبه رو باز کرد.<br><span>کفش نبود.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "پولُ درِ خونه داد، که خیالِش راحت باشه. جعبه رُ باز کرد. کفش توش نبود."
+ },
+ "events": [
+  {
+   "type": "in",
+   "text": "پرداخت درِ خونه‌ست. تا بسته نرسه، پولی نمی‌دی.",
+   "time": "۲۱:۰۵"
+  },
+  {
+   "type": "out",
+   "text": "اگه چیزِ دیگه‌ای بود، پس می‌گیرین؟",
+   "time": "۲۱:۰۷"
+  },
+  {
+   "type": "in",
+   "text": "نگران نباش، همه راضی‌ان. کامنت‌ها رو ببین.",
+   "time": "۲۱:۰۸"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۱",
+   "h": "«همه راضی‌ان»",
+   "p": "کامنت، جوابِ سؤالِ تو نیست.",
+   "voice": "نشونهٔ اول: همه راضی هستن. کامنت، جوابِ سؤالِ تو نیست."
+  },
+  {
+   "type": "out",
+   "text": "اسمِ فروشگاه و آدرستون چیه؟",
+   "time": "۲۱:۱۱"
+  },
+  {
+   "type": "in",
+   "text": "ما فقط آنلاینیم، آدرس لازم نیست. سفارش رو ثبت کنم؟",
+   "time": "۲۱:۱۲"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۲",
+   "h": "«آدرس لازم نیست»",
+   "p": "فروشنده‌ای که معلوم نیست کیه، بعداً پیدا نمی‌شه.",
+   "voice": "نشونهٔ دوم: آدرس لازم نیست. فروشنده‌ای که معلوم نیست کیه، بعداً پیدا نمیشه."
+  },
+  {
+   "type": "skip",
+   "big": "دمِ در",
+   "small": "پول رو داد، مأمورِ پست رفت"
+  },
+  {
+   "type": "out",
+   "text": "توی جعبه یه جفت دمپاییه! کفشِ من کو؟",
+   "time": "۱۴:۲۰",
+   "unread": true
+  },
+  {
+   "type": "status"
+  }
+ ],
+ "lesson": {
+  "title": "پرداخت درِ خونه؟ اول بپرس.",
+  "title_voice": "پرداخت درِ خونه؟ اول بپرس. سه نکته.",
+  "items": [
+   {
+    "html": "قبل از سفارش،<br><b>اسم و آدرسِ فروشنده</b> رو بپرس",
+    "voice": "قبل از سفارش، اسمُ آدرسِ فروشنده رُ بپرس."
+   },
+   {
+    "html": "بسته رو<br><b>با فیلم</b> باز کن",
+    "voice": "بسته رُ، با فیلم باز کن."
+   },
+   {
+    "html": "معلوم نیست فروشنده کیه؟<br><b>سفارش نده</b>",
+    "warn": true,
+    "voice": "معلوم نیست فروشنده کیه؟ سفارش نده."
+   }
+  ]
+ },
+ "end": {
+  "h1": "پرداخت درِ خونه،<br><span>ضمانت نیست.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که اینترنتی خرید می‌کنه",
+  "voice": "پرداخت درِ خونه، ضِمانت نیست. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

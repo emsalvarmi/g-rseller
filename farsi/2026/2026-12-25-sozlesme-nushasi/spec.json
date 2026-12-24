@@ -1,0 +1,97 @@
+{
+ "konu_tr": "Ev alırken imzalanan kapora belgesinin nüshasını almamak: emlakçı 'imza tamam, belge bende dosyada kalır' der. Alıcı bir nüsha ister; emlakçı 'tek nüsha var, bende güvende' der. Alıcı fotoğrafını çekmek ister; emlakçı 'şimdi müşterim var, sonra gönderirim' der. Üçüncü hafta satıcı vazgeçer; alıcı belgede kaporanın iade edileceğinin yazdığını söyler, emlakçı 'öyle bir şey yoktu, belge de bende' der. Önlem: her belgeden iki tarafın imzasıyla iki nüsha; oracıkta bütün sayfaların fotoğrafını çek; nüsha verilmiyorsa kapora verme. Rakam, süre ve madde yok; 06.12 kaparo belgesi ve 23.12 Türkçe sözleşme videoları tekrar edilmedi (orada belgenin içeriği ve okunması, burada nüshanın kimde kaldığı)",
+ "contact": {
+  "name": "مشاور املاک",
+  "initial": "م",
+  "grad": [
+   "#F6AD55",
+   "#7B341E"
+  ]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۹۸",
+  "h1": "یه برگه امضا کرد.<br><span>دیگه هیچ‌وقت<br>ندیدش.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "یه برگه امضا کرد، بیعانه هم داد. ولی اون برگه رُ، دیگه هیچ‌وقت ندید."
+ },
+ "events": [
+  {
+   "type": "in",
+   "text": "امضا شد، مبارکه! برگه پیشِ من می‌مونه، توی پرونده.",
+   "time": "۱۶:۲۰"
+  },
+  {
+   "type": "out",
+   "text": "یه نسخه هم به من بدین.",
+   "time": "۱۶:۲۱"
+  },
+  {
+   "type": "in",
+   "text": "یه نسخه بیشتر نیست. پیشِ من جاش امنه.",
+   "time": "۱۶:۲۲"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۱",
+   "h": "«جاش امنه»",
+   "p": "برگه‌ای که نداری، نمی‌تونی نشونش بدی.",
+   "voice": "نشونهٔ اول: جاش امنه. برگه‌ای که نداری، نمی‌تونی نِشونِش بِدی."
+  },
+  {
+   "type": "out",
+   "text": "پس حداقل ازش عکس بگیرم.",
+   "time": "۱۶:۲۴"
+  },
+  {
+   "type": "in",
+   "text": "الان مشتری دارم. بعداً خودم برات می‌فرستم.",
+   "time": "۱۶:۲۵"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۲",
+   "h": "«بعداً می‌فرستم»",
+   "p": "عکس گرفتن، یه دقیقه هم طول نمی‌کشه.",
+   "voice": "نشونهٔ دوم: بعداً می‌فرستم. عکس گرفتن، یه دقیقه هم طول نمی‌کشه."
+  },
+  {
+   "type": "skip",
+   "big": "هفته‌ی سوم",
+   "small": "فروشنده منصرف شده"
+  },
+  {
+   "type": "out",
+   "text": "توی برگه نوشته بود بیعانه برمی‌گرده. بفرستینش.",
+   "time": "۱۱:۰۵"
+  },
+  {
+   "type": "in",
+   "text": "همچین چیزی توش نبود. برگه هم پیشِ منه.",
+   "time": "۱۵:۴۰"
+  }
+ ],
+ "lesson": {
+  "title": "برگه امضا می‌کنی؟ نسخه بگیر.",
+  "title_voice": "برگه امضا می‌کنی؟ نسخه بگیر. سه نکته.",
+  "items": [
+   {
+    "html": "از هر برگه <b>دو نسخه</b>،<br>با امضای هر دو طرف",
+    "voice": "از هر برگه دو نسخه، با امضایِ هر دو طرف."
+   },
+   {
+    "html": "همون‌جا از <b>همه‌ی صفحه‌ها</b><br>عکس بگیر",
+    "voice": "همون‌جا، از همهٔ صفحه‌ها عکس بگیر."
+   },
+   {
+    "html": "نسخه نمی‌دن؟<br><b>بیعانه نده</b>",
+    "warn": true,
+    "voice": "نسخه نمی‌دن؟ بیعانه نده."
+   }
+  ]
+ },
+ "end": {
+  "h1": "برگه‌ای که امضا می‌کنی،<br><span>یه نسخه‌ش مالِ توئه.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که خونه می‌خره",
+  "voice": "برگه‌ای که امضا می‌کنی، یه نسخه‌اَش مالِ تو هست. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}
