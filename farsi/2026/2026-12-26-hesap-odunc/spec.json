@@ -1,0 +1,96 @@
+{
+ "konu_tr": "Banka hesabını 'ödünç' vermek: yeni tanışılan biri 'hesabına bir para gelecek, bana gönder, bir payı da senin' der. Hesap sahibi 'para kimin, neden senin hesabına gelmiyor' diye sorar; karşı taraf 'benim hesabımın limiti doldu, iş parası, merak etme' der. Hesap sahibi gönderenin kim olduğunu ve ne için gönderdiğini sorar; karşı taraf 'müşteri işte, sen yalnızca hesap numarasını ver, gerisi bende' der. On gün sonra banka hesabı kapatır ve açıklama ister: o para için şikâyet vardır; karşı taraf cevap vermez. Önlem: paranın kimden ve ne için geldiğini sor; hesabını yalnızca kendi paran için kullan; hesabını ve kartını kimseye ödünç verme. Rakam, oran, süre, madde ve yaptırım yok; 22.11 döviz bozdurma ve 25.11 hesap açtırma aracısı videoları tekrar edilmedi; güncel karar taramasında son iki günde yeni doğrulanmış karar çıkmadı",
+ "contact": {
+  "name": "آشنای تازه · از یه گروه",
+  "initial": "آ",
+  "grad": [
+   "#A0AEC0",
+   "#1A202C"
+  ]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۱۰۳",
+  "h1": "«حسابت رو<br>قرض بده.»<br><span>بانک بستش.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "گفت فقط حِسابِتُ قرض بده، یه سهمی هم مالِ تو. ده روز بعد، بانک حسابُ بست."
+ },
+ "events": [
+  {
+   "type": "in",
+   "text": "یه پول میاد به حسابت. بفرستش برای من، یه سهمی هم مالِ تو.",
+   "time": "۱۷:۲۰"
+  },
+  {
+   "type": "out",
+   "text": "پولِ کیه؟ چرا به حسابِ خودت نمیاد؟",
+   "time": "۱۷:۲۲"
+  },
+  {
+   "type": "in",
+   "text": "سقفِ حسابِ من پر شده. پولِ کاره، نگران نباش.",
+   "time": "۱۷:۲۳"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۱",
+   "h": "«نگران نباش»",
+   "p": "حساب به اسمِ توئه؛ درباره‌ی پولش از تو می‌پرسن.",
+   "voice": "نشونهٔ اول: نگران نباش. حساب به اسمِ توئه. دربارهٔ پولِش، از تو می‌پرسن."
+  },
+  {
+   "type": "out",
+   "text": "فرستنده کیه؟ بابتِ چی می‌فرسته؟",
+   "time": "۱۷:۲۶"
+  },
+  {
+   "type": "in",
+   "text": "مشتریه دیگه. تو فقط شماره‌ی حساب بده، بقیه‌ش با من.",
+   "time": "۱۷:۲۷"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۲",
+   "h": "«بقیه‌ش با من»",
+   "p": "پولی که نمی‌دونی از کجاست، دردسرش با توئه.",
+   "voice": "نشونهٔ دوم: بقیه‌اش با من. پولی که نمی‌دونی از کجاست، دَردِسَرِش با توئه."
+  },
+  {
+   "type": "skip",
+   "big": "ده روز بعد",
+   "small": "بانک حساب رو بسته و توضیح می‌خواد"
+  },
+  {
+   "type": "out",
+   "text": "بانک حسابم رو بسته! می‌گن از اون پول شکایت شده. جواب بده!",
+   "time": "۰۹:۴۰",
+   "unread": true
+  },
+  {
+   "type": "status"
+  }
+ ],
+ "lesson": {
+  "title": "حسابت رو می‌خوان؟ قرض نده.",
+  "title_voice": "حِسابِتُ می‌خوان؟ قرض نده. سه نکته.",
+  "items": [
+   {
+    "html": "بپرس پول <b>از کیه</b><br>و بابتِ چیه",
+    "voice": "بپرس پول از کیه، و بابَتِ چیه."
+   },
+   {
+    "html": "حسابت فقط<br>برای <b>پولِ خودته</b>",
+    "voice": "حِسابِت، فقط برای پولِ خودِتِه."
+   },
+   {
+    "html": "حساب و کارتت رو<br><b>به کسی قرض نده</b>",
+    "warn": true,
+    "voice": "حسابُ کارْتِتُ، به کسی قرض نده."
+   }
+  ]
+ },
+ "end": {
+  "h1": "حسابِ تو،<br><span>جوابش با تو.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که تازه حساب باز کرده",
+  "voice": "حسابِ تو، جوابِش با تو. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

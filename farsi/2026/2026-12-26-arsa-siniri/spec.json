@@ -1,0 +1,92 @@
+{
+ "konu_tr": "Arsa alırken 'sınırı şu ağaca kadar' sözü: satıcı arsayı eliyle gösterir ('bu duvardan şu ceviz ağacına kadar, hepsi sizin'). Alıcı sınırı haritada görmek ister; satıcı 'haritaya gerek yok, otuz yıldır buradayım, karış karış bilirim' der. Alıcı kadastro müdürlüğünden sınırın yerinde gösterilmesini istemeyi önerir; satıcı 'o iş vakit alır, o zamana kadar arsa gider, kaporayı ver' der. Altı ay sonra komşu duvar örer: ağaç ve o parçanın yarısı komşunundur, harita da öyle gösterir; satıcı 'ben yaklaşık söyledim, tapuyu kendin gördün' der. Önlem: sınırı kadastro haritasında gör; kadastro müdürlüğünden sınırı yerinde göstermesini iste; 'şu ağaca kadar' sözüyle kapora verme. Rakam, ücret, süre ve madde yok; 21.12 imar ve 24.12 yol videoları tekrar edilmedi",
+ "contact": {
+  "name": "فروشنده · زمینِ روستایی",
+  "initial": "ف",
+  "grad": [
+   "#D69E2E",
+   "#5F370E"
+  ]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۱۰۱",
+  "h1": "گفت زمین<br>«تا اون درخته.»<br><span>نقشه نگفت.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "فروشنده با دست نشون داد: زمین تا اون درخته. ولی نقشه، یه چیزِ دیگه می‌گفت."
+ },
+ "events": [
+  {
+   "type": "in",
+   "text": "زمین از این دیوار تا اون درختِ گردوئه. همه‌ش مالِ شما.",
+   "time": "۱۰:۱۵"
+  },
+  {
+   "type": "out",
+   "text": "مرزش رو روی نقشه هم می‌شه ببینیم؟",
+   "time": "۱۰:۱۷"
+  },
+  {
+   "type": "in",
+   "text": "نقشه لازم نیست. سی ساله اینجام، وجب‌به‌وجبش رو بلدم.",
+   "time": "۱۰:۱۸"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۱",
+   "h": "«وجب‌به‌وجب بلدم»",
+   "p": "مرزِ زمین رو نقشه نشون می‌ده، نه دستِ فروشنده.",
+   "voice": "نشونهٔ اول: وجب به وجب بلدم. مرزِ زمینُ نقشه نشون میده، نه دستِ فروشنده."
+  },
+  {
+   "type": "in",
+   "text": "از اداره پرسیدن وقت می‌بره. تا اون موقع زمین رفته. بیعانه رو بده.",
+   "time": "۱۰:۲۲"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۲",
+   "h": "«وقت می‌بره»",
+   "p": "عجله‌ی فروشنده، دلیلِ نپرسیدن نیست.",
+   "voice": "نشونهٔ دوم: وقت می‌بره. عجلهٔ فروشنده، دلیلِ نپرسیدن نیست."
+  },
+  {
+   "type": "skip",
+   "big": "شش ماه بعد",
+   "small": "همسایه داره وسطِ زمین دیوار می‌کشه"
+  },
+  {
+   "type": "out",
+   "text": "همسایه می‌گه درخت و نصفِ این تیکه مالِ اونه! نقشه هم همینو می‌گه.",
+   "time": "۱۶:۴۰"
+  },
+  {
+   "type": "in",
+   "text": "من حدودی گفتم. سند رو که خودت دیدی.",
+   "time": "۱۸:۰۵"
+  }
+ ],
+ "lesson": {
+  "title": "زمین می‌خری؟ مرز رو بپرس.",
+  "title_voice": "زمین می‌خری؟ مرزُ بپرس. سه نکته.",
+  "items": [
+   {
+    "html": "مرزِ زمین رو<br><b>روی نقشه‌ی ثبتی</b> ببین",
+    "voice": "مرزِ زمینُ، روی نقشهٔ ثبتی ببین."
+   },
+   {
+    "html": "از <b>اداره‌ی کاداستر</b> بخواه<br>مرز رو سرِ زمین نشون بده",
+    "voice": "از ادارهٔ کاداسْتْر بخواه، مرزُ سرِ زمین نشون بده."
+   },
+   {
+    "html": "با «تا اون درخته»<br><b>بیعانه نده</b>",
+    "warn": true,
+    "voice": "با حرفِ تا اون درخته، بیعانه نده."
+   }
+  ]
+ },
+ "end": {
+  "h1": "مرزِ زمین،<br><span>روی نقشه‌ست.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که می‌خواد زمین بخره",
+  "voice": "مرزِ زمین، روی نقشه هست. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

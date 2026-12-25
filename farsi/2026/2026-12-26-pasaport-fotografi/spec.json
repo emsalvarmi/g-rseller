@@ -1,0 +1,91 @@
+{
+ "konu_tr": "Sosyal medyada 'ikamet dosyası takip' hesabının pasaport fotoğrafı istemesi: hesap 'dosya takibi ücretsiz, yalnızca pasaportunun fotoğrafını gönder' der. Kullanıcı 'hangi ofistensiniz, adınız ne' diye sorar; hesap 'biz takip ekibiyiz, isme gerek yok' der. Kullanıcı fotoğrafla ne yapılacağını sorar; hesap 'doğrulama için elinde pasaportla bir selfie de gönder' der. Bir ay sonra bir arkadaşı haber verir: biri onun pasaportu ve fotoğrafıyla grupta borç para istiyor; hesap cevap vermez. Önlem: kim olduklarını ve fotoğrafı ne için istediklerini sor; dosyanın durumunu kendin Göç İdaresi'nden sor; kimlik belgesinin fotoğrafını tanımadığın hesaba gönderme. Rakam, süre ve madde yok; belirli bir resmî sistem adı verilmedi; 23.11 sahte Göç İdaresi mesajı ve 23.12 sahte sorgu bağlantısı videoları tekrar edilmedi",
+ "contact": {
+  "name": "«پیگیریِ اقامت» · صفحه‌ی آنلاین",
+  "initial": "پ",
+  "grad": [
+   "#76E4F7",
+   "#065666"
+  ]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۱۰۲",
+  "h1": "فقط یه عکس<br>از پاسپورت.<br><span>گرون تموم شد.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "گفت مجانیه. فقط یه عکس از پاسپورت بِفِرِست. همون عکس، گرون تموم شد."
+ },
+ "events": [
+  {
+   "type": "in",
+   "text": "پیگیریِ پرونده‌ی اقامت مجانیه. فقط عکسِ پاسپورتت رو بفرست.",
+   "time": "۱۹:۰۲"
+  },
+  {
+   "type": "out",
+   "text": "شما از کدوم دفترین؟ اسمتون چیه؟",
+   "time": "۱۹:۰۴"
+  },
+  {
+   "type": "in",
+   "text": "ما تیمِ پیگیری هستیم. اسم لازم نیست، کارت راه می‌افته.",
+   "time": "۱۹:۰۵"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۱",
+   "h": "«اسم لازم نیست»",
+   "p": "کسی که نمی‌گه کیه، نباید مدرکِ تو رو داشته باشه.",
+   "voice": "نشونهٔ اول: اسم لازم نیست. کسی که نمیگه کیه، نباید مدرکِ تو رُ داشته باشه."
+  },
+  {
+   "type": "in",
+   "text": "برای تأیید، یه سلفی هم با پاسپورت توی دستت بفرست.",
+   "time": "۱۹:۰۹"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۲",
+   "h": "«سلفی با پاسپورت»",
+   "p": "با این عکس، یکی می‌تونه خودش رو جای تو جا بزنه.",
+   "voice": "نشونهٔ دوم: سلفی با پاسپورت. با این عکس، یکی می‌تونه خودِشُ جایِ تو جا بزنه."
+  },
+  {
+   "type": "skip",
+   "big": "یک ماه بعد",
+   "small": "یه دوست خبر داد: «یکی با پاسپورتِ تو پول قرض می‌خواد»"
+  },
+  {
+   "type": "out",
+   "text": "با عکسِ پاسپورتِ من دارن از مردم پول می‌گیرن! کارِ شماست؟",
+   "time": "۲۲:۳۰",
+   "unread": true
+  },
+  {
+   "type": "status"
+  }
+ ],
+ "lesson": {
+  "title": "پاسپورت می‌خوان؟ اول بپرس.",
+  "title_voice": "عکسِ پاسپورت می‌خوان؟ اول بپرس. سه نکته.",
+  "items": [
+   {
+    "html": "بپرس <b>طرف کیه</b><br>و عکس رو برای چی می‌خواد",
+    "voice": "بپرس طرف کیه، و عکسُ برای چی می‌خواد."
+   },
+   {
+    "html": "وضعیتِ پرونده رو <b>خودت</b><br>از اداره‌ی مهاجرت بپرس",
+    "voice": "وضعیتِ پرونده رُ، خودت از ادارهٔ مهاجرت بپرس."
+   },
+   {
+    "html": "عکسِ مدرکت رو<br><b>برای ناشناس نفرست</b>",
+    "warn": true,
+    "voice": "عکسِ مَدرَکِتُ، برای ناشناس نَفِرِست."
+   }
+  ]
+ },
+ "end": {
+  "h1": "عکسِ پاسپورت؟<br><span>ناشناس، نه.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که منتظرِ اقامته",
+  "voice": "عکسِ پاسپورت؟ برای ناشناس، نه. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}
