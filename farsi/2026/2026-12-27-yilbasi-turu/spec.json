@@ -1,0 +1,92 @@
+{
+ "konu_tr": "Sosyal medyada yarı fiyatına yılbaşı turu satan sayfa: alıcı acentenin adını ve belge numarasını sorar; sayfa 'biz gezi grubuyuz, acente değiliz, o yüzden ucuzuz' der. Alıcı parayı şirket hesabına göndermek ister; sayfa 'müdürün şahsi hesabına at, akşama kadar göndermezsen yerin gider' der. Alıcının akıllı cevabıyla biter: 'belgesiz, şahsi hesap, acele: ben yokum'. Önlem: acentenin adını ve belge numarasını sor; numarayı TÜRSAB'ın sitesindeki doğrulama bölümünden kontrol et; tur parasını şahsi hesaba gönderme. Rakam, süre ve madde yok; 03.12 uçak bileti ve 15.12 kiralık araç videoları tekrar edilmedi; güncel karar taramasında son iki günde yeni doğrulanmış karar çıkmadı",
+ "contact": {
+  "name": "صفحه‌ی تور · اینستاگرام",
+  "initial": "ت",
+  "grad": [
+   "#C53030",
+   "#3B0B0B"
+  ]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۱۰۶",
+  "h1": "تورِ سالِ نو،<br>نصفِ قیمت.<br><span>یه سؤال پرسید.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "تورِ سالِ نو، نصفِ قیمت. قبل از پول، فقط یه سؤال پرسید."
+ },
+ "events": [
+  {
+   "type": "in",
+   "text": "تورِ سالِ نو، دو شب، نصفِ قیمت. فقط چهار تا جا مونده.",
+   "time": "۲۰:۳۰"
+  },
+  {
+   "type": "out",
+   "text": "اسمِ آژانس‌تون چیه؟ شماره‌ی مجوزتون رو می‌دین؟",
+   "time": "۲۰:۳۲"
+  },
+  {
+   "type": "in",
+   "text": "ما گروهِ سفریم، آژانس نیستیم. برای همین ارزونیم.",
+   "time": "۲۰:۳۳"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۱",
+   "h": "«آژانس نیستیم»",
+   "p": "تور رو آژانسِ مجوزدار می‌فروشه؛ شماره‌ش رو بپرس.",
+   "voice": "نشونهٔ اول: آژانس نیستیم. تور رُ آژانسِ مجوزدار می‌فروشه. شُمارَشُ بپرس."
+  },
+  {
+   "type": "out",
+   "text": "پول رو به حسابِ شرکت می‌فرستم. شماره‌ی حساب؟",
+   "time": "۲۰:۳۶"
+  },
+  {
+   "type": "in",
+   "text": "به حسابِ شخصیِ مدیر بفرست. تا شب نفرستی، جات می‌ره.",
+   "time": "۲۰:۳۷"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۲",
+   "h": "«حسابِ شخصیِ مدیر»",
+   "p": "پولِ تور به حسابِ خودِ آژانس می‌ره، نه یه شخص.",
+   "voice": "نشونهٔ دوم: حسابِ شخصیِ مدیر. پولِ تور، به حسابِ خودِ آژانس میره، نه یه شخص."
+  },
+  {
+   "type": "out",
+   "text": "بی‌مجوز، حسابِ شخصی، عجله. من نیستم.",
+   "time": "۲۰:۴۰",
+   "unread": true
+  },
+  {
+   "type": "status"
+  }
+ ],
+ "lesson": {
+  "title": "تور می‌خری؟ اول مجوز.",
+  "title_voice": "تور می‌خری؟ اول مجوز. سه نکته.",
+  "items": [
+   {
+    "html": "اسمِ آژانس و<br><b>شماره‌ی مجوزش</b> رو بپرس",
+    "voice": "اسمِ آژانس و شماره‌یِ مجوزُ بپرس."
+   },
+   {
+    "html": "شماره رو توی سایتِ<br><b>TÜRSAB</b> چک کن",
+    "voice": "شماره رُ، توی سایتِ اتحادیهٔ آژانس‌ها، تورساب، چک کن."
+   },
+   {
+    "html": "پولِ تور رو<br><b>به حسابِ شخصی</b> نفرست",
+    "warn": true,
+    "voice": "پولِ تورُ، به حسابِ شخصی نَفِرِست."
+   }
+  ],
+  "src": "استعلام آژانس: tursab.org.tr · TÜRSAB"
+ },
+ "end": {
+  "h1": "اول مجوز،<br><span>بعد چمدون.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که دنبالِ تورِ سالِ نوئه",
+  "voice": "اول مجوز، بعد چمدون. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

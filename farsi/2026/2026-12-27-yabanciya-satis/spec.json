@@ -1,0 +1,97 @@
+{
+ "konu_tr": "Ev alırken satıcının 'bu mahallede yabancıya satış serbest' sözü: alıcı tapu müdürlüğüne sorulup sorulmadığını sorar; satıcı 'sormaya gerek yok, üst kat komşusu da yabancı' der. Alıcı 'devir olmazsa kapora iade edilir' diye yazmayı önerir; satıcı 'yazmaya gerek yok, kaporayı ver, tapu günü belli olur' der. Devir günü tapu müdürlüğü bu dairenin yabancıya devredilemeyeceğini söyler; satıcı 'sorun senin pasaportunda, kapora kalır' der. Önlem: kaporadan önce tapu müdürlüğüne 'bu taşınmaz bana devredilir mi' diye sor; 'devir olmazsa kapora iade edilir' şartını yazdır; 'serbest' sözüyle kapora verme. Oran, mahalle listesi, madde ve rakam yok; 23.12 kredi videosu tekrar edilmedi",
+ "contact": {
+  "name": "فروشنده · آپارتمان",
+  "initial": "ف",
+  "grad": [
+   "#B7791F",
+   "#3B2A0B"
+  ]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۱۰۴",
+  "h1": "بیعانه داد.<br>تاپو گفت:<br><span>«به خارجی نه.»</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "بیعانه رُ داد. تاپو گفت: به خارجی منتقل نمیشه."
+ },
+ "events": [
+  {
+   "type": "in",
+   "text": "این محل پُرِ خارجیه. فروش به خارجی آزاده.",
+   "time": "۱۶:۰۵"
+  },
+  {
+   "type": "out",
+   "text": "از اداره‌ی تاپو پرسیدین؟ به من منتقل می‌شه؟",
+   "time": "۱۶:۰۷"
+  },
+  {
+   "type": "in",
+   "text": "پرسیدن نمی‌خواد. همسایه هم خارجیه.",
+   "time": "۱۶:۰۸"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۱",
+   "h": "«پرسیدن نمی‌خواد»",
+   "p": "خریدِ خارجی‌ها محدودیت داره؛ جوابش با اداره‌ی تاپوئه.",
+   "voice": "نشونهٔ اول: پرسیدن نمی‌خواد. خریدِ خارجی‌ها محدودیت داره. جوابُ، تاپو میده."
+  },
+  {
+   "type": "out",
+   "text": "بنویسیم: منتقل نشد، بیعانه برمی‌گرده.",
+   "time": "۱۶:۱۱"
+  },
+  {
+   "type": "in",
+   "text": "نوشتن نداره. بیعانه رو بده، روزِ تاپو معلوم می‌شه.",
+   "time": "۱۶:۱۲"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۲",
+   "h": "«روزِ تاپو معلوم می‌شه»",
+   "p": "اون روز، بیعانه‌ت دستِ فروشنده‌ست.",
+   "voice": "نشونهٔ دوم: روزِ تاپو معلوم میشه. اون روز، بیعانه دستِ فروشنده‌ست."
+  },
+  {
+   "type": "skip",
+   "big": "روزِ انتقال",
+   "small": "اداره‌ی تاپو: این واحد به خارجی منتقل نمی‌شه"
+  },
+  {
+   "type": "out",
+   "text": "منتقل نشد! بیعانه‌م رو برگردون.",
+   "time": "۱۱:۲۰"
+  },
+  {
+   "type": "in",
+   "text": "مشکل از پاسپورتِ توئه. بیعانه می‌مونه.",
+   "time": "۱۱:۳۵"
+  }
+ ],
+ "lesson": {
+  "title": "خارجی هستی؟ اول تاپو.",
+  "title_voice": "خارجی هستی؟ اول تاپو. سه نکته.",
+  "items": [
+   {
+    "html": "از <b>اداره‌ی تاپو</b> بپرس:<br>به من منتقل می‌شه؟",
+    "voice": "از ادارهٔ تاپو بپرس: به من منتقل میشه؟"
+   },
+   {
+    "html": "بنویس: منتقل نشد،<br><b>بیعانه برمی‌گرده</b>",
+    "voice": "بنویس: منتقل نشد، بیعانه برمی‌گرده."
+   },
+   {
+    "html": "با حرفِ «آزاده»<br><b>بیعانه نده</b>",
+    "warn": true,
+    "voice": "با حرفِ آزاده، بیعانه نده."
+   }
+  ]
+ },
+ "end": {
+  "h1": "اول اداره‌ی تاپو،<br><span>بعد بیعانه.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که می‌خواد خونه بخره",
+  "voice": "اول ادارهٔ تاپو، بعد بیعانه. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

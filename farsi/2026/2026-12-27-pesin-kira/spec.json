@@ -1,0 +1,97 @@
+{
+ "konu_tr": "Kiralık evde 'bir yıllık kirayı peşin ver, indirim yaparım' teklifi: ev sahibi nakit ister; kiracı peşin ödemenin sözleşmeye yazılmasını ister, ev sahibi 'sözleşme aylık, aramızda biliyoruz' der; kiracı bankadan göndermek ister, ev sahibi 'banka ne için, nakit ver, anahtarı hemen vereyim' der. Yedinci ay ev sahibi 'peşin ödemen altı aylıktı' diyerek kira ister; 'bir yıl nerede yazıyor, makbuzunu göster' der. Önlem: peşin ödemenin hangi ayları kapsadığını sözleşmeye yaz; parayı bankadan açıklamayla gönder; bir yıllık kirayı nakit ve makbuzsuz verme. Rakam, oran, süre ve madde yok; 25.12 düşük kira videosu tekrar edilmedi",
+ "contact": {
+  "name": "صاحب‌خونه",
+  "initial": "ص",
+  "grad": [
+   "#2F855A",
+   "#0B2A1C"
+  ]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۱۰۵",
+  "h1": "اجاره‌ی یه سال<br>رو نقد داد.<br><span>«اجاره کو؟»</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "اجارهٔ یه سالُ، یه‌جا و نقد داد. ماهِ هفتم، صاحب‌خونه پرسید: اجاره کو؟"
+ },
+ "events": [
+  {
+   "type": "in",
+   "text": "اجاره‌ی یه سال رو یه‌جا بده، تخفیف می‌دم. نقد بیار.",
+   "time": "۱۳:۱۰"
+  },
+  {
+   "type": "out",
+   "text": "باشه. توی قرارداد می‌نویسیم که یه سال پرداخت شده؟",
+   "time": "۱۳:۱۲"
+  },
+  {
+   "type": "in",
+   "text": "قرارداد همون ماهانه‌ست. بینِ خودمون می‌دونیم دیگه.",
+   "time": "۱۳:۱۳"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۱",
+   "h": "«بینِ خودمون می‌دونیم»",
+   "p": "پولی که توی قرارداد نیومده، ثابت کردنش سخته.",
+   "voice": "نشونهٔ اول: بینِ خودمون می‌دونیم. پولی که توی قرارداد نیومده، ثابت کَردَنِش سخته."
+  },
+  {
+   "type": "out",
+   "text": "پس از بانک می‌فرستم که رسیدش بمونه.",
+   "time": "۱۳:۱۶"
+  },
+  {
+   "type": "in",
+   "text": "بانک برای چی؟ نقد بده، همین الان کلید رو می‌دم.",
+   "time": "۱۳:۱۷"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۲",
+   "h": "«بانک برای چی؟»",
+   "p": "پولِ نقدِ بی‌رسید، هیچ ردّی نداره.",
+   "voice": "نشونهٔ دوم: بانک برای چی؟ پولِ نقدِ بی‌رسید، هیچ رَدّی نداره."
+  },
+  {
+   "type": "skip",
+   "big": "ماهِ هفتم",
+   "small": "صاحب‌خونه: «پیش‌پرداختت شش‌ماهه بود»"
+  },
+  {
+   "type": "out",
+   "text": "من اجاره‌ی یه سال رو دادم! شش ماه چیه؟",
+   "time": "۱۰:۰۵"
+  },
+  {
+   "type": "in",
+   "text": "کجا نوشته یه سال؟ رسیدش رو نشون بده.",
+   "time": "۱۰:۰۹"
+  }
+ ],
+ "lesson": {
+  "title": "اجاره رو یه‌جا می‌دی؟ بنویس.",
+  "title_voice": "اجاره رُ یه‌جا میدی؟ بنویس. سه نکته.",
+  "items": [
+   {
+    "html": "توی قرارداد بنویس<br><b>کدوم ماه‌ها</b> پرداخت شده",
+    "voice": "توی قرارداد بنویس، کدوم ماه‌ها پرداخت شده."
+   },
+   {
+    "html": "پول رو <b>از بانک</b> بفرست،<br>با توضیح",
+    "voice": "پولُ از بانک بفرست، با توضیح."
+   },
+   {
+    "html": "اجاره‌ی یه سال رو<br><b>نقد و بی‌رسید</b> نده",
+    "warn": true,
+    "voice": "اجارهٔ یه سالُ، نقد و بی‌رسید نده."
+   }
+  ]
+ },
+ "end": {
+  "h1": "پولِ یه سال،<br><span>یه خط توی قرارداد.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که دنبالِ خونه‌ست",
+  "voice": "پولِ یه سال، یه خط توی قرارداد. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}
