@@ -1,0 +1,96 @@
+{
+ "konu_tr": "Sosyal medyada elden yılbaşı konseri bileti: satıcı 'iki biletim var, ben gidemiyorum' der; alıcı biletin nereden alındığını ve kendi adına devredilip devredilemeyeceğini sorar; satıcı 'devre gerek yok, barkodun fotoğrafını gönderirim, kapıda göster', 'vakit yok, üç kişi daha istiyor, parayı hesabıma at' der. Yılbaşı gecesi salonun kapısında barkodun bir saat önce okutulduğu söylenir; mesaj okunmaz. Önlem: biletin nereden alındığını sor, devri satış sitesinin kendisinden sor, barkod fotoğrafı için para gönderme. Rakam, süre ve madde yok; belirli bir satış sitesi adı yok; 03.12 uçak bileti ve 27.12 tur videoları tekrar edilmedi; güncel karar taramasında son iki günde yeni doğrulanmış karar çıkmadı",
+ "contact": {
+  "name": "فروشنده‌ی بلیت · اینستاگرام",
+  "initial": "ب",
+  "grad": [
+   "#805AD5",
+   "#2A1B4D"
+  ]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۱۱۲",
+  "h1": "یه بلیت بود.<br>به چند نفر<br><span>فروخته شد.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "یه بلیتِ کنسرت بود. به چند نفر فروخته شد."
+ },
+ "events": [
+  {
+   "type": "in",
+   "text": "دو تا بلیتِ کنسرتِ شبِ سالِ نو دارم. خودم نمی‌تونم برم.",
+   "time": "۱۶:۳۰"
+  },
+  {
+   "type": "out",
+   "text": "از کجا خریدین؟ می‌شه به اسمِ من منتقل بشه؟",
+   "time": "۱۶:۳۲"
+  },
+  {
+   "type": "in",
+   "text": "انتقال نمی‌خواد. عکسِ بارکد رو می‌فرستم، دمِ در نشون بده.",
+   "time": "۱۶:۳۳"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۱",
+   "h": "«عکسِ بارکد کافیه»",
+   "p": "یه عکس رو می‌شه برای ده نفر فرستاد.",
+   "voice": "نشونهٔ اول: عَکسِ بارکد کافیه. یه عَکسُ، میشه برای ده نفر فرستاد."
+  },
+  {
+   "type": "out",
+   "text": "اسمِ سایتی که ازش خریدین چیه؟ خودم بپرسم.",
+   "time": "۱۶:۳۶"
+  },
+  {
+   "type": "in",
+   "text": "وقت نیست. سه نفر دیگه هم می‌خوان. پول رو بزن به حسابم.",
+   "time": "۱۶:۳۷"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۲",
+   "h": "«وقت نیست»",
+   "p": "عجله برای اینه که نپرسی.",
+   "voice": "نشونهٔ دوم: وقت نیست. عجله برای اینه که نپرسی."
+  },
+  {
+   "type": "skip",
+   "big": "شبِ سالِ نو",
+   "small": "دمِ درِ سالن"
+  },
+  {
+   "type": "out",
+   "text": "می‌گن این بارکد یه ساعت پیش وارد شده. بلیت مالِ کی بود؟",
+   "time": "۲۱:۱۵",
+   "unread": true
+  },
+  {
+   "type": "status"
+  }
+ ],
+ "lesson": {
+  "title": "«بلیت دارم، نمی‌تونم برم»؟",
+  "title_voice": "میگن بلیت دارم، نمی‌تونم برم؟ سه نکته.",
+  "items": [
+   {
+    "html": "بپرس بلیت<br><b>از کجا</b> خریده شده",
+    "voice": "بپرس بلیت از کجا خریده شده."
+   },
+   {
+    "html": "انتقال رو از<br><b>خودِ سایتِ فروش</b> بپرس",
+    "voice": "انتقالُ، از خودِ سایتِ فروش بپرس."
+   },
+   {
+    "html": "برای <b>عکسِ بارکد</b><br>پول نفرست",
+    "warn": true,
+    "voice": "برای عَکسِ بارکد، پول نَفرِست."
+   }
+  ]
+ },
+ "end": {
+  "h1": "عکسِ بلیت،<br><span>بلیت نیست.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که دنبالِ بلیته",
+  "voice": "عَکسِ بلیت، بلیت نیست. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

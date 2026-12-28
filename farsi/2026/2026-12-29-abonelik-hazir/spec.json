@@ -1,0 +1,96 @@
+{
+ "konu_tr": "Ev alırken satıcının 'elektrik, su, doğal gaz hepsi bağlı, anahtarı al, aynı gün taşın' sözü: alıcı aboneliklerin kimin adına olduğunu ve borcu sorar; satıcı 'benim adıma, değiştirmeye gerek yok, fatura gelir ödersin' der; alıcı son faturaları ister, satıcı 'elimin altında değil, önemli bir şey yok' der. İkinci ay doğal gaz kesilir: abonelikte eski borç var; satıcı mesajı okumaz. Önlem: son faturaları gör ve borcu sor, abonelikleri kendi adına aç, satıcının aboneliğiyle oturma. Rakam, süre ve madde yok; borçtan kimin sorumlu olduğuna girilmedi; 24.11 kiracı abonelik videosu tekrar edilmedi",
+ "contact": {
+  "name": "فروشنده · واحدِ طبقه‌ی سوم",
+  "initial": "ف",
+  "grad": [
+   "#2B6CB0",
+   "#102A43"
+  ]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۱۱۰",
+  "h1": "«همه‌چی وصله،<br>فقط بیا.»<br><span>ماهِ دوم</span><br><span>گاز قطع شد.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "گفت همه‌چی وصله، فقط بیا. ماهِ دوم، گاز قطع شد."
+ },
+ "events": [
+  {
+   "type": "in",
+   "text": "برق و آب و گاز همه وصله. کلید رو بگیر، همون روز بیا بشین.",
+   "time": "۱۰:۲۰"
+  },
+  {
+   "type": "out",
+   "text": "اشتراک‌ها به اسمِ کیه؟ بدهی نداره؟",
+   "time": "۱۰:۲۲"
+  },
+  {
+   "type": "in",
+   "text": "به اسمِ منه دیگه. عوض کردن نمی‌خواد، قبض میاد، می‌دی.",
+   "time": "۱۰:۲۳"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۱",
+   "h": "«عوض کردن نمی‌خواد»",
+   "p": "اشتراکی که به اسمِ تو نیست، دستِ تو هم نیست.",
+   "voice": "نشونهٔ اول: عوض کردن نمی‌خواد. اشتراکی که به اسمِ تو نیست، دستِ تو هم نیست."
+  },
+  {
+   "type": "out",
+   "text": "آخرین قبض‌ها رو می‌فرستین؟ می‌خوام بدهی رو ببینم.",
+   "time": "۱۰:۲۶"
+  },
+  {
+   "type": "in",
+   "text": "قبض دمِ دستم نیست. چیزِ خاصی نیست، خیالت راحت.",
+   "time": "۱۰:۲۷"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۲",
+   "h": "«چیزِ خاصی نیست»",
+   "p": "بدهی رو قبض نشون می‌ده، نه «خیالت راحت».",
+   "voice": "نشونهٔ دوم: چیزِ خاصی نیست. بدهی رُ قبض نشون میده، نه خیالت راحت."
+  },
+  {
+   "type": "skip",
+   "big": "ماهِ دوم",
+   "small": "گاز قطع شد"
+  },
+  {
+   "type": "out",
+   "text": "گاز رو قطع کردن. می‌گن این اشتراک بدهیِ قدیمی داره.",
+   "time": "۱۹:۴۰",
+   "unread": true
+  },
+  {
+   "type": "status"
+  }
+ ],
+ "lesson": {
+  "title": "«همه‌چی وصله»؟ بپرس به اسمِ کی.",
+  "title_voice": "میگن همه‌چی وصله؟ بپرس به اسمِ کیه. سه نکته.",
+  "items": [
+   {
+    "html": "قبل از تحویل،<br><b>آخرین قبض‌ها</b> رو ببین",
+    "voice": "قبل از تحویل، آخرین قبض‌ها رُ ببین."
+   },
+   {
+    "html": "برق و آب و گاز رو<br><b>به اسمِ خودت</b> باز کن",
+    "voice": "برق و آب و گاز رُ، به اسمِ خودت باز کن."
+   },
+   {
+    "html": "با اشتراکِ فروشنده<br><b>تویِ خونه نشین</b>",
+    "warn": true,
+    "voice": "با اشتراکِ فروشنده، توی خونه نشین."
+   }
+  ]
+ },
+ "end": {
+  "h1": "وصله؟<br><span>به اسمِ کی؟</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که داره خونه می‌خره",
+  "voice": "وصل بودن کافی نیست؛ بپرس به اسمِ کیه. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

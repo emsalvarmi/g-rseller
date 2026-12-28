@@ -1,0 +1,97 @@
+{
+ "konu_tr": "Telefon hattını başkası için kendi adına almak: yeni gelen eski sınıf arkadaşı 'belgelerim tamam değil, kendi adına bana bir SIM kart alır mısın' der; 'ne sorumluluğu, bir hat işte, bir iki ay sonra kendi adıma geçiririm', 'yazmaya ne gerek var, arkadaşız' der. Dört ay sonra faturalar ödenmemiştir; operatör hattın sahibinden borcu ister, arkadaş mesajı okumaz. Önlem: adına kayıtlı hat senin hesabına yazılır; adına kayıtlı hatları e-Devlet'te 'Mobil Hat Sorgulama' hizmetinden gör (hizmet adı 28.12.2026'da turkiye.gov.tr BTK sayfasından doğrulandı); başkası için kendi adına hat alma. Rakam, süre, madde ve yaptırım yok; 26.12 hesap ödünç videosu tekrar edilmedi",
+ "contact": {
+  "name": "هم‌کلاسیِ قدیمی · تازه‌رسیده",
+  "initial": "ه",
+  "grad": [
+   "#2F855A",
+   "#0B2E1E"
+  ]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۱۱۱",
+  "h1": "«یه سیم‌کارت<br>به اسمت بگیر.»<br><span>بدهی‌ش هم</span><br><span>به اسمِ تو شد.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "گفت یه سیم‌کارت به اسمت بگیر. بِدِهیش هم، به اسمِ تو شد."
+ },
+ "events": [
+  {
+   "type": "in",
+   "text": "تازه رسیدم، مدرکم کامل نیست. یه سیم‌کارت به اسمِ خودت برام می‌گیری؟",
+   "time": "۱۳:۰۵"
+  },
+  {
+   "type": "out",
+   "text": "به اسمِ من؟ پس مسئولیتش با کیه؟",
+   "time": "۱۳:۰۷"
+  },
+  {
+   "type": "in",
+   "text": "چه مسئولیتی؟ یه خطه دیگه. یکی‌دو ماه بعد به اسمِ خودم می‌کنم.",
+   "time": "۱۳:۰۸"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۱",
+   "h": "«یه خطه دیگه»",
+   "p": "خطی که به اسمِ خودته، پایِ خودت حساب می‌شه.",
+   "voice": "نشونهٔ اول: یه خطه دیگه. خطی که به اسمِ خودته، پایِ خودت حساب میشه."
+  },
+  {
+   "type": "out",
+   "text": "حداقل بنویسیم تا کِی دستِ توئه.",
+   "time": "۱۳:۱۱"
+  },
+  {
+   "type": "in",
+   "text": "نوشتن برای چی؟ رفیقیم. فردا بیا مغازه، پنج دقیقه‌ست.",
+   "time": "۱۳:۱۲"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۲",
+   "h": "«رفیقیم»",
+   "p": "رفاقت، اسمِ رویِ قرارداد رو عوض نمی‌کنه.",
+   "voice": "نشونهٔ دوم: رفیقیم. رفاقت، اسمِ روی قراردادُ عوض نمی‌کنه."
+  },
+  {
+   "type": "skip",
+   "big": "چهار ماه بعد",
+   "small": "قبض‌ها پرداخت نشده بود"
+  },
+  {
+   "type": "out",
+   "text": "اپراتور می‌گه خط به اسمِ منه و بدهی داره. جواب بده!",
+   "time": "۰۹:۳۰",
+   "unread": true
+  },
+  {
+   "type": "status"
+  }
+ ],
+ "lesson": {
+  "title": "«به اسمت یه خط بگیر»؟ صبر کن.",
+  "title_voice": "میگن به اسمت یه خط بگیر؟ صبر کن. سه نکته.",
+  "items": [
+   {
+    "html": "خطی که به اسمِ خودته،<br><b>پایِ خودت</b> حساب می‌شه",
+    "voice": "خطی که به اسمِ خودته، پایِ خودت حساب میشه."
+   },
+   {
+    "html": "خط‌هایِ به اسمت رو<br><b>تویِ e-Devlet</b> ببین",
+    "voice": "خط‌هایی که به اسمِ خودته رُ، توی ای‌دِولِت ببین."
+   },
+   {
+    "html": "برای کسِ دیگه<br><b>به اسمِ خودت</b> خط نگیر",
+    "warn": true,
+    "voice": "برای کسِ دیگه، به اسمِ خودت خط نگیر."
+   }
+  ],
+  "src": "e-Devlet · BTK: «Mobil Hat Sorgulama» (turkiye.gov.tr)"
+ },
+ "end": {
+  "h1": "اسمِ تو،<br><span>مسئولیتِ تو.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که تازه اومده ترکیه",
+  "voice": "خط به اسمِ خودته؟ مسئولیتش هم با خودته. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}
