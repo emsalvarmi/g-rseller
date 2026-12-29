@@ -1,0 +1,86 @@
+{
+ "konu_tr": "İnternetten bir sayfadan alınan palto küçük gelir; alıcı iade etmek ister. Sayfa 'önce iade ücretini şu hesaba gönder, iade kodu verelim' der; alıcı iade şartının nerede yazdığını sorar, sayfa 'yazılı değil, bizim usulümüz, şimdi depo ücreti de eklendi' der. Alıcı 'iade şartını yazılı görmeden para göndermem' diye cevap verir; mesaj okunmaz. Önlem: sipariş vermeden önce iade şartını yazılı al, iade masrafının kimde olduğunu ve nasıl ödeneceğini sor, paranı geri almak için yeni para gönderme. Cayma hakkı süresi, rakam ve madde yok; 25.12 kapıda ödeme videosu tekrar edilmedi",
+ "contact": {
+  "name": "فروشگاهِ آنلاین · لباسِ زمستونی",
+  "initial": "ف",
+  "grad": [
+   "#805AD5",
+   "#322659"
+  ]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۱۱۵",
+  "h1": "پالتو کوچیک بود.<br>خواست پس بده.<br><span>باز هم</span><br><span>پول خواستن.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "پالتو کوچیک بود. خواست پس بده؛ باز هم ازش پول خواستن."
+ },
+ "events": [
+  {
+   "type": "out",
+   "text": "پالتو رسید ولی کوچیکه. می‌خوام پس بدم.",
+   "time": "۱۴:۱۰"
+  },
+  {
+   "type": "in",
+   "text": "حتماً. اول هزینه‌ی برگشت رو به این حساب بزن تا کدِ مرجوعی بدیم.",
+   "time": "۱۴:۱۳"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۱",
+   "h": "«اول هزینه رو بزن»",
+   "p": "برای پس گرفتنِ پولت، پولِ تازه می‌خوان.",
+   "voice": "نشونهٔ اول: اول هزینه رُ بزن. برای پس گرفتنِ پولِت، پولِ تازه می‌خوان."
+  },
+  {
+   "type": "out",
+   "text": "موقعِ خرید گفتین مرجوعی راحته. شرطش کجا نوشته؟",
+   "time": "۱۴:۱۶"
+  },
+  {
+   "type": "in",
+   "text": "نوشته نداریم، روالِ ماست. الان هزینه‌ی انبار هم اضافه شده.",
+   "time": "۱۴:۱۹"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۲",
+   "h": "«روالِ ماست»",
+   "p": "شرطی که نوشته نیست، هر روز عوض می‌شه.",
+   "voice": "نشونهٔ دوم: رَوالِ ماست. شرطی که نوشته نیست، هر روز عوض میشه."
+  },
+  {
+   "type": "out",
+   "text": "تا شرطِ مرجوعی رو نوشته نبینم، پولی نمی‌فرستم.",
+   "time": "۱۴:۲۲",
+   "unread": true
+  },
+  {
+   "type": "status"
+  }
+ ],
+ "lesson": {
+  "title": "مرجوعی؟ قبل از خرید بپرس.",
+  "title_voice": "مرجوعی داره؟ قبل از خرید بپرس. سه نکته.",
+  "items": [
+   {
+    "html": "قبل از سفارش،<br><b>شرطِ مرجوعی</b> رو نوشته بگیر",
+    "voice": "قبل از سفارش، شرطِ مرجوعی رُ نوشته بگیر."
+   },
+   {
+    "html": "بپرس هزینه‌ی برگشت<br><b>با کیه</b> و چطور پرداخت می‌شه",
+    "voice": "بپرس هزینهٔ برگشت با کیه، و چطور پرداخت میشه."
+   },
+   {
+    "html": "برای پس گرفتنِ پول،<br><b>پولِ تازه</b> نفرست",
+    "warn": true,
+    "voice": "برای پس گرفتنِ پول، پولِ تازه نَفرِست."
+   }
+  ]
+ },
+ "end": {
+  "h1": "شرطِ مرجوعی،<br><span>قبل از خرید.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که آنلاین خرید می‌کنه",
+  "voice": "شرطِ مرجوعی رُ، قبل از خرید بپرس. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

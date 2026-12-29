@@ -1,0 +1,92 @@
+{
+ "konu_tr": "Kiralık evde ev sahibinin 'bu aydan itibaren kirayı kardeşimin hesabına at' demesi: kiracı sözleşmede ev sahibinin adının yazdığını söyler, ev sahibi 'fark etmez, aileyiz' der; kiracı imzalı bir satır ister, ev sahibi 'yazmaya gerek yok, açıklama da yazma' der. Altıncı ay ev sahibi 'ben kira almadım, kardeşimle hesabın beni ilgilendirmez' der. Önlem: hesap sahibinin adını sözleşmedeki adla karşılaştır, başka hesap isteniyorsa yazılı ve imzalı al, kirayı açıklamasız başkasının hesabına gönderme. Rakam, süre ve madde yok; 01.12 'hesabım değişti' mesajı videosu tekrar edilmedi",
+ "contact": {
+  "name": "صاحب‌خونه · اجاره‌ی ماهانه",
+  "initial": "ص",
+  "grad": [
+   "#B7791F",
+   "#5F370E"
+  ]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۱۱۴",
+  "h1": "شش ماه<br>اجاره داد.<br><span>به حسابِ</span><br><span>یکی دیگه.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "شیش ماه اجاره داد؛ به حسابِ یه نفرِ دیگه."
+ },
+ "events": [
+  {
+   "type": "in",
+   "text": "از این ماه اجاره رو به حسابِ برادرم بزن. شماره‌ش رو می‌فرستم.",
+   "time": "۰۹:۱۵"
+  },
+  {
+   "type": "out",
+   "text": "توی قرارداد اسمِ شماست. چرا حسابِ برادرتون؟",
+   "time": "۰۹:۱۸"
+  },
+  {
+   "type": "in",
+   "text": "فرقی نداره، خانواده‌ایم. حسابِ خودم یه مشکلی داره.",
+   "time": "۰۹:۱۹"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۱",
+   "h": "«فرقی نداره»",
+   "p": "اسمِ حساب با اسمِ قرارداد یکی نیست.",
+   "voice": "نشونهٔ اول: فرقی نداره. اسمِ حساب، با اسمِ قرارداد یکی نیست."
+  },
+  {
+   "type": "out",
+   "text": "پس یه خط بنویسین و امضا کنین که اجاره به این حساب بره.",
+   "time": "۰۹:۲۲"
+  },
+  {
+   "type": "in",
+   "text": "نوشتن نمی‌خواد. توضیح هم نذار، برادرم خوشش نمیاد.",
+   "time": "۰۹:۲۴"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۲",
+   "h": "«توضیح هم نذار»",
+   "p": "پرداختِ بی‌توضیح، معلوم نیست بابتِ چیه.",
+   "voice": "نشونهٔ دوم: توضیح هم نذار. پرداختِ بی‌توضیح، معلوم نیست بابَتِ چیه."
+  },
+  {
+   "type": "skip",
+   "big": "ماهِ ششم",
+   "small": "یه پیامِ تازه از صاحب‌خونه"
+  },
+  {
+   "type": "in",
+   "text": "من اجاره‌ای نگرفتم. حسابت با برادرم، به من ربطی نداره.",
+   "time": "۲۰:۴۵"
+  }
+ ],
+ "lesson": {
+  "title": "حسابِ یکی دیگه؟ اول روی کاغذ.",
+  "title_voice": "حسابِ یکی دیگه؟ اول روی کاغذ. سه نکته.",
+  "items": [
+   {
+    "html": "اسمِ صاحبِ حساب رو<br><b>با قرارداد</b> مقایسه کن",
+    "voice": "اسمِ صاحبِ حساب رُ، با قرارداد مقایسه کن."
+   },
+   {
+    "html": "حسابِ دیگه می‌خواد؟<br><b>نوشته و امضا</b> بگیر",
+    "voice": "حسابِ دیگه می‌خواد؟ نوشته و امضا بگیر."
+   },
+   {
+    "html": "اجاره رو <b>بی‌توضیح</b><br>به حسابِ کسی نزن",
+    "warn": true,
+    "voice": "اجاره رُ بی‌توضیح، به حسابِ کسی نزن."
+   }
+  ]
+ },
+ "end": {
+  "h1": "اسمِ قرارداد،<br><span>اسمِ حساب.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که مستأجره",
+  "voice": "اسمِ قرارداد، اسمِ حساب؛ یکی باشه. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}
