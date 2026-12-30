@@ -1,0 +1,39 @@
+{
+ "konu_tr": "Kiralık evde ev sahibinin 'önce taşın, sözleşmeyi sonra yazarız' demesi: kiracı önce sözleşmeyi imzalamayı önerir, ev sahibi 'acele etme, önce gel otur' der; kiracı kirayı ve süreyi mesajla yazmasını ister, ev sahibi 'konuştuğumuz gibi, haftaya yazarız' der. İki hafta sonra sözleşme gelir: kira biraz daha yüksek, aidat da kiracıda. Önlem: taşınmadan önce sözleşmeyi imzala, kira ve sürenin sözleşmede yazdığını gör, 'sonra yazarız' sözüyle eşya taşıma. Rakam, süre ve madde yok; 23.11 sözleşmesiz ev videosu tekrar edilmedi (burada tuzak taşındıktan sonra değişen şartlar)",
+ "contact": {
+  "name": "صاحب‌خونه · آپارتمانِ یه‌خوابه",
+  "initial": "ص",
+  "grad": ["#C05621", "#652B19"]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۱۱۷",
+  "h1": "گفت اول بیا،<br>قرارداد بعداً.<br><span>بعداً، شرط‌ها</span><br><span>عوض شد.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "گفت اول بیا بشین، قرارداد بعداً. بعداً، شرط‌ها عوض شد."
+ },
+ "events": [
+  {"type": "in", "text": "خونه خالیه، همین جمعه اسباب بیار. قرارداد رو بعداً می‌نویسیم.", "time": "۱۱:۲۰"},
+  {"type": "out", "text": "بهتر نیست اول قرارداد رو امضا کنیم؟", "time": "۱۱:۲۳"},
+  {"type": "in", "text": "عجله نکن، من که فرار نمی‌کنم. اول بیا بشین.", "time": "۱۱:۲۴"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«اول بیا بشین»", "p": "وقتی اسبابت توی خونه‌ست، «نه» گفتن سخته.", "voice": "نشونهٔ اول: اول بیا بشین. وقتی اسبابِت توی خونه هست، نه گفتن سخته."},
+  {"type": "out", "text": "پس اجاره و مدت رو همین‌جا توی پیام بنویسین.", "time": "۱۱:۲۷"},
+  {"type": "in", "text": "همونی که حرف زدیم دیگه. هفته‌ی بعد می‌نویسیم.", "time": "۱۱:۲۹"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«همونی که حرف زدیم»", "p": "عددی که نوشته نیست، می‌تونه عوض بشه.", "voice": "نشونهٔ دوم: همونی که حرف زدیم. عددی که نوشته نیست، می‌تونه عوض بشه."},
+  {"type": "skip", "big": "دو هفته بعد", "small": "اسباب‌ها چیده شده، قرارداد تازه رسید"},
+  {"type": "in", "text": "قرارداد آماده‌ست. اجاره یه کم بیشتر شد، شارژ هم با توئه. امضا کن.", "time": "۱۹:۱۰"}
+ ],
+ "lesson": {
+  "title": "اول قرارداد، بعد اسباب‌کشی.",
+  "title_voice": "اول قرارداد، بعد اسباب‌کشی. سه نکته.",
+  "items": [
+   {"html": "<b>قبل از اسباب‌کشی</b><br>قرارداد رو امضا کن", "voice": "قبل از اسباب‌کشی، قراردادُ امضا کن."},
+   {"html": "ببین <b>اجاره و مدت</b><br>توی قرارداد نوشته شده", "voice": "ببین اجاره و مدت، توی قرارداد نوشته شده."},
+   {"html": "با «بعداً می‌نویسیم»،<br><b>اسباب نبر</b>", "warn": true, "voice": "با حرفِ بعداً می‌نویسیم، اسباب نبر."}
+  ]
+ },
+ "end": {
+  "h1": "اول قرارداد،<br><span>بعد اسباب.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که دنبالِ خونه‌ی اجاره‌ایه",
+  "voice": "اول قرارداد، بعد اسباب. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

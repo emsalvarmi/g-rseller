@@ -1,0 +1,38 @@
+{
+ "konu_tr": "Ev alırken kapora verildikten sonra ilanın açık kalması ve evin başkalarına gösterilmeye devam etmesi: alıcı ilanın neden hâlâ açık olduğunu sorar, emlakçı 'önemli değil, ev sizin' der; alıcı kapora belgesine 'ev başkasına gösterilmez ve satılmaz' yazılmasını ister, emlakçı 'belgeyi imzaladık, sözüm senettir' der. İkinci hafta emlakçı 'başka bir müşteri daha iyi fiyat verdi, malik ona satıyor, kaporanı iade ederiz' der. Önlem: kapora belgesine evin başkasına satılmayacağını ve hangi tarihe kadar alıcı için tutulacağını yaz; bu şart yazılmadan kapora verme. Rakam, süre ve madde yok; cayma hâlinde kaporanın akıbetine girilmedi; 20.11 ve 06.12 videoları tekrar edilmedi",
+ "contact": {
+  "name": "مشاورِ املاک · آپارتمانِ دوخوابه",
+  "initial": "م",
+  "grad": ["#2C7A7B", "#1D4044"]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۱۱۶",
+  "h1": "بیعانه رو داد.<br><span>آگهیِ خونه</span><br><span>هنوز باز بود.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "بیعانه رُ داد. ولی آگهیِ خونه، هنوز باز بود."
+ },
+ "events": [
+  {"type": "out", "text": "بیعانه رو دیروز دادم. چرا آگهیِ خونه هنوز بازه؟", "time": "۱۰:۰۵"},
+  {"type": "in", "text": "آگهی همین‌طوری می‌مونه، مهم نیست. خونه مالِ شماست.", "time": "۱۰:۰۹"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«مهم نیست»", "p": "آگهیِ باز یعنی مشتریِ تازه هنوز میاد.", "voice": "نشونهٔ اول: مهم نیست. آگهیِ باز، یعنی مشتریِ تازه هنوز میاد."},
+  {"type": "out", "text": "پس توی برگه‌ی بیعانه بنویسیم: خونه به کسِ دیگه نشون داده نشه.", "time": "۱۰:۱۲"},
+  {"type": "in", "text": "برگه رو که امضا کردیم. دوباره‌کاری نمی‌خواد، حرفِ من سنده.", "time": "۱۰:۱۵"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«حرفِ من سنده»", "p": "شرطی که توی برگه نیست، بعداً پیدا نمی‌شه.", "voice": "نشونهٔ دوم: حرفِ من سنده. شرطی که توی برگه نیست، بعداً پیدا نمیشه."},
+  {"type": "skip", "big": "هفته‌ی دوم", "small": "یه پیام از مشاورِ املاک"},
+  {"type": "in", "text": "یه مشتری قیمتِ بهتری داد. مالک به اون می‌فروشه. بیعانه‌ت رو پس می‌دیم.", "time": "۱۸:۳۰"}
+ ],
+ "lesson": {
+  "title": "بیعانه؟ شرطش رو هم بنویس.",
+  "title_voice": "بیعانه میدی؟ شَرطِش هم نوشته باشه. سه نکته.",
+  "items": [
+   {"html": "توی برگه‌ی بیعانه بنویس:<br><b>به کسِ دیگه فروخته نشه</b>", "voice": "توی برگهٔ بیعانه بنویس: خونه، به کسِ دیگه فروخته نشه."},
+   {"html": "<b>تاریخ</b> هم بنویس:<br>تا کِی برای تو نگه داشته می‌شه", "voice": "تاریخ هم بنویس: تا کِی، برای تو نگه داشته میشه."},
+   {"html": "با «خونه مالِ شماست»،<br><b>بیعانه نده</b>", "warn": true, "voice": "با حرفِ خونه مالِ شماست، بیعانه نده."}
+  ]
+ },
+ "end": {
+  "h1": "بیعانه،<br><span>با شرطِ نوشته.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که دنبالِ خونه‌ست",
+  "voice": "بیعانه، با شرطِ نوشته. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "konu_tr": "İkinci el araçta 'kliması yalnızca gaz ister' sözü: alıcı klimanın soğutmadığını söyler, satıcı 'bir şey değil, gazı bitmiş, doldurunca düzelir' der; alıcı anlaşmadan önce aracı bir servise göstermek ister, satıcı 'kış günü klimayı ne yapacaksın, yarın müşterim var, bugün bitirelim' der. İlk sıcak günde tamirci arızanın gaz olmadığını, kompresörün bozuk olduğunu söyler; satıcı 'ben tamirci değilim, gördüğün gibi aldın' der. Önlem: arızayı kendi seçtiğin serviste baktır, arızanın ne olduğunu fiyatı kabul etmeden önce öğren, 'yalnızca gaz ister' sözüyle fiyat kabul etme. Rakam, süre ve madde yok; ayıptan kimin sorumlu olduğuna girilmedi; 05.12 ekspertiz videosu tekrar edilmedi",
+ "contact": {
+  "name": "فروشنده · ماشینِ دست‌دوم",
+  "initial": "ف",
+  "grad": [
+   "#2B6CB0",
+   "#1A365D"
+  ]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۱۱۸",
+  "h1": "زمستون<br>ماشین خرید.<br><span>کولرش رو</span><br><span>تابستون شناخت.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "زمستون ماشین خرید. کولِرِشُ، تابستون شناخت."
+ },
+ "events": [
+  {
+   "type": "out",
+   "text": "کولر رو روشن کردم، بادِ خنک نمیاد.",
+   "time": "۱۵:۰۲"
+  },
+  {
+   "type": "in",
+   "text": "چیزی نیست، گازش تموم شده. یه شارژ می‌خواد، درست می‌شه.",
+   "time": "۱۵:۰۴"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۱",
+   "h": "«فقط گاز می‌خواد»",
+   "p": "این حرفِ فروشنده‌ست، نه نظرِ تعمیرکار.",
+   "voice": "نشونهٔ اول: فقط گاز می‌خواد. این حرفِ فروشنده هست، نه نظرِ تعمیرکار."
+  },
+  {
+   "type": "out",
+   "text": "پس قبل از معامله ببرمش یه تعمیرگاه نگاه کنن.",
+   "time": "۱۵:۰۷"
+  },
+  {
+   "type": "in",
+   "text": "زمستونه، کولر می‌خوای چیکار؟ فردا مشتری دارم، امروز تموم کنیم.",
+   "time": "۱۵:۰۹"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۲",
+   "h": "«کولر می‌خوای چیکار؟»",
+   "p": "ایرادی که الان دیده نشه، بعداً خرجِ توئه.",
+   "voice": "نشونهٔ دوم: کولر می‌خوایْ چیکار؟ ایرادی که الان دیده نشه، بعداً خرجِ خودِتِه."
+  },
+  {
+   "type": "skip",
+   "big": "اولین روزِ گرم",
+   "small": "تعمیرکار: «گاز نبود، کمپرسور خرابه»"
+  },
+  {
+   "type": "in",
+   "text": "من که تعمیرکار نیستم. همون‌طور که دیدی خریدی.",
+   "time": "۱۳:۴۰"
+  }
+ ],
+ "lesson": {
+  "title": "ایرادِ کوچیک؟ تعمیرکار بگه.",
+  "title_voice": "ایراد کوچیکه؟ تعمیرکار بگه. سه نکته.",
+  "items": [
+   {
+    "html": "ایراد رو <b>تعمیرگاهی</b> ببینه<br>که خودت انتخاب کردی",
+    "voice": "ایرادُ، تعمیرگاهی ببینه که خودت انتخاب کردی."
+   },
+   {
+    "html": "<b>قبل از قبولِ قیمت</b><br>بپرس ایراد دقیقاً چیه",
+    "voice": "قبل از قبولِ قیمت، بپرس ایراد دقیقاً چیه."
+   },
+   {
+    "html": "با «فقط گاز می‌خواد»،<br><b>قیمت رو قبول نکن</b>",
+    "warn": true,
+    "voice": "با حرفِ فقط گاز می‌خواد، قیمتُ قبول نکن."
+   }
+  ]
+ },
+ "end": {
+  "h1": "ایراد رو<br><span>تعمیرکار بگه.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که می‌خواد ماشین بخره",
+  "voice": "ایرادُ تعمیرکار بگه، نه فروشنده. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}
