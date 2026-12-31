@@ -1,0 +1,87 @@
+{
+ "konu_tr": "Ev alırken zemin kat dairesinin önündeki bahçe: malik 'bahçe bu daireye ait, o yüzden fiyatı yüksek' der; alıcı tapuda ya da binanın belgelerinde yazıp yazmadığını görmek ister, malik 'yazmaya gerek yok, on yıldır yalnızca biz kullanıyoruz' der. İlk yaz bina yöneticisi bahçenin ortak olduğunu söyler; malik 'ben kullandığımızı söyledim' der. Önlem: bahçenin tapuda bu daireye ait olup olmadığını sor, bina yöneticisine ortak mı diye sor, 'biz kullanıyorduk' sözüyle bahçe parası ödeme. Rakam, süre ve madde yok; 03.12 otopark ve 19.12 teras videoları tekrar edilmedi",
+ "contact": {
+  "name": "مالک · واحدِ همکف",
+  "initial": "م",
+  "grad": [
+   "#2F855A",
+   "#1C4532"
+  ]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۱۱۹",
+  "h1": "خونه رو<br>با حیاط خرید.<br><span>حیاط،</span><br><span>مالِ همه بود.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "خونه رُ با حیاط خرید. ولی حیاط، مالِ همهٔ ساختمون بود."
+ },
+ "events": [
+  {
+   "type": "out",
+   "text": "حیاطِ جلوی واحد هم با همین خونه‌ست؟",
+   "time": "۱۱:۲۰"
+  },
+  {
+   "type": "in",
+   "text": "آره، حیاط مالِ همین واحده. واسه همین قیمتش بالاتره.",
+   "time": "۱۱:۲۲"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۱",
+   "h": "«مالِ همین واحده»",
+   "p": "این رو باید سند بگه، نه فروشنده.",
+   "voice": "نشونهٔ اول: مالِ همین واحده. اینُ باید سند بگه، نه فروشنده."
+  },
+  {
+   "type": "out",
+   "text": "توی تاپو یا مدارکِ ساختمون هم نوشته؟ ببینمش.",
+   "time": "۱۱:۲۵"
+  },
+  {
+   "type": "in",
+   "text": "نوشتن نمی‌خواد. ده ساله فقط ما ازش استفاده می‌کنیم.",
+   "time": "۱۱:۲۷"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۲",
+   "h": "«فقط ما استفاده می‌کنیم»",
+   "p": "استفاده کردن، با مالک بودن فرق داره.",
+   "voice": "نشونهٔ دوم: فقط ما استفاده می‌کنیم. استفاده کردن، با مالک بودن فرق داره."
+  },
+  {
+   "type": "skip",
+   "big": "تابستونِ اول",
+   "small": "مدیرِ ساختمون: «حیاط مشترکه»"
+  },
+  {
+   "type": "in",
+   "text": "من گفتم ما استفاده می‌کردیم. بقیه‌ش با مدیره.",
+   "time": "۱۸:۰۵"
+  }
+ ],
+ "lesson": {
+  "title": "حیاط مالِ کیه؟ سند بگه.",
+  "title_voice": "حیاط مالِ کیه؟ سند بگه. سه نکته.",
+  "items": [
+   {
+    "html": "بپرس حیاط <b>توی سند</b><br>به اسمِ این واحده یا نه",
+    "voice": "بپرس حیاط، توی سند به اسمِ این واحد هست یا نه."
+   },
+   {
+    "html": "از <b>مدیرِ ساختمون</b> بپرس<br>حیاط مشترکه یا نه",
+    "voice": "از مدیرِ ساختمون بپرس، حیاط مشترکه یا نه."
+   },
+   {
+    "html": "با «ما استفاده می‌کردیم»،<br><b>پولِ حیاط رو نده</b>",
+    "warn": true,
+    "voice": "با حرفِ ما استفاده می‌کردیم، پولِ حیاطُ نده."
+   }
+  ]
+ },
+ "end": {
+  "h1": "حیاط رو<br><span>از روی سند بخر.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که می‌خواد خونه بخره",
+  "voice": "حیاطُ از روی سند بخر، نه از روی حرف. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

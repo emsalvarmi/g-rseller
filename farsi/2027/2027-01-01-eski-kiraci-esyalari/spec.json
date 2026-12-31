@@ -1,0 +1,87 @@
+{
+ "konu_tr": "Kiralık evde eski kiracının eşyaları: kiracı küçük odanın koli ve eşyayla dolu olduğunu görür; ev sahibi 'eski kiracının, birkaç gün sonra gelip alır' der; kiracı hangi güne kadar boşalacağının sözleşmeye yazılmasını ister, ev sahibi 'yazmaya gerek yok, sen anahtarı al, o kendisi gelir' der. Onuncu hafta oda hâlâ dolu, kira tam ödeniyor; ev sahibi 'bana ne, numarasını vereyim, kendin konuş' der. Önlem: anahtarı almadan önce bütün odaları gör, eşyanın hangi güne kadar alınacağını yazdır, 'birkaç gün sonra' sözüyle anahtar alma. Rakam, süre ve madde yok; 20.12 'eşyalar gelecek' videosu tekrar edilmedi",
+ "contact": {
+  "name": "صاحب‌خونه · واحدِ دوخوابه",
+  "initial": "ص",
+  "grad": [
+   "#C05621",
+   "#652B19"
+  ]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۱۲۰",
+  "h1": "دوخوابه<br>اجاره کرد.<br><span>یه اتاقش</span><br><span>پُر بود.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "خونهٔ دوخوابه اجاره کرد. ولی یه اتاقش، پُر از وسایلِ یکی دیگه بود."
+ },
+ "events": [
+  {
+   "type": "out",
+   "text": "اتاقِ کوچیک پُر از کارتن و وسیله‌ست. اینا مالِ کیه؟",
+   "time": "۱۶:۴۰"
+  },
+  {
+   "type": "in",
+   "text": "مالِ مستأجرِ قبلیه. چند روز دیگه میاد می‌بره.",
+   "time": "۱۶:۴۳"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۱",
+   "h": "«چند روز دیگه»",
+   "p": "تاریخ نداره؛ یعنی معلوم نیست کِی.",
+   "voice": "نشونهٔ اول: چند روز دیگه. تاریخ نداره؛ یعنی معلوم نیست کِی."
+  },
+  {
+   "type": "out",
+   "text": "پس توی قرارداد بنویسیم تا چه روزی خالی می‌شه.",
+   "time": "۱۶:۴۶"
+  },
+  {
+   "type": "in",
+   "text": "نوشتن نمی‌خواد. تو کلید رو بگیر، اون خودش میاد.",
+   "time": "۱۶:۴۸"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۲",
+   "h": "«تو کلید رو بگیر»",
+   "p": "بعد از کلید، حرفت کمتر شنیده می‌شه.",
+   "voice": "نشونهٔ دوم: تو کلیدُ بگیر. بعد از کلید، حَرفِت کمتر شنیده میشه."
+  },
+  {
+   "type": "skip",
+   "big": "هفته‌ی دهم",
+   "small": "اتاق هنوز پُره، اجاره کامل"
+  },
+  {
+   "type": "in",
+   "text": "به من چه؟ شماره‌ش رو می‌دم، خودت باهاش حرف بزن.",
+   "time": "۲۰:۱۵"
+  }
+ ],
+ "lesson": {
+  "title": "اتاقِ پُر؟ اول تاریخ.",
+  "title_voice": "اتاق پُر هست؟ اول تاریخ. سه نکته.",
+  "items": [
+   {
+    "html": "قبل از کلید،<br><b>همه‌ی اتاق‌ها رو ببین</b>",
+    "voice": "قبل از گرفتنِ کلید، همهٔ اتاق‌ها رُ ببین."
+   },
+   {
+    "html": "بنویسین وسایل<br><b>تا چه روزی</b> برده می‌شه",
+    "voice": "بنویسین وسایل، تا چه روزی برده میشه."
+   },
+   {
+    "html": "با «چند روز دیگه»،<br><b>کلید رو نگیر</b>",
+    "warn": true,
+    "voice": "با حرفِ چند روز دیگه، کلیدُ نگیر."
+   }
+  ]
+ },
+ "end": {
+  "h1": "اول خالی،<br><span>بعد کلید.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که دنبالِ خونه‌ست",
+  "voice": "اول خونهٔ خالی، بعد کلید. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "konu_tr": "Sosyal medyada 'bir hafta ücretsiz deneme' sunan çevrimiçi dil kursu sayfası: kayıt formu kart numarası ister; sayfa 'yalnızca doğrulama için, para çekilmez' der; alıcı bir hafta sonra ne olacağını ve iptalin nasıl yapıldığını sorar, sayfa 'onları sonra söyleriz, bugün son gün' der. Alıcının akıllı cevabıyla biter: 'iptal şartını ve sonraki tutarı yazın, sonra kart veririm'; mesaj okunmaz. Önlem: ücretsiz dönemden sonra ne kadar çekileceğini sor, iptal şartını yazılı al ve oku, 'yalnızca doğrulama için' sözüyle kart girme. Rakam, süre ve madde yok; 14.12 spor salonu videosu tekrar edilmedi",
+ "contact": {
+  "name": "صفحه‌ی کلاسِ زبان · آنلاین",
+  "initial": "ک",
+  "grad": [
+   "#D53F8C",
+   "#521B41"
+  ]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۱۲۱",
+  "h1": "«یه هفته رایگان.»<br>فقط<br><span>شماره‌ی کارتش رو</span><br><span>خواستن.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "گفتن یه هفته رایگان. فقط شمارهٔ کارْتِشُ خواستن."
+ },
+ "events": [
+  {
+   "type": "in",
+   "text": "سالِ نو مبارک! یه هفته کلاسِ ترکی، کاملاً رایگان. ثبت‌نام کنیم؟",
+   "time": "۱۹:۰۲"
+  },
+  {
+   "type": "out",
+   "text": "رایگانه؟ پس چرا فرم شماره‌ی کارت می‌خواد؟",
+   "time": "۱۹:۰۵"
+  },
+  {
+   "type": "in",
+   "text": "فقط برای تأییده. پولی کم نمی‌شه.",
+   "time": "۱۹:۰۶"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۱",
+   "h": "«فقط برای تأیید»",
+   "p": "کارت که دادی، برداشت هم ممکنه.",
+   "voice": "نشونهٔ اول: فقط برای تأیید. کارت که دادی، برداشت هم ممکنه."
+  },
+  {
+   "type": "out",
+   "text": "بعد از یه هفته چی می‌شه؟ لغوش چطوریه؟",
+   "time": "۱۹:۰۹"
+  },
+  {
+   "type": "in",
+   "text": "اون‌ها رو بعداً می‌گیم. امروز روزِ آخره، جا داره پُر می‌شه.",
+   "time": "۱۹:۱۱"
+  },
+  {
+   "type": "flag",
+   "k": "نشونه‌ی خطر ۲",
+   "h": "«بعداً می‌گیم»",
+   "p": "شرطِ لغو رو قبل از کارت باید بدونی.",
+   "voice": "نشونهٔ دوم: بعداً میگیم. شرطِ لغوُ، قبل از دادَنِ کارت باید بدونی."
+  },
+  {
+   "type": "out",
+   "text": "شرطِ لغو و مبلغِ بعدش رو بنویسین. بعد کارت می‌دم.",
+   "time": "۱۹:۱۴",
+   "unread": true
+  },
+  {
+   "type": "status"
+  }
+ ],
+ "lesson": {
+  "title": "رایگان؟ اول شرطِ لغو.",
+  "title_voice": "رایگانه؟ اول شرطِ لغو. سه نکته.",
+  "items": [
+   {
+    "html": "بپرس بعد از دوره‌ی رایگان<br><b>چقدر</b> برداشت می‌شه",
+    "voice": "بپرس بعد از دورهٔ رایگان، چقدر برداشت میشه."
+   },
+   {
+    "html": "<b>شرطِ لغو</b> رو<br>نوشته بگیر و بخون",
+    "voice": "شرطِ لغوُ، نوشته بگیر و بخون."
+   },
+   {
+    "html": "با «فقط برای تأیید»،<br><b>کارت وارد نکن</b>",
+    "warn": true,
+    "voice": "با حرفِ فقط برای تأیید، کارت وارد نکن."
+   }
+  ]
+ },
+ "end": {
+  "h1": "شرطِ لغو رو<br><span>اول بخون.</span>",
+  "cta": "این ویدیو رو ذخیره کن<br>برای دفعه‌ی بعد که «رایگان» دیدی",
+  "voice": "شرطِ لغوُ اول بخون، بعد کارت بده. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}
