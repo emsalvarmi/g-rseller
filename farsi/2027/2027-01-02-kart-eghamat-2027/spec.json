@@ -1,0 +1,40 @@
+{
+ "konu_tr": "GÜNCEL: 2027 yılı ikamet izni belgesi (kart) değerli kâğıt bedeli 1.232 TL olarak belirlendi (Muhasebat Genel Müdürlüğü Genel Tebliği Sıra No: 103, Değerli Kâğıtlar; RG 31.12.2026, sayı 33477, 5. mükerrer; yürürlük 1.1.2027). Kaynak: tebliğ metnini aktaran iki haber (memurlar.net ve mevzuatinyeri.com); resmigazete.gov.tr ve goc.gov.tr açılamadı. Tuzak: 'yeni yılda masraflar arttı, toplamı ben bilirim, bugün gönder' diyen aracı. Önlem: kalem kalem yazılı döküm iste, her ödeme için resmî makbuz iste, dökümsüz ve makbuzsuz para gönderme. Yalnızca KART BEDELİ; harç tutarı, önceki yılın rakamı, ödeme kanalı ve muafiyetler içerikte YOK",
+ "contact": {
+  "name": "واسطه · کارهایِ اقامت",
+  "initial": "و",
+  "grad": ["#4FD1C5", "#234E52"]
+ },
+ "intro": {
+  "tag": "خبرِ تازه · اقامت",
+  "h1": "کارتِ اقامت،<br>سالِ ۲۰۲۷.<br><span>عددِ رسمی</span><br><span>اعلام شد.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "خبرِ تازه: بهای کارتِ اقامت برای سالِ جدید، رسماً اعلام شد."
+ },
+ "events": [
+  {"type": "in", "text": "از اولِ سال هزینه‌ها رفته بالا. پولِ کارتِ اقامت رو بریز برای من.", "time": "۱۴:۰۵"},
+  {"type": "out", "text": "بهای رسمیِ کارت اعلام شده: ۱۲۳۲ لیر. شما چقدر می‌گی؟", "time": "۱۴:۰۸"},
+  {"type": "in", "text": "اون فقط یه قسمتشه. جمعش رو من می‌دونم، بفرست.", "time": "۱۴:۰۹"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«جمعش رو من می‌دونم»", "p": "هر هزینه اسم و عدد داره. ریزش رو نوشته بخواه.", "voice": "نشونهٔ اول: جَمعِشُ من میدونم. هر هزینه، اسمُ عدد داره. ریزِشُ نوشته بخواه."},
+  {"type": "out", "text": "ریزِ هزینه‌ها رو بنویس؛ هر کدوم چیه و چقدره.", "time": "۱۴:۱۲"},
+  {"type": "in", "text": "وقت نداریم. امروز نریزی، گرون‌تر می‌شه.", "time": "۱۴:۱۳"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«امروز نریزی، گرون‌تر می‌شه»", "p": "عجله جای رسید رو نمی‌گیره.", "voice": "نشونهٔ دوم: امروز نریزی، گرون‌تر میشه. عجله، جایِ رسیدُ نمی‌گیره."},
+  {"type": "out", "text": "بدونِ ریزِ هزینه و رسیدِ رسمی، پولی نمی‌فرستم.", "time": "۱۴:۱۶", "unread": true},
+  {"type": "status"}
+ ],
+ "lesson": {
+  "title": "کارتِ اقامت · ۲۰۲۷",
+  "title_voice": "کارتِ اقامت در سالِ جدید. سه نکته.",
+  "items": [
+   {"html": "بهای کارتِ اقامت در ۲۰۲۷:<br><b>۱۲۳۲ لیر</b>", "voice": "بهای کارتِ اقامت در سالِ جدید: هزارُ دویستُ سیُ دو لیر."},
+   {"html": "این فقط <b>بهای خودِ کارته</b>؛<br>هزینه‌های دیگه جداست", "voice": "این فقط بهای خودِ کارته. هزینه‌های دیگه جداست."},
+   {"html": "بدونِ <b>ریزِ هزینه و رسیدِ رسمی</b>،<br>پول نده", "warn": true, "voice": "بدونِ ریزِ هزینه و رسیدِ رسمی، پول نده."}
+  ],
+  "src": "منبع: روزنامه‌ی رسمی ترکیه · ۳۱ دسامبر ۲۰۲۶ · شماره‌ی ۳۳۴۷۷"
+ },
+ "end": {
+  "h1": "عددِ رسمی،<br><span>رسیدِ رسمی.</span>",
+  "cta": "این خبر رو بفرست<br>برای کسی که اقامتش رو تمدید می‌کنه",
+  "voice": "قبل از پرداخت، بپرس. ترکیهٔ بدونِ تله. برای خبرهایِ تازه، دنبال کن."
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "konu_tr": "Kiralık evde 'internet benim üstüme, parasını bana öde' sözü: ev sahibi internetin kendi adına olduğunu, her ay kirayla birlikte bir tutar ödenmesini ister; kiracı faturayı görmek ister, ev sahibi 'fatura gerekmez, tutar sabit' der; kiracı tutarın sözleşmeye yazılmasını ister, 'internet için sözleşme mi yazılır' der. Dördüncü ay ev sahibi daha fazla ister: 'pahalandı, istemiyorsan kapatırım'. Önlem: aboneliğin kimin adına olduğunu sor, faturayı gör, aylık tutarı sözleşmeye yazdır; faturasız 'tutar sabit' sözüyle ödeme. Rakam, süre ve madde yok; 24.11 abonelik ve 13.12 internet altyapısı videoları tekrar edilmedi",
+ "contact": {
+  "name": "صاحب‌خونه · سوئیتِ مبله",
+  "initial": "ص",
+  "grad": ["#D69E2E", "#5F370E"]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۱۲۳",
+  "h1": "پولِ اینترنت رو<br>هر ماه داد.<br><span>قبضش رو</span><br><span>هیچ‌وقت ندید.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "هر ماه پولِ اینترنتُ به صاحب‌خونه داد. ولی قَبضِشُ، هیچ‌وقت ندید."
+ },
+ "events": [
+  {"type": "in", "text": "اینترنت به اسمِ منه. پولش رو هر ماه با اجاره بده.", "time": "۱۰:۲۰"},
+  {"type": "out", "text": "باشه. قبضش رو می‌شه ببینم؟", "time": "۱۰:۲۳"},
+  {"type": "in", "text": "قبض نمی‌خواد. مبلغش ثابته، همینه که گفتم.", "time": "۱۰:۲۴"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«قبض نمی‌خواد»", "p": "عددِ واقعی فقط روی قبض نوشته شده.", "voice": "نشونهٔ اول: قبض نمیخواد. عددِ واقعی، فقط روی قبض نوشته شده."},
+  {"type": "out", "text": "پس همین مبلغ رو توی قرارداد بنویسیم.", "time": "۱۰:۲۷"},
+  {"type": "in", "text": "برای اینترنت که قرارداد نمی‌نویسن. سخت نگیر.", "time": "۱۰:۲۸"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«سخت نگیر»", "p": "چیزی که نوشته نشه، فردا می‌تونه عوض بشه.", "voice": "نشونهٔ دوم: سخت نگیر. چیزی که نوشته نشه، فردا میتونه عوض بشه."},
+  {"type": "skip", "big": "ماهِ چهارم", "small": "پولِ اینترنت بیشتر شد"},
+  {"type": "in", "text": "گرون شده دیگه. نمی‌خوای، قطعش می‌کنم.", "time": "۲۱:۰۵"}
+ ],
+ "lesson": {
+  "title": "اینترنت به اسمِ صاحب‌خونه؟",
+  "title_voice": "اینترنت به اسمِ صاحب‌خونه‌ست؟ سه نکته.",
+  "items": [
+   {"html": "بپرس اشتراک<br><b>به اسمِ کیه</b>", "voice": "بپرس اشتراک، به اسمِ کیه."},
+   {"html": "<b>قبض رو ببین</b>؛<br>مبلغ رو توی قرارداد بنویسین", "voice": "قبضُ ببین، و مبلغُ توی قرارداد بنویسین."},
+   {"html": "بدونِ قبض،<br><b>پولِ اینترنت نده</b>", "warn": true, "voice": "بدونِ قبض، پولِ اینترنت نده."}
+  ]
+ },
+ "end": {
+  "h1": "اول قبض،<br><span>بعد پول.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که خونه اجاره می‌کنه",
+  "voice": "اول قبض، بعد پول. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}

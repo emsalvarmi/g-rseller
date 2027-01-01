@@ -1,0 +1,39 @@
+{
+ "konu_tr": "Ev alırken içeride yapılmış değişiklik: satıcı 'mutfak duvarını kaldırdık, ferah oldu' der; alıcı değişikliğin onaylı projede olup olmadığını sorar, satıcı 'proje bende yok, gerek de yok, herkes yapıyor' der; alıcı belediyeden sormak isteyince 'belediyeyi karıştırma, başka müşterim de var' der. Üçüncü ay aynı duvar hakkında bir yazı gelir; satıcı 'evi gördüğün gibi sattım' der. Önlem: evde neyin değiştirildiğini sor, projede olup olmadığını belediyeden sor, 'herkes yapıyor' sözüyle fiyat kabul etme. Teknik değerlendirme, rakam, süre, madde ve yaptırım yok",
+ "contact": {
+  "name": "فروشنده · آپارتمانِ سه‌خوابه",
+  "initial": "ف",
+  "grad": ["#38A169", "#1C4532"]
+ },
+ "intro": {
+  "tag": "پرونده کلاهبرداری · ۱۲۲",
+  "h1": "یه دیوار رو<br>برداشته بودن.<br><span>نقشه</span><br><span>خبر نداشت.</span>",
+  "note": "گفت‌وگو بازسازی‌شده است · نام‌ها واقعی نیستند",
+  "voice": "خونه بزرگ‌تر شده بود، چون یه دیوارُ برداشته بودن. ولی نقشه، خبر نداشت."
+ },
+ "events": [
+  {"type": "in", "text": "دیوارِ آشپزخونه رو برداشتیم. ببین چقدر دل‌باز شده.", "time": "۱۲:۱۰"},
+  {"type": "out", "text": "قشنگه. این تغییر توی نقشه‌ی تأییدشده هم هست؟", "time": "۱۲:۱۳"},
+  {"type": "in", "text": "نقشه دستم نیست. لازم هم نیست، همه این کارو می‌کنن.", "time": "۱۲:۱۵"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۱", "h": "«همه این کارو می‌کنن»", "p": "رایج بودنِ یه کار، تأییدش نمی‌کنه.", "voice": "نشونهٔ اول: همه این کارُ میکنن. رایج بودنِ یه کار، تأییدِش نمیکنه."},
+  {"type": "out", "text": "پس قبل از قیمت، از شهرداری می‌پرسم.", "time": "۱۲:۱۸"},
+  {"type": "in", "text": "شهرداری رو قاطی نکن. یه مشتریِ دیگه هم دارم.", "time": "۱۲:۱۹"},
+  {"type": "flag", "k": "نشونه‌ی خطر ۲", "h": "«شهرداری رو قاطی نکن»", "p": "مدرکی که کامله، از پرسیدن نمی‌ترسه.", "voice": "نشونهٔ دوم: شهرداری رُ قاطی نکن. مدرکی که کامله، از پرسیدن نمی‌ترسه."},
+  {"type": "skip", "big": "ماهِ سوم", "small": "نامه‌ای درباره‌ی همون دیوار رسید"},
+  {"type": "in", "text": "من خونه رو همون‌جوری که دیدی فروختم.", "time": "۱۸:۳۰"}
+ ],
+ "lesson": {
+  "title": "دیوار برداشته شده؟",
+  "title_voice": "دیوار برداشته شده؟ سه نکته.",
+  "items": [
+   {"html": "بپرس چه چیزی<br><b>توی خونه عوض شده</b>", "voice": "بپرس چه چیزی توی خونه عوض شده."},
+   {"html": "از <b>شهرداری</b> بپرس<br>توی نقشه هست یا نه", "voice": "از شهرداری بپرس، توی نقشه هست یا نه."},
+   {"html": "با «همه می‌کنن»،<br><b>قیمت رو قبول نکن</b>", "warn": true, "voice": "با حرفِ همه میکنن، قیمتُ قبول نکن."}
+  ]
+ },
+ "end": {
+  "h1": "اول نقشه،<br><span>بعد قیمت.</span>",
+  "cta": "این ویدیو رو بفرست<br>برای کسی که خونه می‌خره",
+  "voice": "اول نقشه، بعد قیمت. ترکیهٔ بدونِ تله. یه دقیقه ببین، یه عمر پِشیمون نشو."
+ }
+}
